@@ -1,0 +1,14 @@
+V6 run purple_antler_brute_v6_03_final  status: NEEDS_REVISION  approval: NOT_APPROVED
+internal rubric total 91.7 (meaningful only after calibration + all hard gates)
+scores {'silhouette': 78.8, 'anatomy': 84.9, 'face': 100.0, 'antler': 100.0, 'geometry': 100.0, 'color': 100.0, 'pose': 100.0}
+cubes 82 / tris 984  calibration: approximate
+silhouette: front IoU 0.7931 NME 0.1195, side IoU 0.7799 NME 0.1369, three_quarter IoU 0.7665 NME None
+STAGE: silhouette IoU below 0.80 in ['front', 'side']
+STAGE: landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.1195, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1369, 'pass_0_08': False, 'verified_annotation': False}})
+Blender mask vs raster IoU {'front': 1.0, 'side': 1.0, 'back': 1.0, 'top': 0.9999, 'three_quarter_ref': 1.0}
+Blender smoke: Idle ok, Walk ok, Run ok, Jump ok, Attack ok, Roar ok
+candidate FBX: output\working\purple_antler_brute\v6_03\candidate_export\PurpleAntlerBrute.fbx drift 0.0 m, errors []
+missing evidence: reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)
+missing evidence: reference landmarks annotated by Claude, not human-verified (NME is a fit residual)
+missing evidence: Unity import not verified (Unity MCP not connected)
+missing evidence: no separate style_reference / map_reference image supplied

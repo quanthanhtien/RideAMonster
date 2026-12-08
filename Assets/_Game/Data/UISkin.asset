@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e9d24f23789542478d1281616727a8a, type: 3}
+  m_Name: UISkin
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.UISkinSO
+  font: {fileID: 12800000, guid: 19f4cac81b534fb41bdce5647d520f7f, type: 3}
+  titleFont: {fileID: 12800000, guid: 19f4cac81b534fb41bdce5647d520f7f, type: 3}
+  panel: {fileID: 21300000, guid: f013f48dec2c3004b88d49461ac25baf, type: 2}
+  panelHeader: {fileID: 21300000, guid: 07f515a764cb99b48a34ae2db0a691be, type: 2}
+  buttonGreen: {fileID: 21300000, guid: c35694e08d6841440b3d5e88b245f31e, type: 2}
+  buttonBlue: {fileID: 21300000, guid: 07f515a764cb99b48a34ae2db0a691be, type: 2}
+  buttonOrange: {fileID: 21300000, guid: 2c46d1457499c40449a1e28297ed243a, type: 2}
+  buttonRed: {fileID: 21300000, guid: 449ee6bc4b92deb42acb6a065a2972db, type: 2}
+  buttonGrey: {fileID: 21300000, guid: 3186310210c30f64c9e33f343dc2daa1, type: 2}
+  frameMoney: {fileID: 21300000, guid: 64d0d784a20cc574d8f167ffe0b3cd2f, type: 2}
+  frameItem: {fileID: 21300000, guid: ca3be1eb46e4ab140812e60110ddb1ab, type: 2}
+  frameSelect: {fileID: 21300000, guid: 8d3ca728a5443b4469ee0ec068ef9e8c, type: 2}
+  circle: {fileID: 21300000, guid: d57b48b5d48d8d842bd348065311201b, type: 2}
+  roundButton: {fileID: 21300000, guid: f7cf962fe0ba331408f88744aa0bc4cc, type: 2}
+  jumpButton: {fileID: 21300000, guid: c8fdd39da3b55a843a2343b0499d5f1e, type: 2}
+  joystickBase: {fileID: 21300000, guid: d57b48b5d48d8d842bd348065311201b, type: 2}
+  joystickKnob: {fileID: 21300000, guid: 08126bc6ca1f086478e68e6773d09234, type: 2}
+  closeButton: {fileID: 21300000, guid: 42a1969a1b33ddf4fbcfecf9f0b33750, type: 2}
+  barBackground: {fileID: 21300000, guid: 311c4b2af7f83034999808ecd90ef365, type: 2}
+  iconStamina: {fileID: 21300000, guid: 2bff30a06c7015e44a4085a2a3904044, type: 3}
+  iconHome: {fileID: 21300000, guid: 140fc714a6cb99143a22f9d8c6d95f9a, type: 2}
+  iconIndex: {fileID: 21300000, guid: 05fd49a2dcc3d2c4c80ed72e2a0c07f5, type: 2}
+  iconShop: {fileID: 21300000, guid: 492e1c46f294d464ba9368228814c962, type: 2}
+  iconWorld: {fileID: 21300000, guid: b043f1d18bcf1a24a891e7da48961e83, type: 2}
+  iconBag: {fileID: 21300000, guid: 9a433d91391d6f5429f1fae30c73e62f, type: 2}
+  panelTextColor: {r: 0.22, g: 0.24, b: 0.34, a: 1}
+  rounded: {fileID: 21300000, guid: ef131040f9b247741ad5080bbd1a5978, type: 2}
+  white: {fileID: 21300000, guid: 0d93f44576167af4ab8b2fe98d0a8ea6, type: 2}
+  iconMoney: {fileID: 21300000, guid: 995e987648dd2c444b7420f4689a9edd, type: 2}
+  iconLock: {fileID: 21300000, guid: 04941c9a5df37214590269b742c5f6b7, type: 2}
+  iconMap: {fileID: 21300000, guid: b043f1d18bcf1a24a891e7da48961e83, type: 2}
+  iconSettings: {fileID: 21300000, guid: d95745c354438f548ba04521a7d0caf8, type: 2}
+  iconCollection: {fileID: 21300000, guid: 05fd49a2dcc3d2c4c80ed72e2a0c07f5, type: 2}
+  iconStar: {fileID: 21300000, guid: a56867ba2754e294b8925829ab32511e, type: 2}
+  iconHeart: {fileID: 21300000, guid: 9a433d91391d6f5429f1fae30c73e62f, type: 2}
+  iconTrophy: {fileID: 21300000, guid: a56867ba2754e294b8925829ab32511e, type: 2}
+  iconAds: {fileID: 21300000, guid: f16a6b370d07d474db6a7fe96d771ce1, type: 2}
+  iconMusic: {fileID: 21300000, guid: f957862b2a0c28b489dcbe82bdcce891, type: 2}
+  iconSound: {fileID: 21300000, guid: 4b62d360889d0e04e9091da52e603e9a, type: 2}
+  iconHunt: {fileID: 21300000, guid: 092adf9b8e90bb746978f6a85c5f4502, type: 2}
+  iconArrow: {fileID: 21300000, guid: 46181e030c0a4a4489bd90495df6a3d8, type: 2}
+  iconFinger: {fileID: 21300000, guid: 642e4f53b8ca43a45a0b8f2afda5d772, type: 2}
+  iconCheck: {fileID: 21300000, guid: 642e4f53b8ca43a45a0b8f2afda5d772, type: 2}
+  iconSearch: {fileID: 21300000, guid: 736b700ca4b93474b8a8c2f28a5e60c4, type: 2}
+  iconTime: {fileID: 21300000, guid: c3af599c6045e74489aa4ab6994b6107, type: 2}
+  iconBuild: {fileID: 21300000, guid: 140fc714a6cb99143a22f9d8c6d95f9a, type: 2}

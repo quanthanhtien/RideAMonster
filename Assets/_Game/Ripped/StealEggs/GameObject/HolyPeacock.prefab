@@ -1,0 +1,2308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4918264173551851}
+  - component: {fileID: 95587397909062814}
+  m_Layer: 0
+  m_Name: HolyPeacock
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1730242686860875
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4875609422105747}
+  - component: {fileID: 137371939378208658}
+  - component: {fileID: 114694121525821480}
+  m_Layer: 0
+  m_Name: Holy_Peacock
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1724804207875695
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4320256170494724}
+  m_Layer: 0
+  m_Name: Holy_Peacock_Rig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1618682377417806
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4017697238300914}
+  m_Layer: 0
+  m_Name: Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1703437598541787
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4733206282342372}
+  m_Layer: 0
+  m_Name: Body
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1884547391421755
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4217368724061974}
+  m_Layer: 0
+  m_Name: Neck
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1099118695303065
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4089843903986396}
+  m_Layer: 0
+  m_Name: Head
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1243736805655561
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4672306508523268}
+  m_Layer: 0
+  m_Name: Head_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1061268324235159
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4808113985169905}
+  m_Layer: 0
+  m_Name: Head_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1587765826080250
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4060945828524476}
+  m_Layer: 0
+  m_Name: Tail
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1709867586078768
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4900271049623953}
+  m_Layer: 0
+  m_Name: Fan.L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1044625135789424
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4472185465350827}
+  m_Layer: 0
+  m_Name: Fan.L_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1589667821646929
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4518489005915545}
+  m_Layer: 0
+  m_Name: Fan.L_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1372920208702427
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4220653531496868}
+  m_Layer: 0
+  m_Name: Fan.R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1025901758691103
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4841364053301648}
+  m_Layer: 0
+  m_Name: Fan.R_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1985305603660343
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4967328832014496}
+  m_Layer: 0
+  m_Name: Fan.R_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1705390221481576
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4291844617409189}
+  m_Layer: 0
+  m_Name: UpperLeg.L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1977153420339851
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4344419225485095}
+  m_Layer: 0
+  m_Name: LowerLeg.L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1336590748365959
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4919942235722503}
+  m_Layer: 0
+  m_Name: Foot.L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1256069497284392
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4107629493147155}
+  m_Layer: 0
+  m_Name: Foot.L_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1161607090078389
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4833703512093738}
+  m_Layer: 0
+  m_Name: Foot.L_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1002669891404536
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4632746491512912}
+  m_Layer: 0
+  m_Name: UpperLeg.R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1470112387431263
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4719342369648492}
+  m_Layer: 0
+  m_Name: LowerLeg.R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1313026266067498
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4726790013014859}
+  m_Layer: 0
+  m_Name: Foot.R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1621510681728303
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4436073260064126}
+  m_Layer: 0
+  m_Name: Foot.R_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1632457200066912
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4693329660128220}
+  m_Layer: 0
+  m_Name: Foot.R_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1634108722742392
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4801075752484240}
+  m_Layer: 0
+  m_Name: Wing.L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1302127217294661
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4000955326284023}
+  m_Layer: 0
+  m_Name: Wing.L_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1969106005120503
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4397768327470545}
+  m_Layer: 0
+  m_Name: Wing.L_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1642988549198181
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4571718729274231}
+  m_Layer: 0
+  m_Name: Wing.R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1946936116752871
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4581786255902400}
+  m_Layer: 0
+  m_Name: Wing.R_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1711914853252429
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4477046003934300}
+  m_Layer: 0
+  m_Name: Wing.R_end_end
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4918264173551851
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4875609422105747}
+  - {fileID: 4320256170494724}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!95 &95587397909062814
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 22100000, guid: 58509fb50a56fdf4ba1ea877c22f632f, type: 2}
+  m_CullingMode: 1
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!4 &4875609422105747
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_LocalRotation: {x: -1.4803936E-07, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4918264173551851}
+  m_LocalEulerAnglesHint: {x: -1.696406E-05, y: -0, z: 0}
+--- !u!137 &137371939378208658
+SkinnedMeshRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3f910ccb0a6da7547b4311779faf9c1f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 4300000, guid: 4a22b741c19254b449beef0e29d38d67, type: 2}
+  m_Bones:
+  - {fileID: 4017697238300914}
+  - {fileID: 4733206282342372}
+  - {fileID: 4217368724061974}
+  - {fileID: 4089843903986396}
+  - {fileID: 4672306508523268}
+  - {fileID: 4060945828524476}
+  - {fileID: 4900271049623953}
+  - {fileID: 4472185465350827}
+  - {fileID: 4220653531496868}
+  - {fileID: 4841364053301648}
+  - {fileID: 4801075752484240}
+  - {fileID: 4000955326284023}
+  - {fileID: 4291844617409189}
+  - {fileID: 4344419225485095}
+  - {fileID: 4919942235722503}
+  - {fileID: 4107629493147155}
+  - {fileID: 4571718729274231}
+  - {fileID: 4581786255902400}
+  - {fileID: 4632746491512912}
+  - {fileID: 4719342369648492}
+  - {fileID: 4726790013014859}
+  - {fileID: 4436073260064126}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 4017697238300914}
+  m_AABB:
+    m_Center: {x: -0.07218647, y: 5.406373, z: -3.589186}
+    m_Extent: {x: 8.203303, y: 6.077203, z: 5.9750214}
+  m_DirtyAABB: 0
+--- !u!114 &114694121525821480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39bdb6d16848a4360e75e2cab1fcf9bd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  metalFinish: 0
+  textureDataAsset: {fileID: 11400000, guid: aaa63e1dcee6d8f41809b028d0ad7f30, type: 2}
+  metalBlend: 1
+  rainbowSpeed: 0.5
+  rainbowScale: 1
+  rainbowRotation: 45
+  cosmicBrightness: 3
+  cosmicScale: 0.3
+  emissionStrength: 0
+  legoTiling: 24
+  checkerTiling: 8
+  legoWorldSpace: 0
+  checkerWorldSpace: 0
+  preserveExistingShadowCasting: 0
+  vertexColors:
+  - color: {r: 0.7372549, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.6862745, g: 0.9490196, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.68235296, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.9019608, g: 0.7607843, b: 0.5137255, a: 1}
+    emission: 0
+  - color: {r: 0.67058825, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.7019608, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.7058824, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.65882355, g: 0.94509804, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6313726, g: 0.93333334, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.65882355, g: 0.94509804, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.6627451, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.827451, g: 0.96862745, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.8235294, g: 0.96862745, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.80784315, g: 0.9647059, b: 0.90588236, a: 1}
+    emission: 0
+  - color: {r: 0.69803923, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6509804, g: 0.9411765, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6745098, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.6666667, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.79607844, g: 0.8392157, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.7490196, g: 0.8117647, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.47058824, g: 0.5372549, b: 0.654902, a: 1}
+    emission: 0
+  - color: {r: 0.75686276, g: 0.81960785, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.8039216, g: 0.84705883, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.83137256, g: 0.8666667, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.72156864, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.7137255, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.7254902, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.69411767, g: 0.9490196, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6901961, g: 0.9490196, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6784314, g: 0.9490196, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.7294118, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.6039216, g: 0.7647059, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.627451, g: 0.7764706, b: 0.7529412, a: 1}
+    emission: 0
+  - color: {r: 0.7490196, g: 0.8509804, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.46666667, g: 0.6627451, b: 0.6784314, a: 1}
+    emission: 0
+  - color: {r: 0.4862745, g: 0.6862745, b: 0.69411767, a: 1}
+    emission: 0
+  - color: {r: 0.61960787, g: 0.77254903, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 0.70980394, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.6117647, g: 0.7529412, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.56078434, g: 0.7254902, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.45490196, g: 0.64705884, b: 0.65882355, a: 1}
+    emission: 0
+  - color: {r: 0.7176471, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.72156864, g: 0.78039217, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.79607844, g: 0.827451, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.6117647, g: 0.6745098, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.59607846, g: 0.65882355, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.45490196, g: 0.5176471, b: 0.6313726, a: 1}
+    emission: 0
+  - color: {r: 0.8117647, g: 0.8509804, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.4745098, g: 0.5372549, b: 0.654902, a: 1}
+    emission: 0
+  - color: {r: 0.8, g: 0.84313726, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.80784315, g: 0.8509804, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.8352941, g: 0.87058824, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.90588236, g: 0.91764706, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.63529414, g: 0.78431374, b: 0.7607843, a: 1}
+    emission: 0
+  - color: {r: 0.7529412, g: 0.8509804, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.7921569, g: 0.8745098, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.63529414, g: 0.78431374, b: 0.75686276, a: 1}
+    emission: 0
+  - color: {r: 0.627451, g: 0.78039217, b: 0.75686276, a: 1}
+    emission: 0
+  - color: {r: 0.9254902, g: 0.85882354, b: 0.6901961, a: 1}
+    emission: 0
+  - color: {r: 0.9254902, g: 0.8627451, b: 0.69411767, a: 1}
+    emission: 0
+  - color: {r: 0.92941177, g: 0.8627451, b: 0.69803923, a: 1}
+    emission: 0
+  - color: {r: 0.7254902, g: 0.8352941, b: 0.7882353, a: 1}
+    emission: 0
+  - color: {r: 0.7490196, g: 0.84705883, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.7647059, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.7490196, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.7607843, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.9254902, g: 0.8627451, b: 0.6901961, a: 1}
+    emission: 0
+  - color: {r: 0.92156863, g: 0.85490197, b: 0.6862745, a: 1}
+    emission: 0
+  - color: {r: 0.6431373, g: 0.9372549, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.91764706, g: 0.8509804, b: 0.6784314, a: 1}
+    emission: 0
+  - color: {r: 0.47843137, g: 0.67058825, b: 0.68235296, a: 1}
+    emission: 0
+  - color: {r: 0.26666668, g: 0.44313726, b: 0.5176471, a: 1}
+    emission: 0
+  - color: {r: 0.45882353, g: 0.6509804, b: 0.6666667, a: 1}
+    emission: 0
+  - color: {r: 0.6, g: 0.75686276, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.80784315, g: 0.9607843, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.96862745, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.9254902, g: 0.96862745, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.69411767, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.654902, g: 0.94509804, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.69803923, g: 0.54509807, b: 0.38431373, a: 1}
+    emission: 0
+  - color: {r: 0.85882354, g: 0.7294118, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 0.8627451, g: 0.73333335, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 0.8392157, g: 0.70980394, b: 0.4392157, a: 1}
+    emission: 0
+  - color: {r: 0.9411765, g: 0.972549, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.972549, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.8784314, g: 0.9647059, b: 0.8784314, a: 1}
+    emission: 0
+  - color: {r: 0.88235295, g: 0.9647059, b: 0.8745098, a: 1}
+    emission: 0
+  - color: {r: 0.8862745, g: 0.9647059, b: 0.87058824, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.9882353, b: 0.8901961, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.99215686, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.99215686, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.9882353, b: 0.89411765, a: 1}
+    emission: 0
+  - color: {r: 0.93333334, g: 0.972549, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.972549, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.972549, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.93333334, g: 0.96862745, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.92941177, g: 0.96862745, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.94509804, g: 0.9764706, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.9411765, g: 0.972549, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.89411765, g: 0.9647059, b: 0.8627451, a: 1}
+    emission: 0
+  - color: {r: 0.8901961, g: 0.9647059, b: 0.8666667, a: 1}
+    emission: 0
+  - color: {r: 0.94509804, g: 0.9764706, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.94509804, g: 0.9764706, b: 0.85490197, a: 1}
+    emission: 0
+  - color: {r: 0.9490196, g: 0.9764706, b: 0.85490197, a: 1}
+    emission: 0
+  - color: {r: 0.9529412, g: 0.98039216, b: 0.8627451, a: 1}
+    emission: 0
+  - color: {r: 0.9529412, g: 0.98039216, b: 0.8666667, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.98039216, b: 0.8745098, a: 1}
+    emission: 0
+  - color: {r: 0.95686275, g: 0.98039216, b: 0.87058824, a: 1}
+    emission: 0
+  - color: {r: 0.95686275, g: 0.98039216, b: 0.8666667, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.9843137, b: 0.88235295, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.9843137, b: 0.8784314, a: 1}
+    emission: 0
+  - color: {r: 0.9490196, g: 0.9764706, b: 0.85882354, a: 1}
+    emission: 0
+  - color: {r: 0.8745098, g: 0.9647059, b: 0.88235295, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.9882353, b: 0.8901961, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.9843137, b: 0.8862745, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9882353, b: 0.8980392, a: 1}
+    emission: 0
+  - color: {r: 0.8980392, g: 0.9647059, b: 0.85882354, a: 1}
+    emission: 0
+  - color: {r: 0.9137255, g: 0.96862745, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.92941177, g: 0.96862745, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.9411765, g: 0.9764706, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.99607843, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.8352941, g: 0.7058824, b: 0.4392157, a: 1}
+    emission: 0
+  - color: {r: 0.88235295, g: 0.7529412, b: 0.4627451, a: 1}
+    emission: 0
+  - color: {r: 0.90588236, g: 0.9647059, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.90588236, g: 0.96862745, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.91764706, g: 0.96862745, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9882353, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 0.9019608, g: 0.9647059, b: 0.85490197, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.9843137, b: 0.88235295, a: 1}
+    emission: 0
+  - color: {r: 0.9098039, g: 0.96862745, b: 0.84705883, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.6666667, b: 0.69411767, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.9137255, b: 0.56078434, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.90588236, b: 0.5529412, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9019608, b: 0.54509807, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.9254902, b: 0.58431375, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.91764706, b: 0.57254905, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.92156863, b: 0.5803922, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.93333334, b: 0.59607846, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.83137256, b: 0.4862745, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.9372549, b: 0.6039216, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.92941177, b: 0.5921569, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.92941177, b: 0.59607846, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.91764706, b: 0.5647059, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.9254902, b: 0.5803922, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.92156863, b: 0.5764706, a: 1}
+    emission: 0
+  - color: {r: 0.8745098, g: 0.74509805, b: 0.45882353, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.87058824, b: 0.48235294, a: 1}
+    emission: 0
+  - color: {r: 0.95686275, g: 0.8627451, b: 0.47058824, a: 1}
+    emission: 0
+  - color: {r: 0.95686275, g: 0.8627451, b: 0.46666667, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.87058824, b: 0.47843137, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.5803922, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.56078434, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.9098039, b: 0.5568628, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.8862745, b: 0.5137255, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.89411765, b: 0.5254902, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.9098039, b: 0.5529412, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.92156863, b: 0.57254905, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9019608, b: 0.5372549, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.8901961, b: 0.52156866, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.90588236, b: 0.54509807, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.9372549, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.91764706, b: 0.5686275, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.89411765, b: 0.5294118, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.5764706, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.5568628, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9137255, b: 0.45882353, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92941177, b: 0.5254902, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.58431375, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92941177, b: 0.52156866, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9137255, b: 0.45490196, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92156863, b: 0.49803922, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.93333334, b: 0.5529412, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.94509804, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.5647059, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9254902, b: 0.5137255, a: 1}
+    emission: 0
+  - color: {r: 0.8980392, g: 1, b: 1, a: 1}
+    emission: 0
+  - color: {r: 0.3137255, g: 0.5372549, b: 0.6156863, a: 1}
+    emission: 0
+  - color: {r: 0.8039216, g: 0.9647059, b: 0.90588236, a: 1}
+    emission: 0
+  - color: {r: 0.23921569, g: 0.6117647, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.22745098, g: 0.6509804, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.2509804, g: 0.57254905, b: 0.7058824, a: 1}
+    emission: 0
+  - color: {r: 0.22352941, g: 0.6627451, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.627451, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.24313726, g: 0.59607846, b: 0.7058824, a: 1}
+    emission: 0
+  - color: {r: 0.22352941, g: 0.654902, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.6745098, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.67058825, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.7019608, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.21176471, g: 0.69803923, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.2, g: 0.7294118, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.28627452, g: 0.78039217, b: 0.7529412, a: 1}
+    emission: 0
+  - color: {r: 0.26666668, g: 0.5294118, b: 0.69803923, a: 1}
+    emission: 0
+  - color: {r: 0.23921569, g: 0.60784316, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.2901961, g: 0.4627451, b: 0.6862745, a: 1}
+    emission: 0
+  - color: {r: 0.30588236, g: 0.7882353, b: 0.75686276, a: 1}
+    emission: 0
+  - color: {r: 0.2509804, g: 0.7647059, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.3647059, g: 0.8156863, b: 0.77254903, a: 1}
+    emission: 0
+  - color: {r: 0.3882353, g: 0.827451, b: 0.7764706, a: 1}
+    emission: 0
+  - color: {r: 0.23921569, g: 0.6156863, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.26666668, g: 0.53333336, b: 0.69803923, a: 1}
+    emission: 0
+  - color: {r: 0.21176471, g: 0.6901961, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.6666667, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.61960787, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.24705882, g: 0.58431375, b: 0.7058824, a: 1}
+    emission: 0
+  - color: {r: 0.22352941, g: 0.65882355, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.30980393, g: 0.6509804, b: 0.6666667, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.5568628, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.56078434, b: 0.6117647, a: 1}
+    emission: 0
+  - color: {r: 0.30588236, g: 0.64705884, b: 0.6627451, a: 1}
+    emission: 0
+  - color: {r: 0.20392157, g: 0.7137255, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.70980394, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.21176471, g: 0.69411767, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.22745098, g: 0.64705884, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.24313726, g: 0.6039216, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.21568628, g: 0.6862745, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.23137255, g: 0.63529414, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.23137255, g: 0.6313726, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.20392157, g: 0.7176471, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.19607843, g: 0.7372549, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.2, g: 0.73333335, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.6745098, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.21568628, g: 0.6784314, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.27450982, g: 0.5058824, b: 0.69411767, a: 1}
+    emission: 0
+  - color: {r: 0.47843137, g: 0.8666667, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.50980395, g: 0.8784314, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.44705883, g: 0.8509804, b: 0.7921569, a: 1}
+    emission: 0
+  - color: {r: 0.5137255, g: 0.88235295, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.4509804, g: 0.8509804, b: 0.7921569, a: 1}
+    emission: 0
+  - color: {r: 0.4509804, g: 0.85490197, b: 0.7921569, a: 1}
+    emission: 0
+  - color: {r: 0.78039217, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.7764706, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.78431374, g: 0.95686275, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.79607844, g: 0.95686275, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.84705883, g: 0.9607843, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.84313726, g: 0.9607843, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.89411765, g: 0.9647059, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.8862745, g: 0.9647059, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9254902, b: 0.50980395, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92156863, b: 0.4862745, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92156863, b: 0.48235294, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.7529412, b: 0.7372549, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.7490196, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.21568628, g: 0.7490196, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.8745098, b: 0.4862745, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.8784314, b: 0.49411765, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.8862745, b: 0.50980395, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.8901961, b: 0.5176471, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.47843137, a: 1}
+    emission: 0
+  - color: {r: 0.2627451, g: 0.76862746, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.23137255, g: 0.75686276, b: 0.7372549, a: 1}
+    emission: 0
+  - color: {r: 0.25882354, g: 0.76862746, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.2901961, g: 0.78431374, b: 0.7529412, a: 1}
+    emission: 0
+  - color: {r: 0.36078432, g: 0.8117647, b: 0.76862746, a: 1}
+    emission: 0
+  - color: {r: 0.29411766, g: 0.78431374, b: 0.7529412, a: 1}
+    emission: 0
+  - color: {r: 0.2627451, g: 0.77254903, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.75686276, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.88235295, b: 0.32941177, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.89411765, b: 0.35686275, a: 1}
+    emission: 0
+  - color: {r: 0.74509805, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.52156866, g: 0.8862745, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.5058824, g: 0.8784314, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.5176471, g: 0.88235295, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.48235294, g: 0.8666667, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.45490196, g: 0.85490197, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.45882353, g: 0.85882354, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.4862745, g: 0.87058824, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.4627451, g: 0.85882354, b: 0.79607844, a: 1}
+    emission: 0
+  - color: {r: 0.5019608, g: 0.8784314, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.4745098, g: 0.8627451, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.4745098, g: 0.8666667, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.7882353, g: 0.95686275, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.77254903, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.8352941, g: 0.9607843, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.87058824, g: 0.9647059, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 0.8901961, g: 0.9647059, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.75686276, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.73333335, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.25490198, g: 0.5686275, b: 0.7019608, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.62352943, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 0.6392157, g: 0.9372549, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.63529414, g: 0.9372549, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.49803922, g: 0.8745098, b: 0.8039216, a: 1}
+    emission: 0
+  - color: {r: 0.8235294, g: 0.9607843, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.85490197, g: 0.9607843, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 0.64705884, g: 0.9411765, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.63529414, g: 0.93333334, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.6431373, g: 0.9372549, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8901961, b: 0.3372549, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8901961, b: 0.34901962, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.9411765, b: 0.6117647, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.6313726, a: 1}
+    emission: 0
+  - color: {r: 0.7411765, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 0.8392157, g: 0.7058824, b: 0.4392157, a: 1}
+    emission: 0
+  - color: {r: 0.7176471, g: 0.9529412, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.99607843, b: 0.9254902, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9882353, b: 0.89411765, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 1, b: 0.92941177, a: 1}
+    emission: 0
+  - color: {r: 0.8039216, g: 0.95686275, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.7529412, g: 0.95686275, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.92941177, g: 0.8627451, b: 0.69411767, a: 1}
+    emission: 0
+  - color: {r: 0.7490196, g: 0.9529412, b: 0.8392157, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.89411765, b: 0.36078432, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.89411765, b: 0.3647059, a: 1}
+    emission: 0
+  - color: {r: 0.5254902, g: 0.8862745, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.54901963, g: 0.8980392, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.5294118, g: 0.8901961, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.54509807, g: 0.89411765, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.5411765, g: 0.89411765, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.49411765, g: 0.8745098, b: 0.8039216, a: 1}
+    emission: 0
+  - color: {r: 0.47058824, g: 0.8627451, b: 0.8, a: 1}
+    emission: 0
+  - color: {r: 0.49019608, g: 0.87058824, b: 0.8039216, a: 1}
+    emission: 0
+  - color: {r: 0.84705883, g: 0.9607843, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.79607844, g: 0.93333334, b: 0.89411765, a: 1}
+    emission: 0
+  - color: {r: 0.78431374, g: 0.9254902, b: 0.8862745, a: 1}
+    emission: 0
+  - color: {r: 0.8392157, g: 0.9607843, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.87058824, g: 0.9647059, b: 0.8862745, a: 1}
+    emission: 0
+  - color: {r: 0.5294118, g: 0.8862745, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.5764706, g: 0.73333335, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.5803922, g: 0.73333335, b: 0.7176471, a: 1}
+    emission: 0
+  - color: {r: 0.69803923, g: 0.8039216, b: 0.75686276, a: 1}
+    emission: 0
+  - color: {r: 0.49411765, g: 0.6862745, b: 0.6901961, a: 1}
+    emission: 0
+  - color: {r: 0.41568628, g: 0.6039216, b: 0.627451, a: 1}
+    emission: 0
+  - color: {r: 0.45490196, g: 0.6431373, b: 0.65882355, a: 1}
+    emission: 0
+  - color: {r: 0.2627451, g: 0.43529412, b: 0.50980395, a: 1}
+    emission: 0
+  - color: {r: 0.7882353, g: 0.92941177, b: 0.8901961, a: 1}
+    emission: 0
+  - color: {r: 0.8, g: 0.9372549, b: 0.89411765, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.99215686, b: 0.90588236, a: 1}
+    emission: 0
+  - color: {r: 0.8156863, g: 0.9607843, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.8784314, g: 0.7490196, b: 0.45882353, a: 1}
+    emission: 0
+  - color: {r: 0.8117647, g: 0.9647059, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.32156864, g: 0.9098039, b: 0.94509804, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.8784314, b: 0.5019608, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.9019608, b: 0.5411765, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.88235295, b: 0.5019608, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.74509805, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.20392157, g: 0.74509805, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.7019608, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.7058824, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.6117647, a: 1}
+    emission: 0
+  - color: {r: 0.2, g: 0.74509805, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.8745098, g: 0.98039216, b: 0.9254902, a: 1}
+    emission: 0
+  - color: {r: 0.27058825, g: 0.77254903, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 0.8901961, g: 0.9843137, b: 0.92941177, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.7607843, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.23529412, g: 0.75686276, b: 0.7372549, a: 1}
+    emission: 0
+  - color: {r: 0.23921569, g: 0.7607843, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.85490197, b: 0.3137255, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.8666667, b: 0.32156864, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.85490197, b: 0.3137255, a: 1}
+    emission: 0
+  - color: {r: 0.84313726, g: 0.972549, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.8392157, g: 0.972549, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.83137256, g: 0.96862745, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.8352941, g: 0.972549, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.84705883, g: 0.9764706, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.84705883, g: 0.972549, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.8509804, g: 0.9764706, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.85490197, g: 0.9764706, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.9843137, b: 0.8784314, a: 1}
+    emission: 0
+  - color: {r: 0.8745098, g: 0.9647059, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.5921569, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.5882353, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.94509804, b: 0.5921569, a: 1}
+    emission: 0
+  - color: {r: 0.43529412, g: 0.84705883, b: 0.7882353, a: 1}
+    emission: 0
+  - color: {r: 0.4117647, g: 0.8352941, b: 0.78431374, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9529412, b: 0.627451, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.62352943, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.6117647, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.6156863, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9529412, b: 0.6313726, a: 1}
+    emission: 0
+  - color: {r: 0.35686275, g: 0.8117647, b: 0.76862746, a: 1}
+    emission: 0
+  - color: {r: 0.3254902, g: 0.79607844, b: 0.7607843, a: 1}
+    emission: 0
+  - color: {r: 0.39215687, g: 0.827451, b: 0.78039217, a: 1}
+    emission: 0
+  - color: {r: 0.39607844, g: 0.827451, b: 0.78039217, a: 1}
+    emission: 0
+  - color: {r: 0.92156863, g: 0.96862745, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.6313726, g: 0.7647059, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.7254902, g: 0.81960785, b: 0.7647059, a: 1}
+    emission: 0
+  - color: {r: 0.6117647, g: 0.7529412, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.56078434, g: 0.72156864, b: 0.70980394, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.94509804, b: 0.59607846, a: 1}
+    emission: 0
+  - color: {r: 0.5529412, g: 0.8980392, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.53333336, g: 0.8901961, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.5372549, g: 0.89411765, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.57254905, g: 0.90588236, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 0.5686275, g: 0.90588236, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 0.6156863, g: 0.9254902, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.5647059, g: 0.9019608, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.6117647, g: 0.9254902, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.60784316, g: 0.9254902, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.5647059, g: 0.90588236, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 0.61960787, g: 0.9254902, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.61960787, g: 0.92941177, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.54901963, g: 0.8980392, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.53333336, g: 0.8901961, b: 0.8117647, a: 1}
+    emission: 0
+  - color: {r: 0.20784314, g: 0.7490196, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 0.21176471, g: 0.7490196, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.5686275, a: 1}
+    emission: 0
+  - color: {r: 0.30980393, g: 0.7921569, b: 0.75686276, a: 1}
+    emission: 0
+  - color: {r: 0.22352941, g: 0.7529412, b: 0.7372549, a: 1}
+    emission: 0
+  - color: {r: 0.1764706, g: 0.25882354, b: 0.3764706, a: 1}
+    emission: 0
+  - color: {r: 0.28235295, g: 0.48235294, b: 0.6901961, a: 1}
+    emission: 0
+  - color: {r: 0.24313726, g: 0.7607843, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.3372549, g: 0.8039216, b: 0.7647059, a: 1}
+    emission: 0
+  - color: {r: 0.25882354, g: 0.5529412, b: 0.7019608, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92156863, b: 0.49411765, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92156863, b: 0.49019608, a: 1}
+    emission: 0
+  - color: {r: 0.8509804, g: 0.9607843, b: 0.90588236, a: 1}
+    emission: 0
+  - color: {r: 0.9490196, g: 0.8235294, b: 0.29803923, a: 1}
+    emission: 0
+  - color: {r: 0.2627451, g: 0.5411765, b: 0.69803923, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8980392, b: 0.3882353, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.90588236, b: 0.41568628, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.90588236, b: 0.4117647, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9019608, b: 0.4, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8980392, b: 0.3764706, a: 1}
+    emission: 0
+  - color: {r: 0.6431373, g: 0.9411765, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.98039216, b: 0.87058824, a: 1}
+    emission: 0
+  - color: {r: 0.8392157, g: 0.972549, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.5176471, g: 0.88235295, b: 0.80784315, a: 1}
+    emission: 0
+  - color: {r: 0.84313726, g: 0.7137255, b: 0.44313726, a: 1}
+    emission: 0
+  - color: {r: 0.8666667, g: 0.7372549, b: 0.45490196, a: 1}
+    emission: 0
+  - color: {r: 0.20392157, g: 0.72156864, b: 0.7254902, a: 1}
+    emission: 0
+  - color: {r: 0.49411765, g: 0.69411767, b: 0.7019608, a: 1}
+    emission: 0
+  - color: {r: 0.49019608, g: 0.6862745, b: 0.69803923, a: 1}
+    emission: 0
+  - color: {r: 0.62352943, g: 0.7764706, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 0.6313726, g: 0.78039217, b: 0.7529412, a: 1}
+    emission: 0
+  - color: {r: 0.68235296, g: 0.9490196, b: 0.84313726, a: 1}
+    emission: 0
+  - color: {r: 0.8156863, g: 0.9647059, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.49411765, g: 0.87058824, b: 0.8039216, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.9882353, b: 0.8862745, a: 1}
+    emission: 0
+  - color: {r: 0.4862745, g: 0.87058824, b: 0.8039216, a: 1}
+    emission: 0
+  - color: {r: 0.85882354, g: 0.9607843, b: 0.8980392, a: 1}
+    emission: 0
+  - color: {r: 0.8235294, g: 0.9490196, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.827451, g: 0.9529412, b: 0.9098039, a: 1}
+    emission: 0
+  - color: {r: 0.85490197, g: 0.9607843, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.93333334, b: 0.5372549, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.91764706, b: 0.46666667, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92941177, b: 0.5176471, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9254902, b: 0.5176471, a: 1}
+    emission: 0
+  - color: {r: 0.2784314, g: 0.7764706, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9254902, b: 0.5058824, a: 1}
+    emission: 0
+  - color: {r: 0.5372549, g: 0.8901961, b: 0.8156863, a: 1}
+    emission: 0
+  - color: {r: 0.56078434, g: 0.9019608, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.62352943, g: 0.92941177, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.21568628, g: 0.68235296, b: 0.72156864, a: 1}
+    emission: 0
+  - color: {r: 0.2, g: 0.7411765, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.31764707, g: 0.79607844, b: 0.7607843, a: 1}
+    emission: 0
+  - color: {r: 0.58431375, g: 0.9137255, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.5882353, g: 0.9137255, b: 0.827451, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.99607843, b: 0.9254902, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.99215686, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.99607843, b: 0.92156863, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.99215686, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.93333334, b: 0.54901963, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.8784314, b: 0.3254902, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.84313726, b: 0.30980393, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.84313726, b: 0.30980393, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.61960787, a: 1}
+    emission: 0
+  - color: {r: 0.8117647, g: 0.9411765, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 0.827451, g: 0.9529412, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.7921569, g: 0.92941177, b: 0.8901961, a: 1}
+    emission: 0
+  - color: {r: 0.80784315, g: 0.9411765, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 0.5568628, g: 0.9019608, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.89411765, b: 0.37254903, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.89411765, b: 0.36862746, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8901961, b: 0.34509805, a: 1}
+    emission: 0
+  - color: {r: 0.5647059, g: 0.90588236, b: 0.81960785, a: 1}
+    emission: 0
+  - color: {r: 0.60784316, g: 0.92156863, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.22745098, g: 0.6431373, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.32941177, g: 0.8, b: 0.7607843, a: 1}
+    emission: 0
+  - color: {r: 0.2509804, g: 0.7647059, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8980392, b: 0.38431373, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8980392, b: 0.38039216, a: 1}
+    emission: 0
+  - color: {r: 0.23137255, g: 0.6392157, b: 0.7137255, a: 1}
+    emission: 0
+  - color: {r: 0.83137256, g: 0.9529412, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.19607843, g: 0.7411765, b: 0.7294118, a: 1}
+    emission: 0
+  - color: {r: 0.24705882, g: 0.7647059, b: 0.7411765, a: 1}
+    emission: 0
+  - color: {r: 0.8039216, g: 0.9372549, b: 0.8980392, a: 1}
+    emission: 0
+  - color: {r: 0.88235295, g: 0.7490196, b: 0.4627451, a: 1}
+    emission: 0
+  - color: {r: 0.8627451, g: 0.9647059, b: 0.89411765, a: 1}
+    emission: 0
+  - color: {r: 0.84705883, g: 0.7176471, b: 0.44313726, a: 1}
+    emission: 0
+  - color: {r: 0.87058824, g: 0.7411765, b: 0.45490196, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.90588236, b: 0.54901963, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.60784316, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9019608, b: 0.39607844, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9019608, b: 0.39215687, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9098039, b: 0.44313726, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.91764706, b: 0.47058824, a: 1}
+    emission: 0
+  - color: {r: 0.3254902, g: 0.8, b: 0.7607843, a: 1}
+    emission: 0
+  - color: {r: 0.21960784, g: 0.7529412, b: 0.73333335, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9019608, b: 0.40392157, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9019608, b: 0.40784314, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.8980392, b: 0.5372549, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.9254902, b: 0.5803922, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.8745098, b: 0.32156864, a: 1}
+    emission: 0
+  - color: {r: 0.83137256, g: 0.95686275, b: 0.9137255, a: 1}
+    emission: 0
+  - color: {r: 0.6039216, g: 0.92156863, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.94509804, b: 0.61960787, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.99607843, b: 0.91764706, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.8980392, b: 0.53333336, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.9411765, b: 0.6156863, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.9411765, b: 0.6117647, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.9137255, b: 0.5647059, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.90588236, b: 0.42352942, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.90588236, b: 0.41960785, a: 1}
+    emission: 0
+  - color: {r: 0.25490198, g: 0.76862746, b: 0.74509805, a: 1}
+    emission: 0
+  - color: {r: 0.8784314, g: 0.7490196, b: 0.4627451, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.93333334, b: 0.6039216, a: 1}
+    emission: 0
+  - color: {r: 0.8627451, g: 0.9647059, b: 0.8235294, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8980392, b: 0.39215687, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92941177, b: 0.53333336, a: 1}
+    emission: 0
+  - color: {r: 0.27450982, g: 0.7764706, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 0.9254902, g: 0.96862745, b: 0.83137256, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.99215686, b: 0.90588236, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9098039, b: 0.4392157, a: 1}
+    emission: 0
+  - color: {r: 0.85490197, g: 0.8509804, b: 0.7490196, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9098039, b: 0.43137255, a: 1}
+    emission: 0
+  - color: {r: 0.93333334, g: 0.93333334, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.81960785, g: 0.8627451, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.80784315, g: 0.85490197, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.9098039, g: 0.92156863, b: 0.8509804, a: 1}
+    emission: 0
+  - color: {r: 0.85882354, g: 0.7254902, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 0.8352941, g: 0.7019608, b: 0.43529412, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.94509804, b: 0.6039216, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.94509804, b: 0.6, a: 1}
+    emission: 0
+  - color: {r: 0.83137256, g: 0.7019608, b: 0.43529412, a: 1}
+    emission: 0
+  - color: {r: 0.85490197, g: 0.7254902, b: 0.44705883, a: 1}
+    emission: 0
+  - color: {r: 0.9764706, g: 0.99215686, b: 0.9019608, a: 1}
+    emission: 0
+  - color: {r: 0.93333334, g: 0.96862745, b: 0.8352941, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.9843137, b: 0.8745098, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9529412, b: 0.63529414, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9372549, b: 0.57254905, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9490196, b: 0.627451, a: 1}
+    emission: 0
+  - color: {r: 0.98039216, g: 0.9098039, b: 0.56078434, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.9254902, b: 0.5882353, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9098039, b: 0.43529412, a: 1}
+    emission: 0
+  - color: {r: 0.8627451, g: 0.7294118, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9137255, b: 0.4627451, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.8745098, b: 0.3254902, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8862745, b: 0.32941177, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8901961, b: 0.34117648, a: 1}
+    emission: 0
+  - color: {r: 0.99607843, g: 0.88235295, b: 0.3254902, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.92941177, b: 0.5882353, a: 1}
+    emission: 0
+  - color: {r: 0.94509804, g: 0.8392157, b: 0.42352942, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.8235294, b: 0.39215687, a: 1}
+    emission: 0
+  - color: {r: 0.9372549, g: 0.81960785, b: 0.38431373, a: 1}
+    emission: 0
+  - color: {r: 0.9843137, g: 0.87058824, b: 0.32156864, a: 1}
+    emission: 0
+  - color: {r: 0.9882353, g: 0.87058824, b: 0.32156864, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.8509804, b: 0.3137255, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.8509804, b: 0.30980393, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9411765, b: 0.57254905, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.91764706, b: 0.4745098, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9137255, b: 0.44705883, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.8901961, b: 0.3529412, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.90588236, b: 0.42745098, a: 1}
+    emission: 0
+  - color: {r: 0.9490196, g: 0.84705883, b: 0.4392157, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.92941177, b: 0.5294118, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.93333334, b: 0.59607846, a: 1}
+    emission: 0
+  - color: {r: 0.99215686, g: 0.93333334, b: 0.6, a: 1}
+    emission: 0
+  - color: {r: 0.972549, g: 0.8980392, b: 0.5294118, a: 1}
+    emission: 0
+  - color: {r: 0.9529412, g: 0.8509804, b: 0.44705883, a: 1}
+    emission: 0
+  - color: {r: 0.9490196, g: 0.84705883, b: 0.43529412, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.9254902, b: 0.5019608, a: 1}
+    emission: 0
+  - color: {r: 1, g: 0.93333334, b: 0.5411765, a: 1}
+    emission: 0
+  - color: {r: 0.9529412, g: 0.85490197, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 0.9607843, g: 0.8745098, b: 0.49019608, a: 1}
+    emission: 0
+  - color: {r: 0.9647059, g: 0.8784314, b: 0.49803922, a: 1}
+    emission: 0
+  - color: {r: 0.9529412, g: 0.8509804, b: 0.4509804, a: 1}
+    emission: 0
+  - color: {r: 0.96862745, g: 0.8901961, b: 0.52156866, a: 1}
+    emission: 0
+  emissionVertexIndices:
+  packedColorIndices: 010001010102010303040105010601070102010101080109010a010b010c010d01030b05010e0102010f0110020402110112011301140115011601170108010f02180119011a0105021b011c01010202021d02040110010401100104011001040110031d021e011a0119011f012001210122012301240107010a01090104010101020110010101100202010101020110011d01060125010e0126012701280105010102290125021a011e0118011b011c0119010e011b010e011b010e022a012b012c012a012d012e011b011d0110012f01300131012f01310130013201330134013201340133013501360137013801390121013501370136013901380121013a013b013c013b013a013c011f013d013e023d011f013f014001410240013f01420143013a0142013a014301440108010f02080144014301450143034501460147014801220149012401460148014701240149012201110107010a02070111011801190105011901180105011d010401010204011d01031a02010101000103030601050104010101020107010a01090108014a014b014c010d010c010b01030b02010e01050110020f011101040216011501170112011401130119011a011e01190118011a0105021b011c01010202021d02040110010401100104011001040110031d020f020801210120011f0124012301220109010a0107010201010104011001010110010101020110011d01100102014d012501060126012801270105010102250229011e011a01180119011c011b010e011b010e031b012c012b012a022e012d0110011d011b0100020202000204011d0106021d01040107011101010211010701080144010a02440108010f014e0110024e010f0119011c0119031c010e011c0106021c014d012a012d012c022d012a0103184f065001510152015302540155015601570156015702580359015a025b015a0159015c0254035d015e0254025f01600161016201610163026401530154015d0161026502610166016701680169016a01670165016101620161016b0162016c0161026c016701640358015b016d016e016b016c016f01540162025602700256026401630157016402570164015701630164015701640156015704560154015c0154025c0154045d0154015c0154025c0154055d0154015f0154025f015402570156016401570164015601540260015402600158026d016e016b016c016f016d0158026b016e016c016f016a016b016f016a016f016b015b0171016e016b0172016c0167015b016e01710172016b016c016701580173015b0158015b0173015b0173015a0273015b016b016a016f016b016f016a015f015e045f01600154015f0160015f01540162015301540173015a01730154015301620173025a01640274026401750276026202530162017501760175016201740162015301620174016402520151015001530254015601550157015601570258035a0159015a0159015a015b015c0254035d0154015e0260015f01540161016201610164016302540153015d01640358016d015b016b016e016c016f01620254025d0153015d0154015301580171015b0158015b0171015a0c73015a0273015a026d01710158036d02580371016d015a0171015b016e0172015b015a015b0171015b0172016e0162015402620154017701540262015401620177015601550164015601640155017001550156025501700157025602570278016e017301680169016e01780173016e0168016e0169015001790152017a0151017a0152017901500151017a0274027b017401640274017b017c017d017b017d016001760161017d026001760161017d017b01750174027d0176016401740164016101770161015a0259015a0159015a0158027301580273015b017301580173015b01580173015b015a015b0173015a0158016d0158026d01580175017b037402640273015b017e0173017e015b016e0173015b017f017d016b0168016e015b01740175016b036c01630161016d0162018001016d0161016d0180010161016d01610162018101016c0163016b016c016b0164017e0158015b016d016e0158017e0158016d0158016e017e015b0158016d016e0158026e016d017e0158018201038301018401018501018601018701018301018201038801018901048601018a01038b01018c01018d01018201038e01018301018701018201068f01019001018301019001018f01018601018f01018601018801018601018f01019001038301029001028201019101018201018a010682010c9201019301019401029301019201018201069401019501019201029501019401018c01018b01018c01028b01018c01019601019701019601039701019801018e01018301028e01019801019001018801018301028801019001018201068a01068201069101018201029101018201058501018401018301019201019901019a01019901019201019501018301018701018601018201038901028601018801018901028a01038d01018c01018b01018201038701018301018e01018201068301019001018f01029001018601019001018f01018601018801018601018f01018301019001048301018201029101018301019b01018501029b01018301018601019c01018301029c01018601019d01018d01019b01019e01019d01019f0101a00101a10101a201019f0101a30102970101a30101970101a30101a40101a50101a60102a70101a80101a90101a70101aa0101ab0101ac0101a70101ad0101ae0101af0103b00110af0103b0011086011866188601180218860118021886011802188601180218860130661886011802188601180218860118021886011802188601300218b101010f0104010d01b20101b30102b20101b30101b20101b40103b50102b60102b70103b60101b50101b20101b40102b20101b40101b20101b80101b30102b90103ba0101bb0101bc0101bd0102be0103bd0101bb0101b90102bf0101c00102bf0101c10101bf0102c10101c20101c30102c20101c30101c40101c20101c40101c50101c40101c50102c60101bf0101c70101c60101c80102c90101b50101c60101ca0101cb0102cc0101b80101cb0102cd0101ce0101cf0101d00101c80102d10101d20101c80101d30101d40101d30101d10101d40101d50101b30101c00102c90101d60102c90101d60101c90101d70103c00101d50101c00101c10102c70102b20101c00101b90101b60101d80101ba0101b60101ba0101d90102d10101da0102db0101b60101b30101b60101b30101dc0101b80101d80101dd0102c80101d30102cb0101de0102cb0101b50101cc0101df0101e00102df0101e10101e20101e30101df0101e40101e50101e60101e50101e70101e80102e90101ea0101eb0101ec0101ed0101ae0101ee0102ef0101ed0101db0102f00101f10101bd0101db0101f20101db0102d90102d30101bc0101b90102d30101ba0101d10101bd0101db0101f30101f40101f50101f60101f70106f80101f90102fa0101fb0101be0101c40101fc0101c40101fd0101fe0101ff0101f901018002018102028002028102011e018202010001020111011b01020107010d020c012901830201840201850201840201df0101860201870201880201e001018902018a02018302018402018302018402018502018b02018c02018d0201e10101e30101df0101e401018402028302018e0201e501018f0201e80101900201ea01019102019202013f018f0201e601013f019302018202011a0194020161016d026201950201ca0101960201950201c70101bf01011a011e010501020105011a01050104017a0282010611010901110107019702011101090108019802010f029702016a0264028602018802018a0201df01018702018b02018c0201990201e20101990201e20101e001019402011a01190182020140013f018f02013f0141018e02018f0201e601019a02019002019b02019102011e019402011a01190129010e021d0209010a019c02010f019702019d02019c02019e02019c020144019f0202a002039f0201a10201a20202a10202a202016301570263017f0256015502560155011b0105010201040119012901a30201050106011c014d01010202021d021001040110010401a402015101520151017a02040110020401100104011d0110011d01020104010d011101090104010a019c020144019402018202011e011a01a50201190105010e011d010101090111010f019c02019d02019702015b01a60202a702016c026b017301a802017302780175015f0275010f019d02019702019c02010901110101011d0105010e011901a502011a011e019402018202014c014b014a01a90201820201aa020129012501b101010d013c013a014201ab0201040110020f01ac020100019402011a01820201ad0204ae0202af0201b00201b10201b20201830201b30201af0201b10201af0201e20101850201b40201990201df0101860201b50201b60201e00101af0201830201740175027401e00101830201af0201e20101b60201b40201b50201df0101990201860201850201b10201af02010f0197020108010f019c02010f029802018a0104b70201b80201b90201ba0201bb02017c01af02028b0201840201860201bc020186020184020186020104011001040110011d02020201021c014d010501060119012901a302011a01820201400194020106011901bd0201be0201bf0201c00201c10201c20201c30201b70201c40201c50201ba0201bb02017f011d0204047e0158017101c602025b025a0158015b01110207029c02029d02029c02019d0201070211027f017d017f017d015f01650178017302a80201a70201a602015b01a602016c0273016b018a01017a018a0102c702019b0201e901019a0201e601029302014101c802017a018201017a013a0243013b01c902020d0405012501940201a502011901a50201a30201ca0206cb0201cc0202cb0201940101cc0201940101cd02019401011a01060119019402018202014001af0201b30202af0201b30202bc0201ce0201cf0201db0102d00201d10201d20201d30201bb0101d40201bd0101d50201cf02011a01180182020119010601d60202d70201d80201d60201d80201d90201da0201db0201cf0201d50201cf0201ce0201dc0201dd0201dc0201dd0201de0201dd0201f50101f40101f30101f601017101720180010158015b0158015b0158026d0164026b02e50101e6010141019302019402010002930202a30201820201df0201e00201df0202e002020b01e102010b01e20201df0201e00201df0203e30201e40201e50202e60202e50201e60201e40201df0202e002010b01e10201e002010b01df0201e20201e00201df0202e00201df02029302013f01e601018202019402011a01e702016d02e702016a02e601019302014101e60101c702019a0201e901019b02019002019b0201e802019a02018e0201e601018f020141010201060105010101910101c802017a01c80201050219020501180119011801a302011801a30202960101e90201ea0201960101a70101eb0201a30101a70102a30101a7010196010125011c014d0106011e01850101a201019d01019b0101bd0201bf0201be0201c00201c10201c20201c30201030a6101530165016701680161025301670168016101530161015301610262016601610265016101620153016102650161016202530161010a011101090104010d02f701068201027a01820101ac02019402034101ec0201b40202ec0201b40201ed0201ec0201ed0201c50101ed0201c50102ee0201ef0201f00201f10202f20201f30201f40202f30201f40201f50201f60201f30201f60201b40203e20201e00202e20201e102020c03e10201e20201e00201e20201f702017b017c01f702015f028201017a019101018201011c010e010101100102011001f80201f90201fa0201fb02018202019302013f01a302010601250119010e01050101010501820101c802017a018201016301560263017b02ea0201fc0201ea0201fc0201a70101eb020100011a012901a302013f01930201aa0201820201fd0201fe0201ff0201fd0201b10201800301b00201810301820301830301840301850301830301850301840301810301820301b00201800301fd0201b10201fd0201fe0201ff02012501290118011e0118011e011c011b010e02930201820201a302010001930201860301820301870301b00201810301880301b102018003018903018a0301fd0201fe0201820104f90102ce02018b03018c0301f90101ff01018a01017a03940201ac02014101940202060119011c0110021c010e0110011b0129010e0218011b01180119011a014d0106011a02ad01019601018d0301960101ad01019601017f0163027f01a70101fc0201a70101fc0201a70101fc020100012502a302011e019302018202011e01aa0201e701013f01e50101e601011a018f020129018e0302f001018f0301db01018f03018e0301da0102d20101d101028201089003048201017a0182010a910101c802017a01c8020174017d027401bb02020306cb0101b80101cc0101cb0101820104950201bf0101c70101950201960201ca0101910301950201910301950201b30102bc0102920301db02019303027a018201027a01820104940301de0102940301c60102de0101940301de0101940301c601027a028a01028b03018c0301d10102b90102ba0101d20101ce0201d10101b90102d101018c0301ba01018b0301d20101ce02018201047a01820103950301960301ed0102ae010195030197030255027f02da0101d10101db0101d90101da0101d90101ba0101b90101ba0101b60101d80101b60101b50101cc0101cb0102de0102c70101c00101b20101c70101c10102c60101c80102c60101bf0101c701019402018202011a019302013f01e6010154016201530162018201017a0182010276015d0176015d016702d70101c00102d70101c90101d70101d50101c90102d60103b30101ba0102b30102ba0101bc0101ba0101bc0101bd0102be0103bd0101bc0101ba0102dc0201de0201980302dc0201980301990301b201029903019a03019b03029a03029c03019d03019e03019d03019e03029d03010e0102011d0111010a014e010f019f03019702019c02010f011d0102010e010a0111010f014e019702019f03019c02010f01960301950302960302ee01012901a502010d01050106010d01c902030d01a50201290105010601c902010d01c902026b03a003016a02df0201e00202b50201df0201e00201df0101a10301860202a10301df0101df0201e00201b50201e00201df0201e00201860201a20301860201a20301860201fd0201a20301fd0201810302fd02018103021001040110010401100104011d0110011d01020104010d011101090104010a019c0201440104010f01b101010d01990301910302990301e501018f02018e0201e80101900201ea0101e80201ec0101a3030179015001a40301c80201820101a50302b80101cc0101a60301a70301a80301a9030102011c01aa03011d0210021d01100102011001aa03011d01010102011c010d02e501018e02018f0201e80101900201ea0101ec0101e8020111010a01090104010d02ca0206c90201ab0301c90202fe0201b10201a20301830201890201af0201ff0201b60201870201ac03018802018a0201bb0202ba0202c40202880201ac03018a0201b60201af0201870201830201ff0201890201fe0201a20301b102017201ad03018001015802a702015801a7020171016d019802019c020110029c0201100298020119011c01aa030119018c02018b0201850201840201e101018d0201e30101df0101e40101840202830201e20101b102018a0301890201850201fe0201870201830201ae0301880201b602018a02018a0301b10201e20101850201fe0201890201830201ae0301870201b602018802018a0201e501018f02013f01e60101e801018f02018e0201ea01019002019102019202019302013f018202011a01940201aa03011c011902af0301b00301b10301b20301570181010102014d011c01010105014d01190106011a012901a30201aa0201940201820201b30301b40301b30301b40301b303019d0301b403019d0302610265016101100197020198020110019802011002970201c90201ab0301c90202ca0206b101020e020d0105011c0119012501010119010601aa03012501020106011d021901aa03010e01b101020e010d0105011c011901250101011901aa03010601020125011d0106011d011901aa0301a30101b50301b60301a30101b50301f20201a30101f202027401bb020274017d02be0101bd0101be0101bd0101bc0101bd0101be0101bb0101ba0101bb0101b30101b90103b30101b20102b40103b20101b80101b90102c30101b70301c30101b70301c30101c20101b70301c20101f40201c20101f40202ba0102b30103ba0102bc0102bd0102be0103bd0101bc0101ba0102d10101da0101d10101da0101d201018f0301db01018f03018e0301f001018e0302bb0202ba0202b90202b80301b50302b80301b60301b80301850201a203018b0201ff0201b90301ba0302880302830301bb0301b30201850201830201840201830301880301bb0301ba0302880301b90301a20301ff02018b0201850201b30201850201830201840201bc0302d20102bd0302be0302bd0301be0301d20101bc03021a0125011e01ac02011e0125011a01ac02010f02bf0301c00301ba0301c003010f01830301ba0301b302048001016d0172016d018001016d01b30202af0202bc0201b30202c103015901c203017801c303017801c4030159015a02c003010f02c00301bf03010f01ba0302b30202830301b30202ba0201b90202ba0201bb02017f016d0180010172016d018001016d016b06e50101aa0201820201e70101aa02011a01190182020105011e014d011a0119011c010e01a3020202010e01a3020111010e010201110102011101a302020e02a3020102010e0102011101020111026b046c02eb0201a70101960101e90201960101ea0202a70101960102ea02019601019302013f029302011a02820201ac02018202011a02ac02013f01820201ac02013f01c50301a70102c50301960101c50301bc0301d20101bc0301d20101bd0302be0302bd0301be0301d20101bc0302c60301c70301c80301c60301c70301c60301b50101bc0302b50101bc0301b50101bc030163025702ef0201f10202c90301f00201f10201bc0302b50103bc0302820104a002029e0302a002019e03018201017a019101018201013f014101ac0201aa02019302013f02930201a30201940201aa02013f01ac020141013f01aa0201ca0301af0301cb0301b70201560181010140014101930201820201410140019302014101400182020141014001eb0201a70102eb0201a70101eb0201a302013f01aa0201940201cc0301970301ca0301ba020155017b0141018f02013f01e60101e501013f018f02014101e60101e50101e202020b01e00202df0202e40202e50202e602015f017d015f017d017f02e202010b01e20201e00202df0202e40202e50202e602019c02020f020a01110104020c010b01e10201b00201e20201b10201e20201850201e00201990201a103018602010c01e102010b01b00201b10201e20201850201e20201e00201990201a10301860201b00301970301cd0301af030156017b01820301ce0301800301fd0201b90301ff0201e20101af02018b0201ac03018602018a0201cf0301a00202cf0301d00301d10301820301800301ce0301fd0201b90301ff0201e20101af02018b0201ac03018602018a0201550197030255017f02880301d20301800301fd0201fe0201b30201830202e00101b602018902018a0201880301800301d20301fd0201b30201fe0201830202e00101b602018902018a0201bb0301810301830301b30201b00201830201840201bc0201e20101df0102e40101bb0301830301810301b30201830201b00201bc0201840201e20101df0102e401010304a3020118010e01020111011901050107011c019c020111019d02018e01019801019f0101980101a302010e011801020119011101050107011c019c020111019d020175017d016d01e702016a0164010f01d30301c00301830301c00301b30201bc0201810301fd0201840201a203018602010f01c00301d30301830301c00301b30201810301bc0201fd0201840201a203018602016d017d017501e702016a016401c60101d40301940301de0101950201960201b50101c70101fd0101db0201930301bc0101d70101950201b30101910301b20101bf0101c00101c10101c60101940301d40301de0101950201b50101960201c701010f0197020144019c02018e0301d502018f0301da0101d10102d60101d30101c90101b30101d70101c001019c020144010f019702018e03018f0301d50201da0101d10102d60101d30101c90101b30101d70101c00101d50301f20101d60301f00101a50301da0101d30101d90101dd0101b90101b80101d80101d50301d60301f20101f00101a50301da0101d30101d90101dd0101b90101b80101d80101d70301cf0302d80302d00301d10201cb0101ca0101c90101c40101f80101fd0101fe0101ff0101f00101db01018c0301d90101d10101bc0101b90101c40101fd0101f80101fe0101f00101ff0101db01018c0301d90101d10101bc0101b90101d20101d60101b50101bc0301db0101d201018f0301bd0301be0301d60101b50101b60101d90301b70101d90301b70101b60101d60101b50101b00301af0301da0301b2030157018101025701b20301b00301da0301c00101bf0101b20101c10101be0301bd03018f0301d20101db0101bc0301d20101b50101d60101d20201d10201d30201d00201db0101bb0101d40201bd0101db0101ce0201cf0202d50201fd0101db0201bc0101930301d70101b30101950201910301a90301a80301a70301a603016101530267016f016c01d10201d30201d10201db0301db0101f20101ce0201db0201dc0301d80202d60201d80201db0201dc0301f20101ce0201db0101db0301d10202d302016f016b026f016202d10201c90101ca0101cb0103c60101ca0101c90101b50101b20101b40101b20101b30101b80101ba0101bc0101b90101bb0101bd0102be0102bd0102bb0101bc0101b90101ba0101b80101b30101b20102b40101e802019b02019a02019002018e0201e601018f02014101b40201ec0201f50201f30201f40201ed0201c50101c20101c40101b70301c20101c30101b40201f50201ec0201f30201ed0201f40201c50101c20101c40101b70301c20101c30101d10201a50301cc0101cb0101b50101c80101c60101c70101d40301b50101cb0101de01016b06fd0101920301bd0101bc0101a50301d10201cc0101cb0101b50101c70101c60101c80101d40301de0101cb0101b50101d10201c80101cd0101cf0101d10201cd0101c80101cf01019402011a018202013f0193020100018202011a0194020193020100013f01b20102c70101c10101bc0101bd0101fd0101920301c70101b20101c10101b2010110019c02010a01040110010a019c02010401d70101b201019903019103018a01047a018a0103910301990301d70101b201018201017a01820106190106011e01ac0201820201180119011801820201ac02011e0106011a01a50201a302013f0141019402011a0194020141013f01a30201a502011a01190194020182020140013f0194020119011a0182020140013f018201017a0182010205011a01a502011e011a01a502011e010501c902080d01c902040d01c902028201037a018a0104970301b80201dd0301b702017f017c015602af0302b003029003047a01de0301c802017a028a01017a01de0301950201910302950201b30102dc0201980301de0201980301dc0201980301b40101b20101b40101b20101b40101b30101b20101b30102c00102bf0104c10102f701061a014d011c012501060219011c010501100105011001b60102b30102dc0101b80101d80101dd0102d30102c80101db0201bc0102920301930302e30101df0101e40101df0101e10101e20101df0101e00102ad030172018001015802a702015801a7020171016d01d103019e0302d103029e0301b80301b60301b80301b50301b80301b50301d10101bd0101db0101d90101d30102b90101ba0101bc0101b90101d90101db0102bd0101f20101f10101db0102f00101db0101b50101b60101b50101b60101b70103b60101b5010100018202011e010201c40101c50102c40101c50101c20101c40101c20101c30101c20101c3010202011b01110107010c010d022901830201850201840202df01018602018702018802018902018a0201e00101840201830202c20101f40202c20101b70301c20101f40201b70301c30101b70301c301021e01050102011a0105011a01050104017a018a0103820102c802021102090107010901110197020108019802019702010f028e020141018f0201e601019a02019002019b02019102013f018f020140013f0194020182020119011a01990201e00101e20101990201e201018c02018b0201df01018702018602018802018a0201e601014101930201e601019a0201c702019b0201e901018701061e011a01940201190129010e021d0209010a019c02010f019702019d02019c02019e02019c020144010201aa03011c011d0210021d01100102011001aa03011d01010102011c010d0203050501020104011b017401df0301bb020157017d015f01aa020182020125014a01a902014c0125010d01b101012901aa020171017e0173018001019d020197020144019e02019c020144010a010901a40201520151027a020f0110010401100105010d0225012901820201ba0201df0301ba0201df030157029e03029a03029e03019a0301b00201af0201b10201b20201830201af0201b3020141010001940201930201e60101e501019702010f0108010f039c0201980201060125011e014d011c01ac020194020100011a018202017a01820103840201860202bc0201840201860201af02018b0201af020140018202011a0194020106011901070111029c020107019d02019c02019d020107019c02019d02011101070111014d0102011c01010105014d01190106011a012901aa0201a3020194020182020162026d0172017001550170045501700155027004550170015501a40301e00301a30301e10301820102e7020171016e0171015a0104011d020403c80201de03017a028a01048201017a01820102920201e90101eb0101ea0101e80102e50101e70101e50101e601013a023b014301190106011a0194020182020140019402011901a50202a30201d50201d90201cf0201da0201d80201d70201d60203d80201db0201cf0201ce02011a01190106011801820201e60201e50201e60201e50201e60201e40201e50201e40201df0202e30201df020205010601020101018a01017a028a0101c902010d02c902010d01c902010d01b10101a302011801a3020118011901a30201190105011801050119010501c2030159017801c103017801c30301c4030159015a02a301029701029601019701017201710180010158015b0158015b0158026d01bd0101920302bd0101bc01027f017d027f017a03820101a20102e20302a20101e203018a0104b202010b01b002010b010c01b302010c010b010c01c50102ed0202c50101ec0201ed0201ec0201b40201ec0201b40202eb0201e30302eb0201f00201fc0201e00202e20201e00204e102010c02e102010c01e20201e10201e20201e00202e20201e00201e20201f70106820102c802024101930201e60102c702019a0201e901019b02014d011c010101100102011001ac0201aa02011a019402010601190125010e01050101010501aa02018202019302013f01a302011a01000129017401bb0201df030157017d015f011801290125011e0118011e010e011b011c010e01dd0201800201dd0201800202dd0201fe0201fd02018a0301890301b10201800301b00201810301880301860301870301820301e40301e50301d80302e40301d703017a01c802017a01820101f90101f80101f90101fa0101fb0101be0101c40101fc0101fd0101c40101fe0101f90101ff01018b0301f90101ff01018c0301ce0201f901027a02de03017a011c011901060110010e011c0110021b010e02290118011b01180119011a01e60302e70302e60301e70301d60301e80301d50301dc0302f40201f20101e90301db0101f00101da0102d30102a50302c80101f20101d901018c0301d503018c0301e80301f402018202011e02930201a302012501000125013f01e70101aa0201e50101e601011a018f02012901d60101d10101d60101d10101d60101d50201d10101bd03018e0301bd03018e03029402011a0119011a010001060194020119011a0119011a019402011a010601000119019402011a018001016d05d70301ea0301d70301ea03019a0301eb0301a60101b80302a60101b80301a60101820201a3020100029402011a01a3020194020100018201041a019402021a01a5020194020119011a01a50201ea0202a70101eb02039402011a019402011a01a502011901940201a502011a017a01c80201910101c80201880101a10202880101ec0301a102019d0101ed03019d0101560164015702550254015f025401920302bd0102bc0102560357016401b20102990302b80101a50302cc0101ee0301c80301c70301ee0301c70301ee03010001e601018f02010001970301ef0301ca0301af0301560181010105011b0105011c01050111011c0111019d020111019d02021b01050211011c019d0201050111011c019d020111019d0201f00201fc0202f00201fc0201e303011b010501010111011b01010105011101cd0301af0301b0030197030156017b01e70301960302e70301ee0101e70301b70101d90301b70101d90301b70101d60101d90301d60101d20101d60101d20103db0101d20101da0101d201018f0301da01018f0301be03018f0301be03025602b70201970301ca03026e0173026e01d20101d60101d20101d60101d20101d60101d90302b70101d90301b70102810302fd0202a20302860203a20301fd0201810304c00302d30301f003010f03d30301c003018103029b010650017901a30301a40301c80201820101810301c00301810301c00301d30301f003010f03d30301810301c00301810301c90301e30301f00201c90301f10302880101f10301c90302e30301f002016c016b016c016b03c60201c203017e01f20301c6020178015a0159025b018f0301be03028f0301be0301da01018f0301da0101d20101db0101d201029801018e010190010183010111020f0197020111010f011101970201af0202b20202810301860301880302bb0301810301b00201af0201bc02019d0101f303019f01019b010157016301570163017f017401b20201af0202810301b20201880301860301880301bb0301810301af0201b00201bc0201af0202e00102bc0201af0201e20101ee0201a10201f20201f40301ef0201870101f40301870101900101ba0301870301820301ba0301880301ff0201d20301b30201850201b302018302025901c203017302ba0301820301870301ff0201ba0301850201880301b30201d20301830201b30201830201fd0201840301850301fd0201820301b10201ce03018a0301e00101b90301e20102fd0201850301840301b10201fd0201e001018203018a0301ce0301e20101b90301e20101e30301eb0202e30301f00201fc020173026b016a010b010c020b01b302010c01b202010b01b0020156016401560164017402f50301a10102a10201ef0201f60301ef0201a00101ef0201f60301a10201a00101a10101a10201a10101d10101d60102d10101d60101d50201d10101bd03018e0301bd03018e0302c80101d20101d10101d30101d10101d30101d40101b30101d40101d50101c00102e40301f70301e40301f80301e50301f803018a01040601190106011c01050110010501100101010e01100106012501010110014d0106012501bb0202ba0202b90202bb0202ba0202b90202190125010e0105010e0101010e0101010e012501190105010e0101020e019703015502970301cd0302e80301f40201dc0302d50301f20101d60301e90301db0101f00101da01027f02970302dd0302f10101f00101f80101fa0101f20101c40101f90301c40101fc0101f10101f80101f00101fa0101f20101c40101f90301c40101fc0101820104c80202910101c802018201047a028a01017a018201048a01047a02820102c80201fa03017a02de0302c80201fa0301030e9003047a01c802017a01820101de0301fa0301c80201de0301f10201fb0302f10202fb0301820108c80201de03017a01de03017a02fa0301c80201a90201fc03014c019a0201e501013f01ac02010d020c017a01de03017a018a01027a018a0102960102ad01028d0301a701010c010d023f01ac0201e501019a0201a90201fc03014c0129010d01ac0201820201e50101a90202e50101820201ac020129010d01af0301ba0201ef0301df03015701810101030573015b027303fd0301f80301fd0301f80301fd0301f80301030a820102de0301c8020119011e01a30201940201820104a302011e011901940201910101c802038202010001e60101e50101b00301970301ca0301af030156017b01eb0101ea0101ec0101e90101e80102e50101e70101e50101e60101cb0301ba0201df0301af03015701810101b90201b80201b70201ba0201bb02017c011a0129011e010e0105011a010e01050129011e015701df030197030155017f015f01aa0201e50101820201e701011a01aa0201190182020105011e014d011a0119011c01990301910301d70101b20101fd0101920301930301bc0101d70101950201b301019103018201057a02820101bd0101bc0101fd0101920301d00201d00101c80101ce0101d00101ce0101c80101b20101bf0101c00101c10101c70101c00101910301990301d70101b20101d00201a50301b80101cb0101c60101b50101cb0101830101e203018301019c0101c60101bf0101b50101c80101950201ca0101bf0101b70201b80201b90201ba0201bb02017c01b702017f01970301b80201dd0301c60101d40301940301de0101cb0101cc0101c70101b20101c10101c00101920301fd0101bd0101bc0101a50301d00201b80101cb0101b70201cd0301c5020197030155017f01fd0101930301920301bc0101c60101c80101b50101bf0101d70101b30101950201910301c00101bf0101b20101c10101d40301de0101cb0101cc01018201017a03d00201c60101cb0101b50101a30301e00301e10301a403018201020a01440109019c02019e020144019d020197020161027701620276015d016201610162017601750176015d0175017b0175017f0174016301640157017f0164015701750176027f0162015d01740164025701c20301c10301c20301f203017801c303015901c4030159015a01ea0301e70301ea0301e70301ea0301fe0301b40301fe0302de0301c80201910101c80201950201b50101ca0101bf0101c60101940301d40301de0101d90301b60101b70101d60101b50101d20101bc0301da0101d201018f0301bd0301be0301f80302e70302f80301b30301e70301b30302be03018f0301bd0301d20101da0101bc0301b50101d20101d60101b60101d90301b70101bb0102d40201db0101bd01018c0301d50201da0201db0201ff0301d70201d60201d70201db0201da02018c0301d50201bd0101db0101bb0102d402016f016b026f016202e90201fc0201eb0201fc0201ea0201fc0201be0101bd0102bc0101ba0101bc0101ba0101b30102b20102b401019101017a01820106be0101bd0102bc0101ba0101bc0101b30101ba0101b30101b20102b40101c20101b70301c30101c40101c20101c50101f40201ed0201f30201ec0201f60201b402018004017602800401f70202b40201ec0201f60201f30201f40201ed0201c50101c20101c40101b70301c20101c30101cd0101cf0101ce0101d00101c80102fc0101be0101f90301fa0101f20101f90101bd0101ce0201d10101d20101d30101ba0101fc0101f90301be0101fa0101f90101f20101bd0101ce0201d10101d20101d30101ba0101910302990302f40201dc03018c0301f20101d90101db0101c80101d10101dc0101ba0101b30101b60101f402018c0301dc0301f20101d90101db0101c80101d10101dc0101ba0101b30101b601015d016d018001016201cd0301b70201c5020197030155017f018e0301f00101bd0301db0101d10101d20101d60101c80101c90101d40101d70101d501018e0301bd0301f00101db0101d20101d10101d60101c80101c90101d40101d70101d50101a203018b0201860201fd0201af0201810301b30201c00301ba0301f00301bf03010f02f00301bf0301ba0301b30201c00301af0201810301fd02018b0201a20301860201ba0201b90202ba0201bb02017f0111019c02019d02011b010701050111011901020118010e01a30201bb0202ba0202b90202a3020118010e01020111011901050107011b019c020111019d0201e10201e00202df0204e30202e50202e602015901c60201730178018104017801c6020159015a015b01e10201e00202df0204e30202e50202e60201880301ba0301860301b90301b20201a20301af02018b0201e001018c0201df0101e10101880301860301ba0301b90301a20301b202018b0201af0201e001018c0201df0101e10101850301830301fd0201b00201b10202e00101a203019902018902018c0201870201ba0201b90202ba0201bb02017f010c01e102010b01b30201830201e20201e00101e00202b60201df0201b50201e20301830101900101f60301850301fd0201830301b00201b10202e00101a203019902018902018c02018702010c010b01e10201b30201e20201830201e00201e00101e00201b60201df0201b50201820301860301ba0301b00201ff0201b10201850201e20101840201890201df0101870201820301ba0301860301b00201b10201ff0201850201e20101840201890201df01018702015b0358027101820201a302013f01930201aa0201940201a502011a019d03019e03019d03019e03019d03019e03013f01ac02010001a302011a0106014d011a01ac02019402011a01aa02021a01a50201940201a302010001ac02013f01f10201f50301c90301f40301f10201870101f103018701019001015401620153016201540162015301620173016a016b017301570164025701e60301950301e60301950301ab0102960301820401c5030164015602640174025e01540162015401f80201fb0201fa0201f902017401bb0201df030157017d015f01970301570155017f015f01830407eb0301840402ea0302840401830407c40201ba0201c40201ba0201bb0202550270015601550154016501620154026202540160015f015e015f0254025e0162016f01530154016301570263017f02850401860401870401880401630157026301800401f7020280040176025f015c015f0160015c015f025e0154046401630264015703640156015502620154016201540162015301620254015d015c0154015f0154015c010f01b101024e017401750274010306d30101a50301d30101a50301c80101f20101d901018c0301d503018c0301e80301f4020154015f025401620265015402620154016201b90202ba0202bb02017f01de0301fa03018904027e015b01580172016d016a016b015401530162025c0154025f017901a40201510150017a0279018a04018904015001de03017a0175015f02750174017f017401570274016101670166016501820201e50101e601010001570164027f017401750163017501760262015d0162027f01750176025d0162026101760175017b017401640157026401770162016102550264027d0176026101c903018b0402f102018c0401f002018001016d015d016201970101960101a30101970102a30101ea0201fc0201ea0201eb0201a70101eb0201570456028c0401a701028c0402a701018a0401790150018904017a01de03027a01500189040179018d0401df0301ba0202df03015702c10301c20302f20301c3030178015901c4030159015a01720380010172016d01e20201e002067a018201017a01c80201c203027e017301ad0301580171017203740257016401560250018d040179018904017a01de030162015402620277015b0358027101570164015702560355016b03a003016a027f0175017f017d015f025601570256015001790250017a02610166016f016101660165017a01c802017a01820101660161056d01e702016d01e702016a02530177016104620154015d01530162015301620154025d015401620158017201580172016d02580272026d0265016102670161016c01540153016101530161015301610153026101540153017701610366016101660161037701610166016102660161016f018e04018a04018d0401890401c80201de0301890401c8020250018d04017901eb0201f00201e30301eb0202e303015001fa03017a0189040179018d04015602570464015701cc0302ba02025101a40201790150017a02820101a40301820101e10301a30301e0030155027002550670015501700155017402570356016402560164015601570156016401550164015501570174026301560263017b02ca02065f015c0154035c015f0154035f0263017f026301fc02018b04018c0401fc02028c0401a70101a30102ea0201960101ea020174025701640155027601810102760167027f0163017f0163015602fd0301f80302fd0301f80301fd030173017e01710180010154026202540153016201540262015401530173018f040173015a0173015a0173038f04015a0173015a0173019703017f02970301dd03022901820201250105015502560170015503ba0202b20301b00302b203015702c2030173017e01c2030173025b0273025b0173025b0173015b0173015b0173027d017f027d015f028201017a01c802017a0158025f0276025d026702ba0201bb0202ba0201b90202680158015b016801ba0201bb0202ba0201b90202810201800201810201800201810201800201f701067d017f027d015c019004015b02680169017d01740275015f016001750160015f017d0174027301ad030180010173016c0167016c016e01e702016c0267016e01e702015a01a70201730158027201ad03018001015a017301a7020158027201ad03018001017302800101ad030159017302c2030155017f0164017f017d025c0161015c016001f70201620161016f016b019104017f016401560174017d025f016101740157017c01810101760180040167016f017f0164015601740175017d015f0177016101800101720162017201800101610162017201620167017203670162015f0161017d027f017401640156015c0161017d027f0264015501580153016701ad03015801ad03016701530161018001026201800102610162017b01630157017f01f7020175015f016501f701065b01690168015b016b0191040161016f0162015c016001f702015f0177017d01750174017f016401560173016e0273036e026d01620161018001016d01800101610162015f016501f7020175017f017b0163015702640257017b01630157017f017d025f015301630157017f017d025f015301560163017f017b017d01f702015f017701570174017c01810101760180040167016f016d01610162018001026d0161016201570174017b017c01f702025f0165016e01a6020173015b016c0167016101680173016a0167026a01680173016e01610167016c015b017301a60201570163017c017f018004017c017d015c016f01800102610162018001026101620165015f01f702027c017b0174015701f702018004015c01760161015d0167019104017f01560163017f017d025f01610172016701620172036701620177015f017d01f702017f017b01630156016b017f017d016b037f0164017f01550174017d025f0161016b0164018101016b016c0163016b0174017d016b027f0181010164016b026c0163017d0174016b037f015f017d0161017d017f02630156016a016401810101a003016b0164016c01630175016b02740164018101016b01a003016a016401750163016c016b0274017d0161015f017d0174017f01640155016f015c018004017d017f017c0163015701860101870102860101870101860101bb02017f01b70201ba0201c50201c40201b70201cd0301c5020197030155017f01910401670161015d0176015c01800401f702017201ad0301670162016701ad030172016201f20201ee0201f10201c90301ef0201920401b90201b80201b70201ba0201bb02017c0158015b016801530168015b01580153015b016e01690173016e0173015b0169017f017c01b70201970301b80201dd0301970301dd0301b80201b702017f01b702017c01ca0302b7020197030156029703017b015501ba0201ca0301cc0301970301cc0301cd0301ba020155017b01af03018101015601970301ca0301ef0301ba0201b90202ba0201bb02017f016d0154017d01720158015f0154015f01580172016d017d025f0157017401df0301bb02015701970301df030155017f015f016d0175017d01e702016a0164016a0175016401e702016d017d01d70301ea0302d70301ea03019a0301810101af03015701df0301ef0301ba02010d01b101010d01c90201eb0201a30102ea0201930401a701017b015601970301af0301ca0301b0030153016101530167016f016c016d038001016d01800101f10301880101900101f40301c90301870101ef0201f50301940402f00201f10201ef0201e30301c903016b066601610566016101870101950401980101870101980101870101cf0301d70301e40301d703019e0301a00201cf0301d70301e40302f703015b017101c60201a70201810401a70201c602015801ad030173015f01f702015f01f702017b017c01c6020171015b01a70201810401a70201c602015801ad03017301d00301d80301e50301d80301d00301d10301d00301d80301e50302f80301110104020a010f019c02010f019c0201c602015901730178018104017801c6020159015a015b018701018501019801019604017a01fa030189040150018d04017901ca02065601640155026401560155025001790250017a028e04018d04018a0401890401c80201de03018d0402890402550164025501540162015301620164015701640157027402640156028c0401ea0201eb0201fc0201eb0201a70101eb0301840402ea0302840401620165015404620254025f015e0157016301570163017f017401620153016f015401af0301ca0301cb0301b7020156018101018704018604018504018804017d017f0174017501600161017f0157015501940102f401039401015f0160015f015c015f025e015c015404570264015702630164026301620154016201540162025301620154015d015c0154015f015c015401a00101a10101870101a10201f403019c0101840401a90102840401970401a501015f02540262026501540162015401620154017e0158015b0172016d016a016b0162015401530162015c015f0154027c0174027b01b00301af0301b00301af03015602a30301e00301e10301a40301820102740175017f0175015f0274016b027401a303017901980401a40301de0301820101ea0202fc0201eb0202a70101b40301990402b40301990401b40301a90102840402970401a501017d0176026101b20301b00302b20301570275015f027d017f02570456027f016b027f015d016d0262018d040179015001890401c8020280010172016d017203820104f20202f00203f202016b046c02f503019c0101870101a00101ee0201a10101f20201a001019204017203ad0301710158015f017d015f01f702017b02c80201de030198040189040179018d04016201770162015401620154015501560357036401660161016f01610265019003045b0273046102660161047701530161035d0154016201530162015301540262015d0154016201f00202f10201f00201f10201f00201610167016c01610265017a01de0301c80201de030166016f01610474018101027401570274015702740181010262026002f70202600162026001f7020264017f026401570164025701b101020f014e01c50302a60102c50301a6010168025b0158015502970302cd03027d01740275015f0160017e015b0272016d016a016b017e015b0272016d016a016b01750160015f017d017402990102a20102990101a201015a0173015a0158017301ad030158018001015a02730158017301ad030158018001015c019004017d027f027601670276018101026b0264046a026b046c02820104530271015801f60201b40202f60201b40201f50201f30203f4020363026c02ba0202550272025d0162019b0102cc02039b01017d026d025f0158025f01690168015b02f00201e30301f00201f10201f00201f10201930401ea0202a30101eb0201a30101620272016d015f0175025f0173017e018f04015a0473028f04017e015a0473016e0273026d027d025b017e015a015b015a015b0173015a015b0173015b015a015b017e0106014d011c01060119014d011801060119016d038001016d018001016e0173016a016901ac0101e30301c903028b0401f10201580171015302520179018d0401a402018d040179018201017a01de03017a01a4020179018d040152018d040179015301620254016201540153016202540162015401640363016403630179018a04018d040179028a04016401630174016402740163016401630174026401ee0202f00201f10201ee0201f10201890401de0301c802019804018d04017901550256025501640157016402630174026401630164025701fa0301de03018904027f0264025601640157015602a40301820101de0301980401a303017901640257026a0173016e016901e20301f60301850101a201017b0175017d01760177016102d10302800203d103016401740264017b0174017b0175016402570263017f02630156023f01ac02018202013f0158015b015a015b01c602015b01c6020158017e017101e601014101e5010193020100019402018201088b0401f10201f00201ac0101e30301f10201c20301c602017e01f203017801c6020159015a0159015b019f0101f30301cc0201980101f303019b01019d0101850101f30301cc02015c016001f7020162015c016f0161016b01910401740157017c01810101760180040167016f01a3030179018d0401e003017901a30301820104e00301a303017901a303018d0401790155017f0164017f017d0290040161017f0164015601740175017d0160016501f702018004015c01760161015d016701910401570174017c01810101760180040167016f015c01f70201600162016f0161016b019104017f017d027f025701560174017d0175015f015301c50201ba0201c40201b70201cd0301bb02017f0197030155017f01570163017c017f018004017d019004016f01af0301ba0201cb0301df030157018101017b016301570174017d0175015f015301550164017f027d0290040161017f01630157017f017d0175015f016201570174017b02f702017d015f01530163017f025601ba0201b90202ba0201bb02017f01b90201ba0201bb02017f01600165017d0175017f01740164015601b00301af0301b10301b203015701810101bb02017f01b70201ba0201c50201c402015f0153017d01750174017f01570156018c04018b0401c90301f10201fc0201f0020167015301710172017101530167017201560163017f017b017d025f01530161015d017201800101610180010172015d016e0273026e0173026e015f0153017d01750174017b0163015701ba0201b90202ba0201bb02017f0163017f0157017f017d0175015f0162015f017f0157015501970301df03018404029b03029704019b0301910401670161015d0176015c01800401f7020155017b01970301ba0201cc0301cd03016d02610162016c0263026f019004018004017d017f017c016301570153015f017d01f702017b02740157016d0261015d0161016d025d017d0161016001750174017f015701550153015f017d027f017b01630156016d025d01620181010164016a016b02640154015f01580172016d017d015f017d0165017d017f026301560161015d016d0261016d025d0167016101650167016101620161016201610167016c026b016a0169016801660158015f01540172016d017d016d0261015d0161016d025d016b027d016b0174016b027d017f017d016b027f016b01750174016b016c0163015d016701720467015d01680158017101530171015801680153016d0261015d016d0261015d016b0181010164016b016a0164016b0174017d016b027f016e015b01730168016b0164018101016b016c0163015a017102e702016e01dc0201dd0201de0201dd0202dc02019a04019b0402c603019b0401c603019e0302fd03039e03018c0401ea0201fc0201ea02018c0401eb0201820101c802017a018201019a0301ea0301eb0301d70302ea03019c04019d04019c04019d0401d10301800201f7010c9e04018801019001019604019a03019e03019a03019e03019a03019e0301800201ee0302800201ee0301800201a10101f60301980101f603019301019401019f0402a00401a10401ee0301800202ee0302800201de0201dd0201a20401dc0201a30401dc02019d03019e0302e403019e0301e40301880101a101019b01019e0401a30101a70101a30101ea0201960101ea02019901019501019201019a01019003048201017a01820106f60301830101840101a10101c60301a40402c603019a0401a50401d70301ea03019a0301ea0301d70301ea0301ee0102b40303ef0101ee0201a20202ee0201f20201ee02019a01029f01018501019b0101830101f603019001018801019e0401830101840102830101f701069001018e0101980101830101f00201e30301f00201f10201f00201f102018901018601018701018601018b01018901019604018c0101ca0206e60301f70302e60301f80301820401f7010cef0202f00202ef0201f00201960101ad01018d0301960102ad01017a01c802018201028901018b0101fb03018801018b0401fc02028c0401fc02018c04018b0401f10202ac0101c90301e30301ca0206980101830104840102a10101c50301a60102c50301a60101c50301940401f10202ef0201f00201c90301930401a70101ea0201a30101eb0201a30101f701068601019001018701018e0101a10101f603018401019e04018d0101fb03018b0101880101e60301990402e60301990401e60301ef0201e30301ef0201f00201ef0201f00201ea02018d0301a60401a70101ad01019601018601019604018901019c0101f403019c0101870101a10201a10101a00101cc0201e20301cc0201e20302cc0202e20302cc0201e20301cc0201960301c50301ab0101950301ab0101950301ea0202930401a30102eb02019b0101cc02029b0101cc02019b0101820104ea0201eb02018c0402ea0201fc02018301019f01019801019b0101f10301900101880101f40301c90301ef0201f50301870101940401990101f40101990101f40101990101f40101e90101920201eb0101ea0101e80102e50101e70101e60101e50101a10101850101840101f60301ed0101960301950301ed0101950301ae0101dd0201800202dd0201800201dd02019e0401980101f60301960401eb0201f00201ac0101fc0201f002018c0401f7010ce203019b0101850101f603019f0101cc0201a20101a10101850101870101f102018c0401f002018b0401c903018b04018a0104c50301960101c50301a70102c50301a20201ee0202a20201ee0201a20201950301c50301ab0101aa0101ab0101a90101aa0101a90101a501018201049d0101a20102e20301a20101e20301f303019d0103e20301850101cc0201e20301a10201ee0201f20201f40301870101ef0201870101f40301900101e40301f80301e50301f80301f70301e40301f303019d0102f30301ca0206950301e60302950301ab0101820401ab0101960301c50301a70401fe0302a70401fe0301840401a704018404029001018601018f0101830101f10201f20202f10201f20201f10202f00202f10202f002018c0402fc02018b04018c04018b0401f00201e30301fc0203f002019c0101830102900101a00101ee0201f20201a10201940401a10201940401a10202ee0201a00101f202019b0106f70106aa0101a90101a50101aa0101a90101ab0101950301ab0101c50301ca02069c0101880101860101900101e20301f60301900101830101f303019d01019b0101850101f30301cc0201e20301830102e20301f70106fc0202ea0201e90201fc0201eb0201a70401840402a70401840401fe0301a70401fe0302a201019d0102a20101d103019e0302a00201d80301a00201d103019e0302a00201d80301a00201a201019d0102a20101a804019a0302a80401b503019a0301b60301a80401b60301e20301cc0201850101e20301cc02019d0101a20101e20301eb0202a70102eb0201a70101a10101830101f603018701019f0101830101a10101a20101dd0201800202a20401800201a30401a002019f0201a002019f0201a002019f0201f70106a904019c0401d10301a904019c0401a002029b0401d103019b0401a002019b0401800201a20401a30401800201dd0201800201f70302f80301f70302f80301aa0401f70302cf0301d00301d80302d70301cf03018404029b0303970401960101a70101ea0201a70101eb0201ea02019b03018404019704019b03018404019b0301f701189b04029a0401c603019b0401c603019d04019c04029d0401d10301800201a20401dc0201a30401dc0201de0201dd0201ae0201ad0201ae0201ad0203a70102960101ea0201eb0201ea0201f10202f00202f10201e30301f00202e30301f102018b0401f00201ac0101f10201e30301c90301f00201f10202ef0201f10201fd03029e0302fd03019e0301ae02019a0302ad02029a0301ad0201ae02019a0302ad02019a03013c01ab020142013a011c014d011a012501e30301eb0201fc0201f00202fc0201ad02019a0302ad0201ae02019a0301ad02019a0301ae02019a0301ad02019a03019e03019d03019e0301e403019e0301e403019a03019b03029a03029c0301ee0301c80301ee0301c70302ee0301f7010c980301dc0202980302de0201c90301920401ef0201f20201f10201ee0201a504019d0402a404028002019d0402a50401a40402800201ee0201a20202ee0202a20202ee0201a20201ee0201a20201ee0202f00201ef0201f10201f20201f10201e60301990402e60302990401ee0201f00201940401f10201f20201f10201820108a70101fc0202a70102fc0201ab0401940102ab0401940101ab0401ca0206970101960101970101a30101970101a30101ad0101960102ad0101a701018d0301a10101a10201a10101a10201f60301a00101a60101990401a60101990401ac0401990401e00101af0202e00101af0201bc0201e20101a60102990401ac0401990402cd0201940102cb0201cc0201940101cc0201cb0201cc0201830101f60301a10201a00101830101ef0201a00101ef0202a00101ef0202a00101830101ef0201830101a10201f60301f002018c0402f002018c0401f002019d0102860102ec0301a20201860101a20202ef0201c90301f00201f10201940401f102019d01018601019d0101860101ec0301a20201860101a20202980101cc0202980101950401cc0201950401cc0202980101cc0201980101950301840401970401950301840401960301f20201a30101f20201a30101f20201b50301a30101b50301b60301eb0201f00201eb0201e30301eb0201e30301a80401b60302a80401b503019a0301a804019a0302a804019a0302a804019a0301b50301a80401b60302f20201f00201f20201f00201f20201f002019a0302a804029a0301b50301a80401b60302b30302b40301b30301b403019d0301b403019d03029b0101f603019b0101f603019b0101f60301ee0101ae0101ed0101ee0101ed0101ef0101810202800203810201800202810202800201810201e20301a20101850101f60301d103019e0302d103029e0303a00201a90402d80301f10201f00202f10201f00201f102018701019801028701029504018b0401f002028c0402f002028c0401f002018c0401f002018b0401b40301ee0102b40301ef0101b40301800201d10302800201d10301800201ef0201a00101940401a10201c90301f403018c0402f00201eb0202ea0202a604018c0401f002018c0401eb0201ea0201eb0201ea0201a60401a00102a10101940401920401f10201ef0201c903018b0402eb02018c0401eb0202a30101c903018b0402eb02028c0401eb0201a30101a00102f60301f20201ef0201f10201f00201ee0201f10202940401f50302870101f50301940401ee0201f10202a00101a10101a00101940401f10201920401ef0201f50301a10201870101f20201c90301f10201e30301a00101f60301a00101f20201ef0201f10201f00201ee02028b0101a00101ee0201830101a00101830101f60301ca0210f00201fc0202eb0201ea0201a701019601018d0301f60301ad0401e20301f30301f60301e20301ad0401f00201fc0202eb0201ea0201a701019601018d0301f50301870101a10201f20201c90301f10201e30301f60301ae04019f0101af0401f60301ad0401f60301ad04019f0101af0401f60301ae0401f00201fc0201eb0201a70101ea0201960102f00201eb0201fc0201a70101ea02019601020304f60301a00101cc02019a0101830101ae0401830101ae0401e20301af0402e20301f60301ae0401cc0201a00101f603019a0101830101ae0401f60301e20301af0401ae0401830101af0401e20301ae04018b0101a00101830101ef0201f00201ee0201f102018b0101830101a00101ef0201ee0201f00201f10201f40101cb0201940101cc0201990101e20301a20101880101860101ec0301a20201a10201ee0201a20201e70301a70401fe0301840401eb0301ea03019a0301f40101940101cb0201cc0201990101e20301a20101e203018c0101f30301f60101f60301f60101f30301a00101e20301f60101f303018c0101f60301f30301f60101a00101880101ec0301860101a20201a10201ee0201a20201f00201ef0201f00201ef0201f00201ef0201f603018601018701019b01018701019b0101980101cc02018c0401a70101fc0201f002018b0401f10201f00201f20201cc02019801019b01018701019b0101870101f603018601018c0401fc0201a70101f002018b0401f10201f00201f20201950301aa0101ab0101a501019704029b0301f30101b00401f60101b10401b00401b10401ab0401940101b00401940101ab0401b10401b00401b10401f30101f60101d10301d00301cf0301a00201cf0301a00201f40101f50101e203018c0101e20301f50101f401018c0101990402ac04019b03019d03019a03019e0301ad0101b60301a70101ac0101ad0101b60301ab0101b20401ea0201e30301ad0101b60301ad0101b60301ea0201e30301ab0101b20401a80101a90101ad0101ea0201b30401ef0101ad0101a90101a80101ea0201b30401ef0101e70301fe0301a70401840401ea0301eb03019a0301b30401ef0101930401fc0201ab0101b20401930401ab0101b20401fc0201b30401ef0101990401ac04019904019b03019d03019a03019e0301950301ab0101aa0101a501019704029b0301e70301b30301b403019d0301f803019e0301fd0301a80402b503019a0301ae02019a0301ae0201a60101a50101a40101a70101a80101a90101a40101a50101a60101a70101a80101a90101f80301fd03019e03019d0301e70301b40301b30301c60301a404018002019b0401d10301a00201a90401d80302a90401a00201d103019b0401800201c60301a40401f70110eb0201ac0101f00201fc0201f002018c0401960101a30101f20201b60301c50301b80301a60101f70110ac0101a401019601018b0401a60101a50101960101a40101ac01018b0401a60101a50101a80401b50301a804019a0302ae02028801018c01028f01019001018d01018801018c01018801018c01018f01018d0101900101880101fb0301f102018b0101880101ac0101a401018b0101f10201fb0301880101ac0101a40101960101f20201a30101b60301c50301b80301a60101dc0201980301dc0201dd0201a30401800202810202800202a30401dd0201dc0202980301ed0101960301ef0101b40301ee0101990401e70301e60301ed0101ef0101960301b40301ee0101990401e70301e603019e0301a00201d103018002019f0201ee0301c60301c803019e0301d10301a002018002019f0201ee0301c60301c803018301019c01019604019c01018301019604019c0102cc0201980101830101e20301cc0201830101980101e203019d01019b01019f0101f30301980101850101870101960401fc0201ea0201eb02018c04018b0401eb02019b0101830101a20101880101900101f603018701019604019f0202c603029f0201c60301f701069e0401900101880101960401eb0203ea0202a701017a01c80201820102980101f60301a10101f60301b40302990403b403015b02680169019b0101a101018801019e04019f0401a10401a004019f040194010193010162015d017202e20301a20102e20301a20101e20301f60301840101830101a10101a40401c60301a40401c60301a504019a04019e0401880101900101f603018301019f01018501019b01019a0102840102830102960101a70101ea0201960101ea02019601019b03028404029704019b03018901018601018701018601019604018b01018c0101890101e60301f70302e60301f80301820401870106fb03018b0101890101880101f10201f00203f10201f00201f60302860102f60301860101ca0206f702015f027d017b02960101a70102a30102a70101830101980101830102840101830101840101a101016b027f029001018701018e0101860101f60301a101018401019e04018b0101fb03018d0101880101ef0201e30301c90301f00201940401f10201f00202ef0202e30301ef02018d0301ea0201a60401a70101ad01019601019c0101860101960401890101a20101990101a20101990101a2010199010194020141010001930201e50101e60101ab0101c50301960301950301ab0101950301f10202f20201ee0201f00201940401860101870102860102870101fc0201f00201f102018c0401c903018b04019b01018301019f0101980101990101f40101990101f40102990101840101850101a10101f603029801019e0401960401ef0202a00101a10201ef0201f60301f50301a10102f70106a00101f20201920401a00101a10101ee0201870101f503019c0101f60301e203019b0101850101cc02019f0101a20101a101018501018701019101017a01820102a201019d0101a20101e20301a20101e203019d0101f303019d0102e20302850101cc0201f303029d0102ca02068f0101860101900101830101a60102b80303a601018c0402fc02018b04018c04018b04019001019c01018301028201048601019c0101900101880101e20302830102f7010ca201029d0102a201029d01029904019c03019904019b0302990401850101cc0201e20302cc0201a201019d0101e20301a10101f60301830101870101a201019f0101830101a1010100028f0201e60101960301950301960301950301960301ee0101f7010c9c0401a90401d10301a904019c0401a00201c603019f0202c603019f0201c603015e01540162015401ee0101e70302960302e703018301019b0101a20101880101900101f603018701019604019003088c0401f002028c0401f002018c0401980101f60301e20301850101e20301f603019801018501019b0101f603029b0102f60301c70301c60302c70301c60301c80301980301dc0201980301dc0201980301de0201e70301e60301e70301e60301e70301e603018501019b01019d0101a201016b027402a20201a10201a20201a10201f20201f50301f00201ee0202f10201ee0201f102018c0401a701018c0401a701018c0401a70101970101a30102970101960101970101860101f60302860101f603018601019f0101980101cc0201f303018301019c0101830101e20301940101ab0402940101ab04019401018801019c01019604018c0101fb0302f10202fb0301f102019604019c01018801018c0101f40101940102f40101940101f40101830101a00101f60301a00101830101ee02018b0101ee0202ed03019d0102880101f50301ec0301a10201880101a10201f10301870101900101f40301f10201c90301f50301870101c90301a70101f20202a70101f20201960101f20202a70102f20201960101a60102a50102ac0401e40301990401e403019d0301a50101a60102a50101ac0401e40301990401e403019d0301eb0201e30301f00201fc0201f00201fc0201ba0202cc03028904018d0402890401fe0302b40301e70301fe0301ea0301e70301ea0302e70301b30302e70301b30301f80301e70301f80302ca020cf20202f10202f20201f10201a10201f40301c90301ef0201a001019404019e0301a002019e0301a002019e0301a00201a90401d80301a904019e0301a002019e0301f701069904029c03019b03019904019b0301840401960301950301840401950301970401630164017402eb0201a70101ea0201fc0202ea0201ca0206eb02018b0401eb02018c0401ea0201fc0201a70101eb0201fc0201ea02018c0401eb0201d103019b0402a002029b0401f7010cd80301e50301e40301d80301e40301d70301de03027a02820106c80201de03018201048a0104a004019f0402b404019401019501029901019401019f04019501019f0401a00401950101990101820110910101c80201de0301c802017a01de03027a018a01048201047a02de03017a019e0301d10301a002018002019f0201ee0301c60301c703019e0301a00201d103018002019f0201ee0301c60301c70301ae0101ee0101950301b40301960301990401e70301e60301ae0101950301ee0101b40301960301990401e70301e60301810201800202dd0202de0202980301810201800202dd0202de02029803018e01019801019f0101980101a70101f20201a30101b50301c50301b80301a601019e0301fd0301f803019d0301e70301b40301b30301c50301a60101b80301b50301a70101a30101f20201f70110f20201f00201f102018c0401f00201fc02018c0401a7010160015f015e015f01f20201f10201f002018c0401f00201fc02018c0401a70101f701109e0301a00201d103019c04019b04019d04019a0401a504019e0301d10301a002019c04019b04019d04019a0401a504017c017b0174029a0301ad0202a804019a0301a80401b60301f603018701018601019b01018701019b0101950401cc02029b01019504018701019b0101870101f60301860101f50301f20201ee0201ed0301a202018601019d0101ed03019d0101860101a20201a10201ee0201a202019a0301ad02029a0301a80402b60301e70301b40301b303019d0301f803019e0301fd03018b0101f10201fb0301880101ac0101a40101a30101a40101ac01018b0401a60101a50101a30102a70101eb0201a70101eb0201e30302eb0202a70102a30102990101a20101e20301cc0201f40101cd0201940101e20301a20101990101cc0201f40101cd0201940101990101f60101b50401b604019b01018d0101ee0201e30301f00201a00101ef0201a10201f60301ee0201f00201e30301a00101ef0201a10201f60301ca02108404029b0301a90101960301950301c50301ac0101eb0202ea0201960101a70101960101ad0101ac0101eb0202ea0201a70101960102ad0101f002018c0401fc0201ea0201a70101fc0201ea0201930401f00201fc02018c0401ea0201fc0201a70101ea0201930401e403019e03019a03019c0301a50101990401a60101960301c50301950301a901018404029b0301a50101a601019904019c0301e403019a03019e0301ea0301d70301ea0301840401b40301a70401fe0301e30301fc0201eb0201ea0201a70101960102ad0101e30301eb0201fc0201ea0201a70101960102ad0101ea0301d70301ea0301840401b40301a70401fe0301b70401940101ab0402b50401f60101fb0301f102018b0101880101ac0101a401018d0301ef0101b30401eb0201ab0101aa0101f102018b0401f00201ef0201f10301f40301900101f10301900101f40301ef0201f10201f002018b0401ac0101a40101a301018b0401a60101a50101990101b60401b50401b80401b604019901019b01018d0101f00201f10201ee0201c90301f50301f403019c0101ee0201f10201f00201f50301c90301f403019c01019d01019e01019b01018d0101a101019e01019d0101a00101ad0101a90101a80101ea0201b30401ef0101ef0201f00202940401f50301a10201a10101f00201ef0201f00201940401f50301a10201a10101b70401ab0402940101ab0401b70401b50401b80401a90101a80101a40101a70101a60101a501018401018b0101a10101ec0301a10101fb0301840101ec0301a10101cc0201980101fb0301980101cc0201a10101fb0301a201019f0101f603018b01019f0101a20101a10101a00101f60301ec03019b01018b0101a101019b0101ec03018b01019b0101ec0301f603018b0101ec03019b0101a101018b0101ec0301840101a10101fb0301840101ec0301a101018b0101a70101ae0101ad01018b0401aa0101ab01018d0301eb0201b30401ef0101a701018b0401ad0101ae0101a101019d01019e0101a00101a80101a90101ad0101ea0201b30401ef0101ae0101ad0101a70101ac0101ab0101aa0101f603019f0101a201018b0101910101c802017a01c802019003108201057a01820102900330ca02068201017a038201049003047a03820101900338de03017a018201017a019003088201017a01820102f70301e60301a80401aa0401f70301e60301950303ab0101960301c50301960302820402e60301f80302f703014d0106021c0119014d0118010601190100019402011a010001940201a302010001820201a30201
+  vertexColorIndices:
+  hasVertexColorMap: 1
+  dataVersion: 6
+  vertexColorStateHash: 0
+  hasVertexColorStateHash: 0
+  emissionStateHash: 0
+  hasEmissionStateHash: 0
+  sourceMesh: {fileID: 0}
+  paintedVertexColors: []
+--- !u!4 &4320256170494724
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_LocalRotation: {x: -0.7071069, y: 0, z: -0, w: 0.7071067}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4017697238300914}
+  m_Father: {fileID: 4918264173551851}
+  m_LocalEulerAnglesHint: {x: -90.00001, y: -0, z: 0}
+--- !u!4 &4017697238300914
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_LocalRotation: {x: 0.7071069, y: 0, z: 0, w: 0.7071067}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4733206282342372}
+  m_Father: {fileID: 4320256170494724}
+  m_LocalEulerAnglesHint: {x: 90.00001, y: -0, z: -0}
+--- !u!4 &4733206282342372
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_LocalRotation: {x: -4.4405483E-06, y: 0.0033878458, z: -0.0013298328, w: 0.9999934}
+  m_LocalPosition: {x: 2.2649765E-06, y: 3.0149999, z: -1.1328981}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4217368724061974}
+  - {fileID: 4060945828524476}
+  - {fileID: 4291844617409189}
+  - {fileID: 4632746491512912}
+  - {fileID: 4801075752484240}
+  - {fileID: 4571718729274231}
+  m_Father: {fileID: 4017697238300914}
+  m_LocalEulerAnglesHint: {x: -0.0010251353, y: -0.38821825, z: 0.15239201}
+--- !u!4 &4217368724061974
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_LocalRotation: {x: 0.1877221, y: 0.0089260135, z: -0.0051553724, w: 0.9821681}
+  m_LocalPosition: {x: -1.6298145E-09, y: 1.6913918, z: 0.7913705}
+  m_LocalScale: {x: 1, y: 0.9999999, z: 1.0000001}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4089843903986396}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: 21.63714, y: -1.1155761, z: 0.38829353}
+--- !u!4 &4089843903986396
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099118695303065}
+  m_LocalRotation: {x: -0.20693769, y: 0.022094533, z: -0.008794571, w: 0.9780651}
+  m_LocalPosition: {x: 2.7939677E-09, y: 2.376972, z: 1.6915146E-07}
+  m_LocalScale: {x: 1, y: 1.0000001, z: 0.9999998}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4672306508523268}
+  m_Father: {fileID: 4217368724061974}
+  m_LocalEulerAnglesHint: {x: -23.922678, y: -2.2683551, z: 1.5109715}
+--- !u!4 &4672306508523268
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243736805655561}
+  m_LocalRotation: {x: -1.8626451E-09, y: 2.2700988E-09, z: 3.49246E-10, w: 1}
+  m_LocalPosition: {x: 1.1175871E-08, y: 0.9999999, z: -6.472692E-08}
+  m_LocalScale: {x: 1, y: 0.99999994, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4808113985169905}
+  m_Father: {fileID: 4089843903986396}
+  m_LocalEulerAnglesHint: {x: -2.1344341E-07, y: -2.6013416E-07, z: -4.002064E-08}
+--- !u!4 &4808113985169905
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061268324235159}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4672306508523268}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4060945828524476
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587765826080250}
+  m_LocalRotation: {x: -0.13733807, y: 0.013558923, z: -0.012986772, w: 0.99034625}
+  m_LocalPosition: {x: 2.7939677E-09, y: 0.1, z: -1.8}
+  m_LocalScale: {x: 0.99999994, y: 0.99999994, z: 1.0000002}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4900271049623953}
+  - {fileID: 4220653531496868}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: -15.810142, y: -1.3344764, z: 1.6878972}
+--- !u!4 &4900271049623953
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709867586078768}
+  m_LocalRotation: {x: -0.17005563, y: 0.3377528, z: 0.41448188, w: 0.82777345}
+  m_LocalPosition: {x: -4.656613E-09, y: 6.9645466E-08, z: -1.1589145E-07}
+  m_LocalScale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4472185465350827}
+  m_Father: {fileID: 4060945828524476}
+  m_LocalEulerAnglesHint: {x: -0.12439979, y: -44.43788, z: -53.14518}
+--- !u!4 &4472185465350827
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_LocalRotation: {x: -3.166497E-08, y: -2.2351747E-08, z: 8.0093756E-08, w: 1}
+  m_LocalPosition: {x: 4.7683716E-07, y: 4.947727, z: -3.5762787E-07}
+  m_LocalScale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4518489005915545}
+  m_Father: {fileID: 4900271049623953}
+  m_LocalEulerAnglesHint: {x: -3.6285387E-06, y: 2.5613213E-06, z: -9.1780685E-06}
+--- !u!4 &4518489005915545
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 4.9477262, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4472185465350827}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4220653531496868
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_LocalRotation: {x: -0.17005561, y: -0.33775282, z: -0.41448188, w: 0.82777345}
+  m_LocalPosition: {x: -4.656613E-09, y: 6.9645466E-08, z: -1.1589145E-07}
+  m_LocalScale: {x: 0.9999999, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4841364053301648}
+  m_Father: {fileID: 4060945828524476}
+  m_LocalEulerAnglesHint: {x: -0.12439583, y: 44.43788, z: 53.14518}
+--- !u!4 &4841364053301648
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025901758691103}
+  m_LocalRotation: {x: -2.9802319E-08, y: 7.450581E-09, z: -7.823109E-08, w: 1}
+  m_LocalPosition: {x: 2.3841858E-07, y: 4.947727, z: -4.172325E-07}
+  m_LocalScale: {x: 1.0000001, y: 1.0000001, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4967328832014496}
+  m_Father: {fileID: 4220653531496868}
+  m_LocalEulerAnglesHint: {x: -3.4150942E-06, y: -8.537734E-07, z: 8.964623E-06}
+--- !u!4 &4967328832014496
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985305603660343}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 4.9477262, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4841364053301648}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4291844617409189
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705390221481576}
+  m_LocalRotation: {x: 0.9769512, y: -0.0027703336, z: -0.0008145737, w: 0.21344347}
+  m_LocalPosition: {x: -0.55999994, y: -0.44999993, z: 0.45000017}
+  m_LocalScale: {x: 1, y: 1, z: 0.9999984}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4344419225485095}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: 155.35138, y: -0.023432728, z: 0.33006516}
+--- !u!4 &4344419225485095
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977153420339851}
+  m_LocalRotation: {x: 0.3706223, y: 0.0030504256, z: -0.0017124929, w: 0.9287771}
+  m_LocalPosition: {x: 7.5931894E-08, y: 1.4866405, z: 7.450581E-09}
+  m_LocalScale: {x: 0.9999999, y: 1, z: 0.99999994}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4919942235722503}
+  m_Father: {fileID: 4291844617409189}
+  m_LocalEulerAnglesHint: {x: 43.508102, y: -0.39738992, z: 0.052709773}
+--- !u!4 &4919942235722503
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336590748365959}
+  m_LocalRotation: {x: -0.0015405231, y: -0.58171326, z: 0.8133903, w: 0.0018789165}
+  m_LocalPosition: {x: -1.04366336E-07, y: 1.0198042, z: -8.261122E-08}
+  m_LocalScale: {x: 0.9999999, y: 0.9999996, z: 0.99999976}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4107629493147155}
+  m_Father: {fileID: 4344419225485095}
+  m_LocalEulerAnglesHint: {x: -71.14255, y: -0.018341063, z: -179.72218}
+--- !u!4 &4107629493147155
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_LocalRotation: {x: 1.9400366E-14, y: -3.863872E-08, z: -6.051821E-15, w: 1}
+  m_LocalPosition: {x: 4.6730197E-09, y: 0.45000085, z: 3.359905E-08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4833703512093738}
+  m_Father: {fileID: 4919942235722503}
+  m_LocalEulerAnglesHint: {x: 2.2231182E-12, y: 4.4276712E-06, z: 6.934877E-13}
+--- !u!4 &4833703512093738
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0.4499999, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4107629493147155}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4632746491512912
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_LocalRotation: {x: 0.97636086, y: 0.0032089758, z: 0.0081333835, w: 0.21596994}
+  m_LocalPosition: {x: 0.56000024, y: -0.4499999, z: 0.45000005}
+  m_LocalScale: {x: 1, y: 0.9999999, z: 0.99999815}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4719342369648492}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: 155.0501, y: 0.8305973, z: -0.5603844}
+--- !u!4 &4719342369648492
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_LocalRotation: {x: 0.37270716, y: -0.003524535, z: 0.0017581447, w: 0.92794067}
+  m_LocalPosition: {x: -5.0407834E-08, y: 1.486641, z: 1.1641532E-08}
+  m_LocalScale: {x: 0.9999998, y: 0.9999998, z: 0.9999996}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4726790013014859}
+  m_Father: {fileID: 4632746491512912}
+  m_LocalEulerAnglesHint: {x: 43.765556, y: 0.4498719, z: -0.036422275}
+--- !u!4 &4726790013014859
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1313026266067498}
+  m_LocalRotation: {x: 0.0010612682, y: -0.58198315, z: 0.81319916, w: -0.0012943426}
+  m_LocalPosition: {x: 1.4912803E-07, y: 1.0198041, z: 2.0067091E-08}
+  m_LocalScale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4436073260064126}
+  m_Father: {fileID: 4719342369648492}
+  m_LocalEulerAnglesHint: {x: -71.180435, y: 0.01257491, z: 179.80861}
+--- !u!4 &4436073260064126
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1621510681728303}
+  m_LocalRotation: {x: -7.4505775E-09, y: 3.825234E-08, z: 2.288583E-15, w: 1}
+  m_LocalPosition: {x: 4.2730015E-08, y: 0.45000082, z: 1.15717045E-08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4693329660128220}
+  m_Father: {fileID: 4726790013014859}
+  m_LocalEulerAnglesHint: {x: -8.537733E-07, y: -4.3833957E-06, z: -2.2959347E-13}
+--- !u!4 &4693329660128220
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632457200066912}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0.4499999, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4436073260064126}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4801075752484240
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634108722742392}
+  m_LocalRotation: {x: 0.9671444, y: -0.115113206, z: -0.104823455, w: -0.20097941}
+  m_LocalPosition: {x: -0.9500001, y: 1.6999996, z: -0.1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4000955326284023}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: -157.8842, y: -14.420095, z: 10.742756}
+--- !u!4 &4000955326284023
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1302127217294661}
+  m_LocalRotation: {x: 6.5192594E-09, y: 9.313226E-09, z: -2.2351745E-08, w: 1}
+  m_LocalPosition: {x: -0, y: 2.9086075, z: 2.3841858E-07}
+  m_LocalScale: {x: 1, y: 0.9999999, z: 0.99999994}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4397768327470545}
+  m_Father: {fileID: 4801075752484240}
+  m_LocalEulerAnglesHint: {x: 7.4705207E-07, y: -1.0672171E-06, z: 2.5613213E-06}
+--- !u!4 &4397768327470545
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969106005120503}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 2.908608, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4000955326284023}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}
+--- !u!4 &4571718729274231
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1642988549198181}
+  m_LocalRotation: {x: 0.9671444, y: 0.1151132, z: 0.10482347, w: -0.20097928}
+  m_LocalPosition: {x: 0.9500001, y: 1.6999999, z: -0.09999988}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4581786255902400}
+  m_Father: {fileID: 4733206282342372}
+  m_LocalEulerAnglesHint: {x: -157.88422, y: 14.420096, z: -10.742758}
+--- !u!4 &4581786255902400
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1946936116752871}
+  m_LocalRotation: {x: 2.1420423E-08, y: 1.1175872E-08, z: -1.6763808E-08, w: 1}
+  m_LocalPosition: {x: -0, y: 2.9086075, z: 2.0861626E-07}
+  m_LocalScale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4477046003934300}
+  m_Father: {fileID: 4571718729274231}
+  m_LocalEulerAnglesHint: {x: 2.4545996E-06, y: -1.2806606E-06, z: 1.9209908E-06}
+--- !u!4 &4477046003934300
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711914853252429}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 2.908608, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4581786255902400}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: 0}

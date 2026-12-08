@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98a52c0c01ab93d43a84d3264ea6dd41, type: 3}
+  m_Name: 01_aura_lime
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.AuraConfigSO
+  auraId: aura_lime
+  displayName: Lime Aura
+  rarity: 0
+  staminaMultiplier: 1.75
+  cost: 5000
+  requiredLevel: 1
+  color: {r: 0.6, g: 1, b: 0.3, a: 1}
+  particleCount: 10
+  radius: 1

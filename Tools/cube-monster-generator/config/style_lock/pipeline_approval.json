@@ -1,0 +1,18 @@
+{
+  "approved": "make_monster_from_ref pipeline (one command: extract_palette -> fit 2D rule-aware -> qa_v6 -> stylize_from_blueprint -> measure_style + style_validator)",
+  "status": "APPROVED",
+  "approved_by": "user in chat ('Một lệnh chạy cả quy trình: duyệt')",
+  "approved_date": "2026-11-24",
+  "command": "python -I -X utf8 tools/make_monster_from_ref.py <blueprint.json> <out_dir> <ExportName> --palette",
+  "scope": "the method is approved; every monster it produces is still a CANDIDATE until the user approves that model",
+  "file_hashes": {
+    "tools/make_monster_from_ref.py": "d42bdb38b9019552",
+    "tools/extract_palette.py": "5c2ca56441cd571a",
+    "tools/fit_to_mesh_target.py": "578ad2e463496383",
+    "tools/stylize_from_blueprint.py": "ce0db4717570e0c9",
+    "tools/measure_style.py": "ab60888470e5fb85",
+    "validation/style_validator.py": "97d6e3fbbc1d365d",
+    "config/style_lock/style_lock.json": "6d5bd8a00d1bede8",
+    "skills/cube-monster-design/SKILL.md": "f9d79d5f41abd79e"
+  }
+}

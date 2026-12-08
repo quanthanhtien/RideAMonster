@@ -1,0 +1,115 @@
+[
+  {
+    "round": 0,
+    "change": "re-measured v6_02 against BiRefNet reference masks (front/side/3-4)",
+    "iou": {
+      "front": 0.754,
+      "side": 0.752,
+      "three_quarter": 0.74
+    }
+  },
+  {
+    "round": 1,
+    "change": "arms in (shoulder/elbow/wrist x), antler beam lower + more horizontal, forward branch, tail lower",
+    "iou": {
+      "front": 0.76,
+      "side": 0.743,
+      "three_quarter": 0.744
+    }
+  },
+  {
+    "round": 2,
+    "change": "tail back up (showed through leg gap), cheek spikes higher, shorter tines, smaller shoulders",
+    "iou": {
+      "front": 0.749,
+      "side": 0.771,
+      "three_quarter": 0.741
+    },
+    "note": "shorter tines lowered bbox height -> model relatively wider"
+  },
+  {
+    "round": 3,
+    "change": "tine height restored, arms narrower",
+    "iou": {
+      "front": 0.778,
+      "side": 0.773,
+      "three_quarter": 0.77
+    }
+  },
+  {
+    "round": 4,
+    "change": "fists forward, thinner legs, mane lower",
+    "iou": {
+      "front": 0.779,
+      "side": 0.767,
+      "three_quarter": 0.763
+    },
+    "result": "worse overall"
+  },
+  {
+    "round": 5,
+    "change": "fists back, feet back",
+    "iou": {
+      "front": 0.777,
+      "side": 0.772,
+      "three_quarter": 0.758
+    },
+    "result": "worse -> ROLLBACK to round 3"
+  },
+  {
+    "round": 6,
+    "change": "third tine per antler (P3-C1)",
+    "iou": {
+      "front": 0.79,
+      "side": 0.774,
+      "three_quarter": 0.769
+    }
+  },
+  {
+    "round": 7,
+    "change": "narrower chest and thighs, wider forearm B",
+    "iou": {
+      "front": 0.793,
+      "side": 0.774,
+      "three_quarter": 0.766
+    }
+  },
+  {
+    "round": 8,
+    "change": "slimmer leg depth, deeper fists",
+    "iou": {
+      "front": 0.794,
+      "side": 0.774,
+      "three_quarter": 0.769
+    }
+  },
+  {
+    "round": 9,
+    "change": "knees/ankles further back, mane hump lower",
+    "iou": {
+      "front": 0.793,
+      "side": 0.78,
+      "three_quarter": 0.767
+    }
+  },
+  {
+    "round": 10,
+    "change": "tines spread in depth",
+    "iou": {
+      "front": 0.791,
+      "side": 0.773,
+      "three_quarter": 0.768
+    },
+    "result": "worse -> ROLLBACK to round 9"
+  },
+  {
+    "round": 11,
+    "change": "smaller cheek spikes",
+    "iou": {
+      "front": 0.792,
+      "side": 0.78,
+      "three_quarter": 0.767
+    },
+    "result": "worse -> ROLLBACK to round 9; stopped: no further progress (spec 15 -> NEEDS_REVIEW)"
+  }
+]

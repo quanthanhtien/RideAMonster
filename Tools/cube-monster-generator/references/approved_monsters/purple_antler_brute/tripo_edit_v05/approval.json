@@ -1,0 +1,38 @@
+{
+  "monster_id": "purple_antler_brute",
+  "version": "tripo_edit_v05",
+  "status": "APPROVED",
+  "approved_date": "2026-11-24",
+  "approved_by": "user in chat",
+  "golden_reference": true,
+  "unity_asset": "Assets/_Game/Models/PurpleAntlerBrute_TripoEdit/PurpleAntlerBrute_TripoEdit.fbx",
+  "source_sample": "Assets/_Game/Models/tripo_convert_16326527-3c49-4796-96c9-579513b16649.fbx",
+  "method": "tools/edit_ai_model.py (mesh kept, per-face palette tones from the quantized sample texture, new 19-bone armature)",
+  "segmentation_blueprint": "blueprints/examples/purple_antler_brute_blocks.json",
+  "palette": {
+    "shadow": "#2D1879",
+    "base": "#5324B4",
+    "light": "#7D38EA",
+    "highlight": "#AC54F7",
+    "cyan": "#51C0F8",
+    "cyan_shadow": "#2E8ADA",
+    "cyan_tip": "#81E4FB",
+    "yellow": "#FAE351",
+    "eye": "#FFD62E",
+    "mouth": "#1E0E33",
+    "teeth": "#FFF6E6"
+  },
+  "file_hashes": {
+    "PurpleAntlerBrute_TripoEdit.fbx": "de5c3b60283c41e8",
+    "PurpleAntlerBrute_TripoEdit_Palette.png": "4abfbe1a9ac80034",
+    "PurpleAntlerBrute_TripoEdit.blend": "11a09010ab291fe3",
+    "edit_report.json": "4f9e04093dd96a2e",
+    "tripo_vs_edited.png": "f03e41da19e5c08c"
+  },
+  "open_items": [
+    "Unity import not yet verified (Rig Generic, texture Filter Mode Point)",
+    "no animation clips yet"
+  ],
+  "role": "STYLE GOLDEN: defines style_lock chunky_lowpoly_block_v1 and serves as the analysis example. New monsters are generated from reference images only; this mesh is not a template to edit.",
+  "style_lock": "config/style_lock/style_lock.json"
+}

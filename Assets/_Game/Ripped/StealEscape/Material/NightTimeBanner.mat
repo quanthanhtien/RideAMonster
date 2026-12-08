@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NightTimeBanner
+  m_Shader: {fileID: 4800000, guid: 9ee5807cededd10419f5d373b1ce8686, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _SampleReflectedCubemap_8030047a962a4f789abf4d56ea90a1d4_Cube_1_Cubemap:
+        m_Texture: {fileID: 8900000, guid: f835d1756a9fd8a4a996d328c373a844, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleReflectedCubemap_c325adebab7c4fbfb68ffee907347232_Cube_1_Cubemap:
+        m_Texture: {fileID: 8900000, guid: 4bec7d3e51ca2ad479972424aff5b033, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _FresnelPower: 20
+      _QueueControl: 0
+      _QueueOffset: 0
+      _Scale: 6.5
+      _XRMotionVectorsPass: 1
+      _noisePower: -1.58
+    m_Colors:
+      _2: {r: 0.28920433, g: 0.9150943, b: 0.8912833, a: 1}
+      _FresnelCplor: {r: 0.80985165, g: 0.11279082, b: 1.8393573, a: 1}
+      _FresnelSpeed: {r: 1, g: 1, b: 0, a: 0}
+      _FresnelSpeed_1: {r: 1, g: 1, b: 1, a: 0}
+      _GalaxyColor: {r: 0.3103486, g: 0.09411763, b: 1.0352942, a: 1}
+      _StarColor: {r: 6.521585, g: 2.3419635, b: 0, a: 1}
+      _starObjj: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

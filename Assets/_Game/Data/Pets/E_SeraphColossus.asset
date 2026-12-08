@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fad0ce70a8b3b91438ad705df3a0a102, type: 3}
+  m_Name: E_SeraphColossus
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.DinosaurConfigSO
+  dinosaurId: m_monster_angel
+  displayName: Seraph Colossus
+  rarity: 9
+  zoneIndex: 99
+  requiredStamina: 1550
+  baseIncomePerSecond: 303897
+  captureTime: 5.4
+  runSpeed: 15.22
+  spawnWeight: 10
+  isEvent: 1
+  sellValue: 18233820
+  prefab: {fileID: 2032544750837452167, guid: c5ac4563150bea749b26351d99e767c4, type: 3}
+  icon: {fileID: 21300000, guid: 532da6e2be2f50a40bfc64e06b986517, type: 3}
+  roar: {fileID: 0}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelLength: 11.8
+  description: 'Event pet: appears rarely anywhere on the track.'

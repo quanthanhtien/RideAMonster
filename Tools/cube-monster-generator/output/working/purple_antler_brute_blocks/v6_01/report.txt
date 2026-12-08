@@ -1,0 +1,11 @@
+V6 run purple_antler_brute_blocks_v6_01_final  status: AWAITING_HUMAN_APPROVAL  approval: NOT_APPROVED
+internal rubric total 100.0 (meaningful only after calibration + all hard gates)
+scores {'silhouette': 100.0, 'anatomy': 100.0, 'face': 100.0, 'antler': 100.0, 'geometry': 100.0, 'color': 100.0, 'pose': 100.0}
+cubes 82 / tris 984  calibration: exact_3d_target
+silhouette: front IoU 0.871 NME None, side IoU 0.8113 NME None, back IoU 0.871 NME None, top IoU 0.9087 NME None, three_quarter IoU 0.8865 NME None
+Blender mask vs raster IoU {'front': 1.0, 'side': 1.0, 'back': 1.0, 'top': 1.0, 'three_quarter_ref': 1.0}
+Blender smoke: Idle ok, Walk ok, Run ok, Jump ok, Attack ok, Roar ok
+rigged FBX: output\working\purple_antler_brute_blocks\v6_01\rigged\PurpleAntlerBrute_Blocks.fbx bones 19 blocks 82 pose drift 0.0 m re-import {'armatures': 1, 'meshes': 1, 'bones': 19, 'other_objects': [], 'vertices_not_rigid': 0, 'min_z_m': 0.0, 'mesh_dimensions_m': [0.9686, 0.9712, 0.9212]}
+candidate FBX: output\working\purple_antler_brute_blocks\v6_01\candidate_export\PurpleAntlerBruteBlocks.fbx drift 0.0 m, errors []
+missing evidence: Unity import not verified (Unity MCP not connected)
+missing evidence: no separate style_reference / map_reference image supplied

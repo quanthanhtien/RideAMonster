@@ -1,0 +1,50 @@
+{
+  "id": "one_eyed_gobbler",
+  "name": "One-Eyed Gobbler",
+  "description": "A low, wide four-legged block monster: one huge eye, a big underbite jaw, a single tall orange horn, little side ears and a stacked tail that sticks straight up.",
+  "style": "roblox_cube_monster",
+  "geometry_mode": "cube_only",
+  "cube_count_target": 25,
+  "cube_count_max": 35,
+  "body_plan": "quadruped_blob",
+  "colors": {
+    "primary": "#4CD964",
+    "secondary": "#2E9E4A",
+    "accent": "#FF9F1C",
+    "eye": "#FFFFFF",
+    "mouth": "#2A1A2E",
+    "teeth": "#FFF5E2"
+  },
+  "pivots": [
+    {"name": "Body", "parent": "Root", "position": [0, 0, 0.5], "category": "body"},
+    {"name": "Head", "parent": "Body", "position": [0, -0.1, 1.05], "category": "head"},
+    {"name": "Jaw", "parent": "Head", "position": [0, 0.1, 1.05], "category": "jaw"},
+    {"name": "LeftFrontLeg", "parent": "Root", "position": [0.62, -0.45, 0.5], "category": "leg", "mirror": true},
+    {"name": "LeftBackLeg", "parent": "Root", "position": [0.62, 0.45, 0.5], "category": "leg", "mirror": true},
+    {"name": "Tail", "parent": "Body", "position": [0, 0.72, 0.8], "category": "tail"}
+  ],
+  "parts": [
+    {"name": "BodyBlock", "type": "cube", "parent": "Body", "position": [0, 0, 0.75], "rotation": [0, 0, 0], "scale": [1.7, 1.5, 0.7], "material": "primary", "role": "body"},
+    {"name": "BellyBand", "type": "cube", "parent": "Body", "position": [0, -0.76, 0.62], "rotation": [0, 0, 0], "scale": [1.1, 0.04, 0.3], "material": "secondary", "role": "body_detail"},
+
+    {"name": "HeadBlock", "type": "cube", "parent": "Head", "position": [0, -0.05, 1.45], "rotation": [0, 0, 0], "scale": [1.6, 1.35, 0.85], "material": "primary", "role": "main_head"},
+    {"name": "Eye", "type": "cube", "parent": "Head", "position": [0, -0.74, 1.56], "rotation": [0, 0, 0], "scale": [0.62, 0.06, 0.5], "material": "eye", "role": "eye"},
+    {"name": "Pupil", "type": "cube", "parent": "Head", "position": [0, -0.775, 1.53], "rotation": [0, 0, 0], "scale": [0.24, 0.04, 0.3], "material": "mouth", "role": "pupil"},
+    {"name": "Brow", "type": "cube", "parent": "Head", "position": [0, -0.74, 1.86], "rotation": [0, 0, 0], "scale": [0.82, 0.12, 0.14], "material": "secondary", "role": "brow"},
+    {"name": "Horn", "type": "cube", "parent": "Head", "position": [0, 0.0, 2.1], "rotation": [-12, 0, 0], "scale": [0.24, 0.24, 0.55], "material": "accent", "role": "horn"},
+    {"name": "LeftEar", "type": "cube", "parent": "Head", "position": [0.92, 0.0, 1.6], "rotation": [0, -20, 0], "scale": [0.34, 0.12, 0.24], "material": "accent", "role": "ear", "mirror": true},
+    {"name": "Mouth", "type": "cube", "parent": "Head", "position": [0, -0.75, 1.17], "rotation": [0, 0, 0], "scale": [1.2, 0.05, 0.26], "material": "mouth", "role": "mouth"},
+    {"name": "LeftToothUpper", "type": "cube", "parent": "Head", "position": [0.32, -0.78, 1.25], "rotation": [0, 0, 0], "scale": [0.16, 0.04, 0.12], "material": "teeth", "role": "tooth", "mirror": true},
+    {"name": "JawBlock", "type": "cube", "parent": "Jaw", "position": [0, -0.32, 1.0], "rotation": [0, 0, 0], "scale": [1.5, 0.95, 0.16], "material": "secondary", "role": "jaw"},
+    {"name": "ToothLower", "type": "cube", "parent": "Jaw", "position": [0, -0.76, 1.13], "rotation": [0, 0, 0], "scale": [0.16, 0.05, 0.14], "material": "teeth", "role": "tooth"},
+
+    {"name": "LeftFrontLegBlock", "type": "cube", "parent": "LeftFrontLeg", "position": [0.62, -0.45, 0.3], "rotation": [0, 0, 0], "scale": [0.38, 0.38, 0.42], "material": "primary", "role": "leg", "mirror": true},
+    {"name": "LeftFrontFoot", "type": "cube", "parent": "LeftFrontLeg", "position": [0.62, -0.52, 0.07], "rotation": [0, 0, 0], "scale": [0.5, 0.56, 0.14], "material": "secondary", "role": "foot", "mirror": true},
+    {"name": "LeftBackLegBlock", "type": "cube", "parent": "LeftBackLeg", "position": [0.62, 0.45, 0.3], "rotation": [0, 0, 0], "scale": [0.38, 0.38, 0.42], "material": "primary", "role": "leg", "mirror": true},
+    {"name": "LeftBackFoot", "type": "cube", "parent": "LeftBackLeg", "position": [0.62, 0.4, 0.07], "rotation": [0, 0, 0], "scale": [0.5, 0.56, 0.14], "material": "secondary", "role": "foot", "mirror": true},
+
+    {"name": "TailBase", "type": "cube", "parent": "Tail", "position": [0, 0.85, 0.88], "rotation": [0, 0, 0], "scale": [0.3, 0.3, 0.32], "material": "primary", "role": "tail"},
+    {"name": "TailMid", "type": "cube", "parent": "Tail", "position": [0, 0.93, 1.15], "rotation": [0, 0, 0], "scale": [0.24, 0.24, 0.26], "material": "primary", "role": "tail"},
+    {"name": "TailTip", "type": "cube", "parent": "Tail", "position": [0, 0.98, 1.38], "rotation": [0, 0, 45], "scale": [0.22, 0.22, 0.22], "material": "accent", "role": "tail"}
+  ]
+}

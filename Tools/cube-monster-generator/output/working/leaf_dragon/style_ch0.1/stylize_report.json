@@ -1,0 +1,77 @@
+{
+  "blueprint": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\blueprints\\examples\\leaf_dragon.json",
+  "style": "chunky_lowpoly_block_v1",
+  "voxel_H": 0.055,
+  "triangle_budget": 1150,
+  "H_m": 0.19,
+  "segments": 19,
+  "painted_faces": 55,
+  "mesh": {
+    "vertices": 705,
+    "faces": 790,
+    "triangles": 1234,
+    "feature_boxes": 25,
+    "materials": [
+      "base",
+      "brown",
+      "cyan",
+      "cyan_shadow",
+      "cyan_tip",
+      "eye",
+      "highlight",
+      "light",
+      "pink",
+      "shadow",
+      "teeth",
+      "yellow"
+    ],
+    "border_vertices": 0
+  },
+  "smoke": {
+    "Idle": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 0.58
+    },
+    "Walk": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 0.79
+    },
+    "Run": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": -1.06
+    },
+    "Jump": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 13.92
+    },
+    "Attack": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 1.71
+    },
+    "Roar": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 1.84
+    }
+  },
+  "rest_min_z_cm": 0.413,
+  "renders": {
+    "three_quarter": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\renders\\three_quarter.png",
+    "gameplay_view": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\renders\\gameplay_view.png",
+    "front": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\renders\\front.png",
+    "side": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\renders\\side.png"
+  },
+  "fbx": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\LeafDragon.fbx",
+  "blend": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_ch0.1\\LeafDragon.blend",
+  "reimport": {
+    "armatures": 1,
+    "meshes": 1,
+    "bones": 19,
+    "dimensions_m": [
+      0.8088,
+      1.2936,
+      0.9873
+    ],
+    "unweighted_vertices": 0
+  },
+  "errors": []
+}

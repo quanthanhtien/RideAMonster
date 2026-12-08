@@ -1,0 +1,99 @@
+{
+  "monster_id": "leaf_dragon",
+  "kind": "character_reference",
+  "source": "character_sheet.png",
+  "source_note": "User-supplied character sheet (leaf / forest dragon), 24/11/2026. Illustration: panels are not a guaranteed orthographic projection.",
+  "status": "approximate",
+  "alignment": "translation + uniform scale only (bbox bottom-centre and height), no affine stretch",
+  "panels": {
+    "front": {
+      "crop": [
+        735,
+        52,
+        990,
+        295
+      ],
+      "flip_x": false,
+      "mask_file": "rmbg_front.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)",
+      "model_view": "front",
+      "confidence": 0.6,
+      "mask_bbox": [
+        16,
+        9,
+        215,
+        233
+      ],
+      "mask_px": 28110
+    },
+    "side": {
+      "crop": [
+        992,
+        52,
+        1252,
+        295
+      ],
+      "flip_x": true,
+      "mask_file": "rmbg_side.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)",
+      "model_view": "side",
+      "confidence": 0.5,
+      "note": "reference faces image-left; flipped to face image-right like the model's side camera",
+      "mask_bbox": [
+        7,
+        22,
+        259,
+        226
+      ],
+      "mask_px": 28933
+    },
+    "back": {
+      "crop": [
+        735,
+        350,
+        990,
+        612
+      ],
+      "flip_x": false,
+      "mask_file": "rmbg_back.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)",
+      "model_view": "back",
+      "confidence": 0.5,
+      "mask_bbox": [
+        27,
+        11,
+        211,
+        259
+      ],
+      "mask_px": 30356
+    },
+    "top": {
+      "crop": [
+        992,
+        350,
+        1252,
+        612
+      ],
+      "flip_x": false,
+      "mask_file": "rmbg_top.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)",
+      "model_view": "top",
+      "confidence": 0.4,
+      "mask_bbox": [
+        48,
+        0,
+        219,
+        259
+      ],
+      "mask_px": 21963
+    }
+  },
+  "landmarks_2d": {
+    "front": {
+      "annotator": "Claude (vision)",
+      "verified_by_human": false,
+      "H_px": 60,
+      "points": {}
+    }
+  }
+}

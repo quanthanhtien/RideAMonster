@@ -1,0 +1,150 @@
+{
+  "blueprint": "blueprints\\examples\\purple_antler_brute.json",
+  "time": "2026-11-20 10:11:06",
+  "status": "SUCCESS",
+  "blueprint_validation": {
+    "valid": true,
+    "format": "v2",
+    "errors": [],
+    "warnings": [
+      "Cube count 109 is above the target 105 (allowed, max 130)."
+    ],
+    "cube_count": 109
+  },
+  "monster_id": "purple_antler_brute",
+  "name": "Purple Antler Brute",
+  "version": "v01",
+  "scene": "CMG_purple_antler_brute",
+  "root": "Monster_Root",
+  "grounding_offset_m": 0.0726,
+  "checks": {
+    "cube_only": {
+      "errors": [],
+      "warnings": [],
+      "cubes": 109,
+      "empties": 9,
+      "objects": 118
+    },
+    "cube_count": {
+      "errors": [],
+      "warnings": [
+        "Cube count 109 is above the target 105."
+      ],
+      "cubes": 109,
+      "objects": 118,
+      "min": 65,
+      "target": 105,
+      "max": 130
+    },
+    "hierarchy": {
+      "errors": [],
+      "warnings": [],
+      "root": "Monster_Root",
+      "pivots": [
+        "Pivot_Arm_L",
+        "Pivot_Arm_R",
+        "Pivot_Body",
+        "Pivot_Head",
+        "Pivot_Jaw",
+        "Pivot_Leg_L",
+        "Pivot_Leg_R",
+        "Pivot_Tail"
+      ],
+      "objects": 118
+    },
+    "proportion": {
+      "errors": [],
+      "warnings": [],
+      "height": 3.766,
+      "head_forward_m": 1.019,
+      "head_above_shoulders_m": 0.291,
+      "torso_pitch_max_deg": 28.0,
+      "arm_volume_upper_vs_lower": [
+        0.85,
+        1.37
+      ]
+    },
+    "framing": {
+      "errors": [],
+      "warnings": [],
+      "ortho_scale": 6.13,
+      "monster_size_m": [
+        3.6,
+        4.172,
+        3.766
+      ],
+      "views": {
+        "three_quarter": {
+          "ok": true,
+          "min": [
+            0.224,
+            0.149
+          ],
+          "max": [
+            0.673,
+            0.722
+          ]
+        },
+        "front": {
+          "ok": true,
+          "min": [
+            0.206,
+            0.181
+          ],
+          "max": [
+            0.794,
+            0.794
+          ]
+        },
+        "side": {
+          "ok": true,
+          "min": [
+            0.16,
+            0.176
+          ],
+          "max": [
+            0.84,
+            0.813
+          ]
+        },
+        "back": {
+          "ok": true,
+          "min": [
+            0.206,
+            0.199
+          ],
+          "max": [
+            0.794,
+            0.819
+          ]
+        }
+      }
+    },
+    "export": {
+      "errors": [],
+      "warnings": [],
+      "size_kb": 287.7,
+      "imported_objects": 118,
+      "meshes": 109,
+      "max_position_drift_m": 0.0
+    }
+  },
+  "signature": "4e9c77a912514cb2",
+  "blend": "output\\working\\purple_antler_brute\\v01\\purple_antler_brute.blend",
+  "render_engine": "CYCLES",
+  "previews": {
+    "three_quarter": "output\\previews\\purple_antler_brute\\v01\\three_quarter.png",
+    "front": "output\\previews\\purple_antler_brute\\v01\\front.png",
+    "side": "output\\previews\\purple_antler_brute\\v01\\side.png",
+    "back": "output\\previews\\purple_antler_brute\\v01\\back.png",
+    "contact_sheet": "output\\previews\\purple_antler_brute\\v01\\contact_sheet.png"
+  },
+  "exports": {
+    "fbx": "output\\exports\\purple_antler_brute\\PurpleAntlerBrute.fbx",
+    "blend": "output\\exports\\purple_antler_brute\\PurpleAntlerBrute.blend",
+    "blueprint": "output\\exports\\purple_antler_brute\\blueprint.json",
+    "contact_sheet": "output\\exports\\purple_antler_brute\\contact_sheet.png",
+    "validation_report": "output\\exports\\purple_antler_brute\\validation_report.json"
+  },
+  "errors": []
+}

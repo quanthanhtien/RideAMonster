@@ -1,0 +1,225 @@
+{
+  "monster_id": "purple_antler_brute",
+  "kind": "character_reference",
+  "source": "character_sheet.png",
+  "source_note": "User-supplied character sheet (image 2 of spec V6.0, 20/11/2026). Illustration: multi-view panels are NOT guaranteed to be a consistent orthographic projection.",
+  "status": "approximate",
+  "alignment": "translation + uniform scale only (bbox bottom-centre and height), no affine stretch",
+  "panels": {
+    "front": {
+      "crop": [
+        727,
+        52,
+        1006,
+        300
+      ],
+      "flip_x": false,
+      "threshold": 38,
+      "model_view": "front",
+      "confidence": 0.6,
+      "mask_bbox": [
+        11,
+        0,
+        266,
+        243
+      ],
+      "mask_px": 38692,
+      "mask_file": "rmbg_front.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)"
+    },
+    "side": {
+      "crop": [
+        1010,
+        52,
+        1252,
+        300
+      ],
+      "flip_x": true,
+      "threshold": 38,
+      "model_view": "side",
+      "confidence": 0.45,
+      "note": "reference faces image-left; flipped so it faces image-right like the model's side camera (from -X)",
+      "mask_bbox": [
+        14,
+        17,
+        217,
+        247
+      ],
+      "mask_px": 24437,
+      "mask_file": "rmbg_side.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)"
+    },
+    "three_quarter": {
+      "crop": [
+        0,
+        0,
+        722,
+        628
+      ],
+      "flip_x": false,
+      "mask_file": "rmbg_hero.png",
+      "mask_source": "BiRefNet_toonout (local ComfyUI)",
+      "model_view": "three_quarter_ref",
+      "confidence": 0.4,
+      "note": "hero illustration, perspective; matched by a fitted orthographic camera (az/el frozen in camera_fit) - indicative only",
+      "mask_bbox": [
+        68,
+        20,
+        667,
+        608
+      ],
+      "mask_px": 216281
+    }
+  },
+  "landmarks_2d": {
+    "front": {
+      "annotator": "Claude (vision, 4x zoom grid)",
+      "verified_by_human": false,
+      "units": "pixels in front_crop.png",
+      "H_px": 54,
+      "points": {
+        "head": [
+          137,
+          125
+        ],
+        "jaw": [
+          137,
+          150
+        ],
+        "shoulder_L": [
+          205,
+          135
+        ],
+        "shoulder_R": [
+          69,
+          135
+        ],
+        "elbow_L": [
+          238,
+          172
+        ],
+        "elbow_R": [
+          36,
+          172
+        ],
+        "wrist_L": [
+          238,
+          212
+        ],
+        "wrist_R": [
+          36,
+          212
+        ],
+        "hip_L": [
+          176,
+          190
+        ],
+        "hip_R": [
+          98,
+          190
+        ],
+        "knee_L": [
+          176,
+          210
+        ],
+        "knee_R": [
+          98,
+          210
+        ],
+        "ankle_L": [
+          176,
+          228
+        ],
+        "ankle_R": [
+          98,
+          228
+        ]
+      }
+    },
+    "side": {
+      "annotator": "Claude (vision, 4x zoom grid)",
+      "verified_by_human": false,
+      "units": "pixels in side_crop.png (flipped, faces right)",
+      "H_px": 54,
+      "points": {
+        "head": [
+          180,
+          125
+        ],
+        "jaw": [
+          195,
+          155
+        ],
+        "neck": [
+          160,
+          130
+        ],
+        "chest": [
+          140,
+          150
+        ],
+        "shoulder_L": [
+          135,
+          150
+        ],
+        "elbow_L": [
+          130,
+          190
+        ],
+        "wrist_L": [
+          165,
+          215
+        ],
+        "pelvis": [
+          85,
+          190
+        ],
+        "hip_L": [
+          90,
+          195
+        ],
+        "knee_L": [
+          95,
+          210
+        ],
+        "ankle_L": [
+          75,
+          228
+        ],
+        "tail_base": [
+          60,
+          190
+        ],
+        "tail_tip": [
+          15,
+          200
+        ]
+      }
+    }
+  },
+  "reference_measurements_H": {
+    "_how": "front_mask.png bbox and annotated points, H = 54 px (cranium front block width, cheeks excluded)",
+    "arm_span": 4.76,
+    "antler_span": 3.65,
+    "height_with_antler": 4.35,
+    "height_no_antler_incl_crest": 3.52,
+    "head_height": 1.0,
+    "chest_width": 1.57,
+    "forearm_width": 1.05,
+    "upper_arm_width": 0.74,
+    "visible_legs": 0.87,
+    "height_no_antler_no_crest": 2.85,
+    "_height_note": "height without antlers / crest = max(forehead top 2.67 H front, dorsal mane top ~2.85 H side)"
+  },
+  "camera_fit": {
+    "three_quarter_ref": {
+      "azimuth_deg": 10.0,
+      "elevation_deg": 7.0,
+      "projection": "orthographic approximation of a perspective illustration",
+      "fitted_on": "purple_antler_brute v6_02 resolved model, 2026-11-21 (grid search max IoU)",
+      "iou_at_fit": 0.7429,
+      "frozen": true,
+      "note": "never refit to raise a score; refit only if the reference image changes"
+    }
+  }
+}

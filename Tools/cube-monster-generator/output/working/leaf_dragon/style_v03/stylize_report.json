@@ -1,0 +1,76 @@
+{
+  "blueprint": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\blueprints\\examples\\leaf_dragon.json",
+  "style": "chunky_lowpoly_block_v1",
+  "voxel_H": 0.042,
+  "triangle_budget": 1150,
+  "H_m": 0.19,
+  "segments": 19,
+  "mesh": {
+    "vertices": 912,
+    "faces": 996,
+    "triangles": 1608,
+    "feature_boxes": 35,
+    "materials": [
+      "base",
+      "brown",
+      "cyan",
+      "cyan_shadow",
+      "cyan_tip",
+      "eye",
+      "highlight",
+      "light",
+      "pink",
+      "shadow",
+      "teeth",
+      "yellow"
+    ],
+    "border_vertices": 0
+  },
+  "smoke": {
+    "Idle": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 0.3
+    },
+    "Walk": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 0.79
+    },
+    "Run": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": -1.06
+    },
+    "Jump": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 12.92
+    },
+    "Attack": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 1.17
+    },
+    "Roar": {
+      "max_edge_stretch_pct": 0.0,
+      "min_z_cm": 1.61
+    }
+  },
+  "rest_min_z_cm": 0.128,
+  "renders": {
+    "three_quarter": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\renders\\three_quarter.png",
+    "gameplay_view": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\renders\\gameplay_view.png",
+    "front": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\renders\\front.png",
+    "side": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\renders\\side.png"
+  },
+  "fbx": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\LeafDragon.fbx",
+  "blend": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v03\\LeafDragon.blend",
+  "reimport": {
+    "armatures": 1,
+    "meshes": 1,
+    "bones": 19,
+    "dimensions_m": [
+      0.8114,
+      1.2969,
+      0.9942
+    ],
+    "unweighted_vertices": 0
+  },
+  "errors": []
+}

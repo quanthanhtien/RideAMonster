@@ -1,0 +1,46 @@
+[
+  {
+    "step": "seed",
+    "change": "V6 brute blueprint re-measured on the 3D sample (H = 0.19 m)",
+    "iou": {
+      "front": 0.72,
+      "side": 0.674,
+      "top": 0.764,
+      "three_quarter": 0.773
+    }
+  },
+  {
+    "step": "scale",
+    "change": "torso / shoulders / fists / legs / antlers scaled to sample sizes, then uniform 0.177 m H",
+    "iou": {
+      "front": 0.766,
+      "side": 0.7,
+      "top": 0.768,
+      "three_quarter": 0.76
+    }
+  },
+  {
+    "step": "fit_to_mesh_target",
+    "change": "bounded coordinate descent, 162 accepted one-parameter steps (log: purple_antler_brute_blocks_fitlog.json)",
+    "iou": {
+      "front": 0.876,
+      "side": 0.821,
+      "top": 0.91,
+      "three_quarter": 0.891
+    }
+  },
+  {
+    "step": "manual",
+    "change": "face parts moved onto the enlarged cranium front (eyes were hidden), pupils thicker, jaw pivot at the hinge, feet lowered 0.07 H, chest/head ranges corrected from sample measurements, knuckle-walker gait lift for Walk/Run",
+    "iou": {
+      "front": 0.871,
+      "side": 0.811,
+      "top": 0.909,
+      "three_quarter": 0.887
+    }
+  },
+  {
+    "step": "palette",
+    "change": "palette re-measured from the reference sheet (k-means)"
+  }
+]

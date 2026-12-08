@@ -1,0 +1,120 @@
+{
+  "cube_only": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 128,
+    "empties": 9,
+    "objects": 137
+  },
+  "cube_count": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 128,
+    "objects": 137,
+    "min": 65,
+    "target": 128,
+    "max": 135
+  },
+  "hierarchy": {
+    "errors": [],
+    "warnings": [
+      "24 cubes are parented to other cubes (allowed): ['Torso_Upper_VoxLeft1', 'Shoulder_VoxTop2_R', 'Torso_Hunch_VoxBack1', 'Shoulder_VoxTop2_L', 'Forearm_VoxOuter3_L']"
+    ],
+    "root": "Monster_Root",
+    "pivots": [
+      "Pivot_Arm_L",
+      "Pivot_Arm_R",
+      "Pivot_Body",
+      "Pivot_Head",
+      "Pivot_Jaw",
+      "Pivot_Leg_L",
+      "Pivot_Leg_R",
+      "Pivot_Tail"
+    ],
+    "objects": 137
+  },
+  "joints": {
+    "errors": [],
+    "warnings": [],
+    "clusters": 1,
+    "min_ratio": 0.265
+  },
+  "proportion": {
+    "errors": [],
+    "warnings": [],
+    "height": 3.522,
+    "head_forward_m": 1.001,
+    "head_above_shoulders_m": 0.216,
+    "torso_pitch_max_deg": 28.0,
+    "arm_volume_upper_vs_lower": [
+      1.25,
+      1.37
+    ]
+  },
+  "framing": {
+    "errors": [],
+    "warnings": [],
+    "monster_size_m": [
+      3.8,
+      3.862,
+      3.522
+    ],
+    "views": {
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.219,
+          0.157
+        ],
+        "max": [
+          0.701,
+          0.714
+        ]
+      },
+      "gameplay_view": {
+        "ok": true,
+        "min": [
+          0.27,
+          0.2
+        ],
+        "max": [
+          0.671,
+          0.629
+        ]
+      },
+      "front": {
+        "ok": true,
+        "min": [
+          0.218,
+          0.222
+        ],
+        "max": [
+          0.782,
+          0.748
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.231,
+          0.197
+        ],
+        "max": [
+          0.775,
+          0.748
+        ]
+      }
+    },
+    "turf_views": {
+      "gameplay_view": true
+    }
+  },
+  "export": {
+    "errors": [],
+    "warnings": [],
+    "size_kb": 333.1,
+    "imported_objects": 137,
+    "meshes": 128,
+    "max_position_drift_m": 0.0
+  }
+}

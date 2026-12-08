@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fad0ce70a8b3b91438ad705df3a0a102, type: 3}
+  m_Name: 00_LakeLurker
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.DinosaurConfigSO
+  dinosaurId: m_monster_lake
+  displayName: Lake Lurker
+  rarity: 4
+  zoneIndex: 0
+  requiredStamina: 30
+  baseIncomePerSecond: 60
+  captureTime: 5.2
+  runSpeed: 9.22
+  spawnWeight: 10
+  isEvent: 0
+  sellValue: 3600
+  prefab: {fileID: 5332253008983402038, guid: c171977fa5d1f414fbd7b546bdc610aa, type: 3}
+  icon: {fileID: 21300000, guid: 5184b634791889548bb546ba16ef87a4, type: 3}
+  roar: {fileID: 0}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelLength: 7.1
+  description: 

@@ -1,0 +1,111 @@
+{
+  "cube_only": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 110,
+    "empties": 11,
+    "objects": 121
+  },
+  "cube_count": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 110,
+    "objects": 121,
+    "min": 45,
+    "target": 110,
+    "max": 115
+  },
+  "hierarchy": {
+    "errors": [],
+    "warnings": [
+      "9 cubes are parented to other cubes (allowed): ['Torso_Chest_VoxLeft2', 'Torso_Chest_VoxLeft1', 'Torso_Chest_VoxFront1', 'Torso_Chest_VoxFront2', 'Torso_Chest_VoxRight1']"
+    ],
+    "root": "Monster_Root",
+    "pivots": [
+      "Pivot_Arm_L",
+      "Pivot_Arm_R",
+      "Pivot_Body",
+      "Pivot_Head",
+      "Pivot_Jaw",
+      "Pivot_Leg_L",
+      "Pivot_Leg_R",
+      "Pivot_Tail",
+      "Pivot_Wing_L",
+      "Pivot_Wing_R"
+    ],
+    "objects": 121
+  },
+  "joints": {
+    "errors": [],
+    "warnings": [],
+    "clusters": 1,
+    "min_ratio": 0.388
+  },
+  "proportion": {
+    "errors": [],
+    "warnings": [],
+    "height": 3.812,
+    "arm_volume_upper_vs_lower": [
+      0.86,
+      0.19
+    ]
+  },
+  "framing": {
+    "errors": [],
+    "warnings": [],
+    "monster_size_m": [
+      3.025,
+      6.601,
+      3.812
+    ],
+    "views": {
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.216,
+          0.248
+        ],
+        "max": [
+          0.712,
+          0.684
+        ]
+      },
+      "gameplay_view": {
+        "ok": true,
+        "min": [
+          0.286,
+          0.288
+        ],
+        "max": [
+          0.668,
+          0.603
+        ]
+      },
+      "front": {
+        "ok": true,
+        "min": [
+          0.334,
+          0.272
+        ],
+        "max": [
+          0.666,
+          0.71
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.146,
+          0.264
+        ],
+        "max": [
+          0.871,
+          0.712
+        ]
+      }
+    },
+    "turf_views": {
+      "gameplay_view": true
+    }
+  }
+}

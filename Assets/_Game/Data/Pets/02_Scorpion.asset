@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fad0ce70a8b3b91438ad705df3a0a102, type: 3}
+  m_Name: 02_Scorpion
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.DinosaurConfigSO
+  dinosaurId: pet_022
+  displayName: Scorpion
+  rarity: 1
+  zoneIndex: 2
+  requiredStamina: 80
+  baseIncomePerSecond: 200
+  captureTime: 2.9
+  runSpeed: 24
+  spawnWeight: 10
+  isEvent: 0
+  sellValue: 12000
+  prefab: {fileID: 7308859956641614295, guid: b04fa7003e293ca469159e3251070405, type: 3}
+  icon: {fileID: 21300000, guid: 73026b7b722852f4d9f2d5b8549c09bd, type: 2}
+  roar: {fileID: 8300000, guid: 35493027d5bc0124ba36b3c63684d645, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelLength: 6.5396366
+  description: 

@@ -1,0 +1,119 @@
+{
+  "source": "D:/dev/Game/unity/RideADino_New/Assets/_Game/Models/tripo_convert_16326527-3c49-4796-96c9-579513b16649.fbx",
+  "segmentation_from": "output/working/purple_antler_brute_blocks/v6_01/resolved_blueprint.json",
+  "palette": {
+    "shadow": "#2D1879",
+    "base": "#5324B4",
+    "light": "#7D38EA",
+    "highlight": "#AC54F7",
+    "cyan": "#51C0F8",
+    "cyan_shadow": "#2E8ADA",
+    "cyan_tip": "#81E4FB",
+    "yellow": "#FAE351",
+    "eye": "#FFD62E",
+    "mouth": "#1E0E33",
+    "teeth": "#FFF6E6"
+  },
+  "original": {
+    "vertices": 596,
+    "faces": 759,
+    "bones": 78
+  },
+  "colour_counts": {
+    "base": 2,
+    "cyan_tip": 280,
+    "eye": 2,
+    "highlight": 351,
+    "light": 107,
+    "yellow": 17
+  },
+  "part_face_counts": {
+    "Ankle_L": 15,
+    "Ankle_R": 15,
+    "Chest": 75,
+    "Elbow_L": 39,
+    "Elbow_R": 39,
+    "Head": 252,
+    "Hip_L": 15,
+    "Hip_R": 14,
+    "Jaw": 8,
+    "Knee_L": 13,
+    "Knee_R": 13,
+    "Neck": 3,
+    "Pelvis": 15,
+    "Shoulder_L": 55,
+    "Shoulder_R": 55,
+    "Spine": 19,
+    "Tail": 44,
+    "Wrist_L": 34,
+    "Wrist_R": 36
+  },
+  "edited": {
+    "vertices": 749,
+    "faces": 759,
+    "split_edges": 146,
+    "materials": [
+      "base",
+      "cyan_tip",
+      "eye",
+      "highlight",
+      "light",
+      "yellow"
+    ]
+  },
+  "rest_shape_unchanged": true,
+  "rig": {
+    "bones": 19,
+    "vertices_on_two_bones_after_split": 4
+  },
+  "smoke": {
+    "Idle": {
+      "max_seam_opening_cm": 2.47,
+      "min_z_cm": -1.72
+    },
+    "Walk": {
+      "max_seam_opening_cm": 5.5,
+      "min_z_cm": -2.33
+    },
+    "Run": {
+      "max_seam_opening_cm": 9.1,
+      "min_z_cm": -3.43
+    },
+    "Jump": {
+      "max_seam_opening_cm": 7.61,
+      "min_z_cm": 13.06
+    },
+    "Attack": {
+      "max_seam_opening_cm": 15.71,
+      "min_z_cm": 3.11
+    },
+    "Roar": {
+      "max_seam_opening_cm": 10.12,
+      "min_z_cm": 1.66
+    }
+  },
+  "compare_sheet": "output/working/purple_antler_brute_tripo_edit/v01\\tripo_vs_edited.png",
+  "fbx": "output/working/purple_antler_brute_tripo_edit/v01\\PurpleAntlerBrute_TripoEdit.fbx",
+  "reimport": {
+    "armatures": 1,
+    "meshes": 1,
+    "bones": 19,
+    "other": [],
+    "vertices": 749,
+    "not_rigid": 0,
+    "dimensions_m": [
+      0.9995,
+      0.9546,
+      0.9146
+    ],
+    "materials": [
+      "PurpleAntlerBrute_TripoEdit_base.001",
+      "PurpleAntlerBrute_TripoEdit_cyan_tip.001",
+      "PurpleAntlerBrute_TripoEdit_eye.001",
+      "PurpleAntlerBrute_TripoEdit_highlight.001",
+      "PurpleAntlerBrute_TripoEdit_light.001",
+      "PurpleAntlerBrute_TripoEdit_yellow.001"
+    ]
+  },
+  "errors": []
+}

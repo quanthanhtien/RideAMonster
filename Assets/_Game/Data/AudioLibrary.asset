@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a29cb326263f424d989911f158961b7, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.AudioLibrarySO
+  musicRanch: {fileID: 8300000, guid: 3a7d2e53d2adb7a4687c0412c357dae3, type: 3}
+  musicZones:
+  - {fileID: 8300000, guid: dd63d9b6915f2da4d95ce46319400cb6, type: 3}
+  jump: {fileID: 8300000, guid: fa7581703fd91a543b74f61b41dcd287, type: 3}
+  jumpLand: {fileID: 0}
+  tameSuccess: {fileID: 8300000, guid: 37261da5e3d2c6f4e88f7f204a84acac, type: 3}
+  fail: {fileID: 0}
+  buy: {fileID: 0}
+  upgrade: {fileID: 8300000, guid: 516aac1620eb7f04cb9b22b281a08772, type: 3}
+  click: {fileID: 8300000, guid: 24532ec1796a65141a46dc408743c755, type: 3}
+  confirm: {fileID: 8300000, guid: 6ef588b459f828743be337a7d7551940, type: 3}
+  deposit: {fileID: 8300000, guid: 5ea157e8fe76a7140bff41cbe2e4b171, type: 3}
+  impact: {fileID: 8300000, guid: 39e308730ef86584095a4f16c02de28d, type: 3}
+  footsteps: {fileID: 8300000, guid: f5684b7227029324d8db148be548a9f7, type: 3}
+  dinoRun: {fileID: 8300000, guid: 496ee9716af3d5c4b82511e40103284e, type: 3}
+  huntStart: {fileID: 8300000, guid: b1737b0d134904b4a912f4e888cc19fe, type: 3}
+  train: {fileID: 8300000, guid: d21b171836fe1504783a59c3136b6ec2, type: 3}
+  secretAlert: {fileID: 0}

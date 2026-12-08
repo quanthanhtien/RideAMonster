@@ -1,0 +1,86 @@
+{
+  "blueprint": "blueprints\\examples\\one_eyed_gobbler.json",
+  "time": "2026-11-19 20:32:38",
+  "status": "SUCCESS",
+  "blueprint_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "cube_count": 25
+  },
+  "monster_id": "one_eyed_gobbler",
+  "version": "v01",
+  "geometry": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 25,
+    "empties": 9,
+    "objects": 34,
+    "cube_count_max": 35
+  },
+  "signature": "47642528f9a68a5c",
+  "scene": "CMG_one_eyed_gobbler",
+  "root": "OneEyedGobbler_Root",
+  "blend": "output\\working\\one_eyed_gobbler\\v01\\one_eyed_gobbler.blend",
+  "cameras": {
+    "ortho_scale": 3.497,
+    "monster_size_m": [
+      2.242,
+      1.936,
+      2.394
+    ],
+    "framing": {
+      "front": {
+        "ok": true,
+        "min": [
+          0.18,
+          0.142
+        ],
+        "max": [
+          0.82,
+          0.838
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.223,
+          0.143
+        ],
+        "max": [
+          0.777,
+          0.844
+        ]
+      },
+      "back": {
+        "ok": true,
+        "min": [
+          0.18,
+          0.15
+        ],
+        "max": [
+          0.82,
+          0.846
+        ]
+      },
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.206,
+          0.07
+        ],
+        "max": [
+          0.867,
+          0.822
+        ]
+      }
+    }
+  },
+  "previews": {
+    "front": "output\\previews\\one_eyed_gobbler\\v01\\front.png",
+    "side": "output\\previews\\one_eyed_gobbler\\v01\\side.png",
+    "back": "output\\previews\\one_eyed_gobbler\\v01\\back.png",
+    "three_quarter": "output\\previews\\one_eyed_gobbler\\v01\\three_quarter.png",
+    "contact_sheet": "output\\previews\\one_eyed_gobbler\\v01\\contact_sheet.png"
+  }
+}

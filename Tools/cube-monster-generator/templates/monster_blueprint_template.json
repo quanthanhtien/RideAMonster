@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "id": "my_monster",
+  "name": "My Monster",
+  "description": "",
+  "style": "roblox_simulator_cube_monster",
+  "geometry_mode": "cube_only",
+  "cube_count_min": 45,
+  "cube_count_target": 75,
+  "cube_count_max": 115,
+  "body_plan": "hunched_brawler_creature",
+  "reference": "references/style_reference.png",
+  "colors": {
+    "primary_base": "#RRGGBB",
+    "primary_light": "#RRGGBB",
+    "primary_dark": "#RRGGBB",
+    "secondary": "#RRGGBB",
+    "accent_1": "#RRGGBB",
+    "accent_2": "#RRGGBB",
+    "eye": "#RRGGBB",
+    "mouth": "#RRGGBB",
+    "teeth": "#RRGGBB"
+  },
+  "pivots": [
+    {
+      "name": "Pivot_Body",
+      "parent": "Monster_Root",
+      "position": [
+        0,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "Pivot_Head",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        -0.7,
+        0.5
+      ]
+    },
+    {
+      "name": "Pivot_Jaw",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.25,
+        -0.2
+      ]
+    },
+    {
+      "name": "Pivot_Arm_L",
+      "parent": "Pivot_Body",
+      "position": [
+        0.9,
+        -0.2,
+        0.4
+      ],
+      "mirror_x": true
+    },
+    {
+      "name": "Pivot_Leg_L",
+      "parent": "Pivot_Body",
+      "position": [
+        0.5,
+        0.3,
+        -0.5
+      ],
+      "mirror_x": true
+    }
+  ],
+  "parts": [
+    {
+      "name": "Torso_Upper",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        18,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.5,
+        1.2,
+        1.0
+      ],
+      "material": "primary_base",
+      "role": "torso"
+    },
+    {
+      "name": "Fist_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.4,
+        -0.5,
+        -1.4
+      ],
+      "rotation": [
+        -10,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.8,
+        0.8,
+        0.5
+      ],
+      "material": "primary_dark",
+      "role": "fist",
+      "mirror_x": true
+    }
+  ]
+}

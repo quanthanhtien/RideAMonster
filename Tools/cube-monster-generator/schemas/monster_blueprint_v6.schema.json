@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cube-monster-generator/monster_blueprint_v6.schema.json",
+  "title": "Cube Monster Blueprint v6 (anatomy-driven)",
+  "description": "Spec 6.0 section 11. Landmarks and module parameters are in head widths (H = cranium width). The anatomy solver (generator/anatomy_solver.py) additionally enforces part roles, unique ids, referential integrity of hosts / adjacency and acyclic antler graphs; generator/blueprint_validator.validate_v6 mirrors this schema without a jsonschema dependency.",
+  "type": "object",
+  "required": ["id", "version", "body_plan", "geometry_mode", "unit", "landmarks", "modules", "palette", "reference_manifest"],
+  "$defs": {
+    "vec3": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+    "hex": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"},
+    "role": {"enum": ["cranium", "brow", "eye_socket", "eye", "pupil", "snout", "nose", "mouth", "jaw", "fang", "cheek", "crest", "antler",
+                      "antler_proxy", "pelvis", "abdomen", "chest", "chest_plate", "neck", "shoulder", "upper_arm", "forearm", "fist", "claw",
+                      "stud", "thigh", "shin", "foot", "toe_claw", "spine", "tail"]},
+    "positive": {"type": "number", "exclusiveMinimum": 0},
+    "size3": {"type": "array", "items": {"$ref": "#/$defs/positive"}, "minItems": 3, "maxItems": 3},
+    "facePart": {
+      "type": "object",
+      "required": ["id", "role", "center", "size", "material"],
+      "properties": {
+        "id": {"type": "string"}, "role": {"$ref": "#/$defs/role"}, "center": {"$ref": "#/$defs/vec3"}, "size": {"$ref": "#/$defs/size3"},
+        "rot": {"$ref": "#/$defs/vec3"}, "material": {"type": "string"}, "owner": {"enum": ["head", "jaw"]}, "mirror": {"type": "boolean"},
+        "adjacency": {"type": "array", "items": {"type": "string"}}, "stage": {"enum": ["anatomy", "detail"]}
+      }
+    },
+    "accent": {
+      "type": "object",
+      "required": ["id", "role", "host", "at", "size", "material"],
+      "properties": {
+        "id": {"type": "string"}, "role": {"$ref": "#/$defs/role"}, "host": {"type": "string"}, "at": {"$ref": "#/$defs/vec3"},
+        "size": {"$ref": "#/$defs/size3"}, "rot": {"$ref": "#/$defs/vec3"}, "material": {"type": "string"}, "mirror": {"type": "boolean"}, "sink": {"type": "number"}
+      }
+    }
+  },
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "name": {"type": "string"},
+    "version": {"type": "string", "pattern": "^6\\.[0-9]+$"},
+    "geometry_mode": {"enum": ["strict_cube", "deformed_cube"]},
+    "deformed_cube_approved_by_user": {"type": "boolean"},
+    "unit": {"const": "head_width"},
+    "H_m": {"$ref": "#/$defs/positive"},
+    "body_plan": {"type": "string"},
+    "seed": {"type": "integer"},
+    "landmarks": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/vec3"}},
+    "landmarks_spec_seed": {"type": "object", "additionalProperties": {"$ref": "#/$defs/vec3"}},
+    "modules": {
+      "type": "object", "required": ["blockout"],
+      "properties": {
+        "blockout": {"enum": ["brawler_v6"]}, "face": {"enum": ["brute_face_v6", null]}, "antlers": {"enum": ["wide_branch_v6", null]},
+        "limbs": {"enum": ["heavy_forearm_v6", null]}, "tail": {"enum": ["short_segmented_v6", null]}
+      }
+    },
+    "params": {
+      "type": "object",
+      "properties": {
+        "face": {"type": "object", "properties": {"head_pitch_deg": {"type": "number"}, "parts": {"type": "array", "items": {"$ref": "#/$defs/facePart"}}}},
+        "antlers": {
+          "type": "object", "required": ["nodes", "edges", "widths"],
+          "properties": {
+            "root_node": {"type": "string"}, "nodes": {"type": "object", "additionalProperties": {"$ref": "#/$defs/vec3"}},
+            "edges": {"type": "array", "items": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2}},
+            "widths": {"type": "array", "items": {"$ref": "#/$defs/positive"}}, "materials": {"type": "array", "items": {"type": "string"}},
+            "overlap": {"type": "number", "minimum": 0}, "proxy_edge": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2}
+          }
+        },
+        "limbs": {"type": "object", "properties": {"accents": {"type": "array", "items": {"$ref": "#/$defs/accent"}}}}
+      }
+    },
+    "palette": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/hex"}},
+    "emission": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0, "maximum": 0.2}},
+    "budget": {"type": "object", "properties": {"min": {"type": "integer"}, "target": {"type": "integer"}, "max": {"type": "integer", "maximum": 115}}},
+    "reference_manifest": {
+      "type": "object", "required": ["character_reference", "style_reference", "map_reference", "rejected_reference"],
+      "properties": {
+        "character_reference": {"type": "array", "items": {"type": "string"}}, "style_reference": {"type": "array", "items": {"type": "string"}},
+        "map_reference": {"type": "array", "items": {"type": "string"}}, "rejected_reference": {"type": "array", "items": {"type": "string"}},
+        "calibration": {"type": "string"}
+      }
+    },
+    "proportion_ranges": {"type": "object"}
+  }
+}

@@ -1,0 +1,2181 @@
+{
+  "run_id": "purple_antler_brute_v6_03_final",
+  "monster_id": "purple_antler_brute",
+  "version": "v6_03",
+  "stage": "final",
+  "time": "2026-11-21 12:02:58",
+  "blender_version": "5.2.1 LTS",
+  "generator_version": "6.0.0",
+  "seed": 42,
+  "geometry_mode": "strict_cube",
+  "approval_status": "NOT_APPROVED",
+  "revision_history": [
+    {
+      "round": 0,
+      "change": "re-measured v6_02 against BiRefNet reference masks (front/side/3-4)",
+      "iou": {
+        "front": 0.754,
+        "side": 0.752,
+        "three_quarter": 0.74
+      }
+    },
+    {
+      "round": 1,
+      "change": "arms in (shoulder/elbow/wrist x), antler beam lower + more horizontal, forward branch, tail lower",
+      "iou": {
+        "front": 0.76,
+        "side": 0.743,
+        "three_quarter": 0.744
+      }
+    },
+    {
+      "round": 2,
+      "change": "tail back up (showed through leg gap), cheek spikes higher, shorter tines, smaller shoulders",
+      "iou": {
+        "front": 0.749,
+        "side": 0.771,
+        "three_quarter": 0.741
+      },
+      "note": "shorter tines lowered bbox height -> model relatively wider"
+    },
+    {
+      "round": 3,
+      "change": "tine height restored, arms narrower",
+      "iou": {
+        "front": 0.778,
+        "side": 0.773,
+        "three_quarter": 0.77
+      }
+    },
+    {
+      "round": 4,
+      "change": "fists forward, thinner legs, mane lower",
+      "iou": {
+        "front": 0.779,
+        "side": 0.767,
+        "three_quarter": 0.763
+      },
+      "result": "worse overall"
+    },
+    {
+      "round": 5,
+      "change": "fists back, feet back",
+      "iou": {
+        "front": 0.777,
+        "side": 0.772,
+        "three_quarter": 0.758
+      },
+      "result": "worse -> ROLLBACK to round 3"
+    },
+    {
+      "round": 6,
+      "change": "third tine per antler (P3-C1)",
+      "iou": {
+        "front": 0.79,
+        "side": 0.774,
+        "three_quarter": 0.769
+      }
+    },
+    {
+      "round": 7,
+      "change": "narrower chest and thighs, wider forearm B",
+      "iou": {
+        "front": 0.793,
+        "side": 0.774,
+        "three_quarter": 0.766
+      }
+    },
+    {
+      "round": 8,
+      "change": "slimmer leg depth, deeper fists",
+      "iou": {
+        "front": 0.794,
+        "side": 0.774,
+        "three_quarter": 0.769
+      }
+    },
+    {
+      "round": 9,
+      "change": "knees/ankles further back, mane hump lower",
+      "iou": {
+        "front": 0.793,
+        "side": 0.78,
+        "three_quarter": 0.767
+      }
+    },
+    {
+      "round": 10,
+      "change": "tines spread in depth",
+      "iou": {
+        "front": 0.791,
+        "side": 0.773,
+        "three_quarter": 0.768
+      },
+      "result": "worse -> ROLLBACK to round 9"
+    },
+    {
+      "round": 11,
+      "change": "smaller cheek spikes",
+      "iou": {
+        "front": 0.792,
+        "side": 0.78,
+        "three_quarter": 0.767
+      },
+      "result": "worse -> ROLLBACK to round 9; stopped: no further progress (spec 15 -> NEEDS_REVIEW)"
+    }
+  ],
+  "blueprint_validation": {
+    "errors": []
+  },
+  "input_hashes": {
+    "blueprint": "7e91dc9d4f66a82e",
+    "resolved": "a71215ce80c56ca3",
+    "character_sheet.png": "92ac3143fefc6d3f",
+    "purple_antler_brute_v5_contact_sheet.png": "395d03fa1f8f9ab7",
+    "calibration": "e28923adc7050710"
+  },
+  "scene": "CMG_purple_antler_brute_v6",
+  "root": "Monster_Root",
+  "collection": "PurpleAntlerBrute_v6_03",
+  "grounding_check_m": -0.0,
+  "camera_matrices": {
+    "three_quarter": [
+      [
+        0.81915,
+        -0.17724,
+        0.5455,
+        5.26852
+      ],
+      [
+        0.57358,
+        0.25313,
+        -0.77906,
+        -7.15407
+      ],
+      [
+        0.0,
+        0.95106,
+        0.30902,
+        4.69991
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "gameplay_view": [
+      [
+        0.86603,
+        -0.33457,
+        0.37157,
+        3.799
+      ],
+      [
+        0.5,
+        0.57948,
+        -0.64358,
+        -6.2099
+      ],
+      [
+        0.0,
+        0.74314,
+        0.66913,
+        8.55667
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "front": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -16.52789
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.7154
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "side": [
+      [
+        -0.0,
+        -0.0,
+        -1.0,
+        -16.46786
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.37015
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        1.7154
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "back": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        1.0,
+        17.26819
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.7154
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "top": [
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.37015
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        18.61345
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "three_quarter_ref": [
+      [
+        0.98481,
+        -0.02116,
+        0.17235,
+        3.32163
+      ],
+      [
+        0.17365,
+        0.12002,
+        -0.97747,
+        -18.46773
+      ],
+      [
+        -0.0,
+        0.99255,
+        0.12187,
+        4.06409
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "face": [
+      [
+        0.93969,
+        -0.0476,
+        0.33869,
+        2.00204
+      ],
+      [
+        0.34202,
+        0.13078,
+        -0.93055,
+        -6.09257
+      ],
+      [
+        0.0,
+        0.99027,
+        0.13917,
+        2.67067
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "camera_defs": {
+    "front": {
+      "view": "front",
+      "centre": [
+        0.0,
+        0.37015212399999997,
+        1.715402476583
+      ],
+      "ortho_scale": 4.2245105680176005,
+      "res": 512,
+      "right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "side": {
+      "view": "side",
+      "centre": [
+        0.0,
+        0.37015212399999997,
+        1.715402476583
+      ],
+      "ortho_scale": 4.1169659437992,
+      "res": 512,
+      "right": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "back": {
+      "view": "back",
+      "centre": [
+        0.0,
+        0.37015212399999997,
+        1.715402476583
+      ],
+      "ortho_scale": 4.2245105680176005,
+      "res": 512,
+      "right": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "top": {
+      "view": "top",
+      "centre": [
+        0.0,
+        0.37015212399999997,
+        1.715402476583
+      ],
+      "ortho_scale": 4.2245105680176005,
+      "res": 512,
+      "right": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "forward": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "three_quarter_ref": {
+      "view": "three_quarter_ref",
+      "centre": [
+        0.0,
+        0.37015212399999997,
+        1.715402476583
+      ],
+      "ortho_scale": 4.818034537058849,
+      "res": 512,
+      "right": [
+        0.984807753012208,
+        0.17364817766693033,
+        -0.0
+      ],
+      "up": [
+        -0.021162389395769192,
+        0.12001787423989643,
+        0.992546151641322
+      ],
+      "forward": [
+        -0.17235383048284025,
+        0.9774671453588046,
+        -0.12186934340514748
+      ]
+    }
+  },
+  "blend": "output\\working\\purple_antler_brute\\v6_03\\purple_antler_brute_v6_03.blend",
+  "mask_paths": {
+    "front": "output\\working\\purple_antler_brute\\v6_03\\pass_front.png",
+    "side": "output\\working\\purple_antler_brute\\v6_03\\pass_side.png",
+    "back": "output\\working\\purple_antler_brute\\v6_03\\pass_back.png",
+    "top": "output\\working\\purple_antler_brute\\v6_03\\pass_top.png",
+    "three_quarter_ref": "output\\working\\purple_antler_brute\\v6_03\\pass_three_quarter_ref.png"
+  },
+  "blender_vs_raster_mask_iou": {
+    "front": 1.0,
+    "side": 1.0,
+    "back": 1.0,
+    "top": 0.9999,
+    "three_quarter_ref": 1.0
+  },
+  "render_engine": "CYCLES",
+  "turf_views": {
+    "gameplay_view": true
+  },
+  "previews": {
+    "three_quarter": "output\\working\\purple_antler_brute\\v6_03\\three_quarter.png",
+    "gameplay_view": "output\\working\\purple_antler_brute\\v6_03\\gameplay_view.png",
+    "front": "output\\working\\purple_antler_brute\\v6_03\\front.png",
+    "side": "output\\working\\purple_antler_brute\\v6_03\\side.png",
+    "back": "output\\working\\purple_antler_brute\\v6_03\\back.png",
+    "top": "output\\working\\purple_antler_brute\\v6_03\\top.png",
+    "face": "output\\working\\purple_antler_brute\\v6_03\\face.png",
+    "three_quarter_ref": "output\\working\\purple_antler_brute\\v6_03\\three_quarter_ref.png",
+    "contact_sheet": "output\\working\\purple_antler_brute\\v6_03\\contact_sheet.png",
+    "overlay_sheet": "output\\working\\purple_antler_brute\\v6_03\\overlay_sheet.png",
+    "silhouette_compare": "output\\working\\purple_antler_brute\\v6_03\\silhouette_compare.png"
+  },
+  "blender_smoke_test": {
+    "Idle": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Walk": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Run": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Jump": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Attack": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Roar": {
+      "max_matrix_diff_vs_fk": 4e-07,
+      "clusters": 1,
+      "ok": true
+    }
+  },
+  "status": "NEEDS_REVISION",
+  "total": 91.7,
+  "scores": {
+    "silhouette": 78.8,
+    "anatomy": 84.9,
+    "face": 100.0,
+    "antler": 100.0,
+    "geometry": 100.0,
+    "color": 100.0,
+    "pose": 100.0
+  },
+  "weights": {
+    "silhouette": 25,
+    "anatomy": 20,
+    "face": 20,
+    "antler": 15,
+    "geometry": 10,
+    "color": 5,
+    "pose": 5
+  },
+  "hard_failures": [],
+  "stage_failures": [
+    "silhouette IoU below 0.80 in ['front', 'side']",
+    "landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.1195, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1369, 'pass_0_08': False, 'verified_annotation': False}})"
+  ],
+  "cube_count": 82,
+  "tri_count": 984,
+  "calibration": "approximate",
+  "silhouette": {
+    "status": "approximate",
+    "errors": [
+      "silhouette IoU below 0.80 in ['front', 'side']"
+    ],
+    "warnings": [],
+    "views": {
+      "front": {
+        "iou": 0.7931,
+        "pass_0_80": false,
+        "target_0_85": false,
+        "confidence": 0.6,
+        "scale_model_px_per_ref_px": 1.7049,
+        "alignment": "uniform scale by bbox height + bottom-centre translation",
+        "nme": 0.1195,
+        "nme_pass_0_08": false,
+        "landmark_errors_H": {
+          "head": 0.082,
+          "jaw": 0.12,
+          "shoulder_L": 0.073,
+          "shoulder_R": 0.115,
+          "elbow_L": 0.252,
+          "elbow_R": 0.305,
+          "wrist_L": 0.138,
+          "wrist_R": 0.188,
+          "hip_L": 0.1,
+          "hip_R": 0.113,
+          "knee_L": 0.081,
+          "knee_R": 0.03,
+          "ankle_L": 0.062,
+          "ankle_R": 0.014
+        },
+        "landmark_annotation": {
+          "annotator": "Claude (vision, 4x zoom grid)",
+          "verified_by_human": false
+        },
+        "comparison": {
+          "iou": 0.7931,
+          "bbox_ratio": {
+            "model": 1.024,
+            "reference": 1.0481
+          },
+          "features": {
+            "horn_spread": {
+              "model": 3.692,
+              "reference": 3.517,
+              "delta": 0.175
+            },
+            "head_band": {
+              "model": 2.95,
+              "reference": 2.713,
+              "delta": 0.237
+            },
+            "shoulder_band": {
+              "model": 3.259,
+              "reference": 3.342,
+              "delta": -0.083
+            },
+            "arm_span": {
+              "model": 4.394,
+              "reference": 4.497,
+              "delta": -0.103
+            },
+            "leg_band": {
+              "model": 4.394,
+              "reference": 4.486,
+              "delta": -0.092
+            },
+            "leg_gap": {
+              "model": 0.887,
+              "reference": 0.67,
+              "delta": 0.217
+            }
+          },
+          "bands": [
+            {
+              "band": [
+                0.0,
+                0.083
+              ],
+              "width_delta_H": -0.093,
+              "left_edge_delta_H": -0.052,
+              "right_edge_delta_H": -0.041
+            },
+            {
+              "band": [
+                0.083,
+                0.167
+              ],
+              "width_delta_H": -0.103,
+              "left_edge_delta_H": -0.052,
+              "right_edge_delta_H": -0.052
+            },
+            {
+              "band": [
+                0.167,
+                0.25
+              ],
+              "width_delta_H": -0.083,
+              "left_edge_delta_H": -0.041,
+              "right_edge_delta_H": -0.041
+            },
+            {
+              "band": [
+                0.25,
+                0.333
+              ],
+              "width_delta_H": 0.124,
+              "left_edge_delta_H": 0.052,
+              "right_edge_delta_H": 0.072
+            },
+            {
+              "band": [
+                0.333,
+                0.417
+              ],
+              "width_delta_H": -0.062,
+              "left_edge_delta_H": -0.031,
+              "right_edge_delta_H": -0.031
+            },
+            {
+              "band": [
+                0.417,
+                0.5
+              ],
+              "width_delta_H": -0.32,
+              "left_edge_delta_H": -0.196,
+              "right_edge_delta_H": -0.124
+            },
+            {
+              "band": [
+                0.5,
+                0.583
+              ],
+              "width_delta_H": 0.113,
+              "left_edge_delta_H": 0.021,
+              "right_edge_delta_H": 0.093
+            },
+            {
+              "band": [
+                0.583,
+                0.667
+              ],
+              "width_delta_H": 0.433,
+              "left_edge_delta_H": 0.052,
+              "right_edge_delta_H": 0.382
+            },
+            {
+              "band": [
+                0.667,
+                0.75
+              ],
+              "width_delta_H": 0.113,
+              "left_edge_delta_H": 0.021,
+              "right_edge_delta_H": 0.093
+            },
+            {
+              "band": [
+                0.75,
+                0.833
+              ],
+              "width_delta_H": 0.175,
+              "left_edge_delta_H": 0.052,
+              "right_edge_delta_H": 0.124
+            },
+            {
+              "band": [
+                0.833,
+                0.917
+              ],
+              "width_delta_H": 0.113,
+              "left_edge_delta_H": 0.021,
+              "right_edge_delta_H": 0.093
+            },
+            {
+              "band": [
+                0.917,
+                1.0
+              ],
+              "width_delta_H": 0.278,
+              "left_edge_delta_H": 0.093,
+              "right_edge_delta_H": 0.186
+            }
+          ],
+          "largest_mismatches": [
+            {
+              "zone": "horns / top right",
+              "cell": [
+                0,
+                5
+              ],
+              "model_only_px": 944,
+              "reference_only_px": 836,
+              "error_H2": 0.189,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_B1B2_L"
+              ]
+            },
+            {
+              "zone": "chest / arms left",
+              "cell": [
+                3,
+                1
+              ],
+              "model_only_px": 846,
+              "reference_only_px": 252,
+              "error_H2": 0.117,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Shoulder_R",
+                "Antler_P0P1_R",
+                "Stud_Shoulder_R"
+              ]
+            },
+            {
+              "zone": "horns / top left",
+              "cell": [
+                0,
+                1
+              ],
+              "model_only_px": 242,
+              "reference_only_px": 805,
+              "error_H2": 0.111,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Antler_P3P4_R",
+                "Antler_B1B2_R",
+                "Antler_P3C1_R"
+              ]
+            },
+            {
+              "zone": "horns / top right",
+              "cell": [
+                1,
+                5
+              ],
+              "model_only_px": 0,
+              "reference_only_px": 1037,
+              "error_H2": 0.11,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Antler_P2B1_L",
+                "Antler_P1P2_L",
+                "Crest"
+              ]
+            },
+            {
+              "zone": "chest / arms right",
+              "cell": [
+                3,
+                5
+              ],
+              "model_only_px": 767,
+              "reference_only_px": 192,
+              "error_H2": 0.102,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Shoulder_L",
+                "Cheek_L",
+                "Antler_P0P1_L"
+              ]
+            },
+            {
+              "zone": "lower body right",
+              "cell": [
+                5,
+                5
+              ],
+              "model_only_px": 851,
+              "reference_only_px": 99,
+              "error_H2": 0.101,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Chest",
+                "Thigh_L",
+                "Forearm_B_L"
+              ]
+            },
+            {
+              "zone": "chest / arms right",
+              "cell": [
+                3,
+                6
+              ],
+              "model_only_px": 924,
+              "reference_only_px": 1,
+              "error_H2": 0.098,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Shoulder_L",
+                "Stud_Shoulder_L",
+                "UpperArm_L"
+              ]
+            },
+            {
+              "zone": "feet centre",
+              "cell": [
+                7,
+                4
+              ],
+              "model_only_px": 455,
+              "reference_only_px": 426,
+              "error_H2": 0.094,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Spine_6",
+                "Shin_L",
+                "Foot_L"
+              ]
+            }
+          ],
+          "model_only_px": 15261,
+          "reference_only_px": 11184
+        },
+        "gated": true,
+        "overlay": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\overlay_front.png",
+        "silhouette_reference": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_front_reference.png",
+        "silhouette_model": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_front_model.png",
+        "silhouette_diff": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_front_diff.png"
+      },
+      "side": {
+        "iou": 0.7799,
+        "pass_0_80": false,
+        "target_0_85": false,
+        "confidence": 0.45,
+        "scale_model_px_per_ref_px": 1.8442,
+        "alignment": "uniform scale by bbox height + bottom-centre translation",
+        "nme": 0.1369,
+        "nme_pass_0_08": false,
+        "landmark_errors_H": {
+          "head": 0.114,
+          "jaw": 0.074,
+          "neck": 0.127,
+          "chest": 0.052,
+          "shoulder_L": 0.151,
+          "elbow_L": 0.151,
+          "wrist_L": 0.255,
+          "pelvis": 0.151,
+          "hip_L": 0.073,
+          "knee_L": 0.114,
+          "ankle_L": 0.11,
+          "tail_base": 0.174,
+          "tail_tip": 0.234
+        },
+        "landmark_annotation": {
+          "annotator": "Claude (vision, 4x zoom grid)",
+          "verified_by_human": false
+        },
+        "comparison": {
+          "iou": 0.7799,
+          "bbox_ratio": {
+            "model": 0.9202,
+            "reference": 0.8826
+          },
+          "features": {
+            "horn_spread": {
+              "model": 1.256,
+              "reference": 1.277,
+              "delta": -0.021
+            },
+            "head_band": {
+              "model": 2.452,
+              "reference": 2.362,
+              "delta": 0.09
+            },
+            "shoulder_band": {
+              "model": 2.905,
+              "reference": 3.015,
+              "delta": -0.11
+            },
+            "arm_span": {
+              "model": 3.94,
+              "reference": 3.779,
+              "delta": 0.161
+            },
+            "leg_band": {
+              "model": 2.925,
+              "reference": 2.573,
+              "delta": 0.352
+            },
+            "leg_gap": {
+              "model": 0.412,
+              "reference": 0.402,
+              "delta": 0.01
+            }
+          },
+          "bands": [
+            {
+              "band": [
+                0.0,
+                0.083
+              ],
+              "width_delta_H": 0.08,
+              "left_edge_delta_H": 0.04,
+              "right_edge_delta_H": 0.04
+            },
+            {
+              "band": [
+                0.083,
+                0.167
+              ],
+              "width_delta_H": 0.101,
+              "left_edge_delta_H": 0.08,
+              "right_edge_delta_H": 0.02
+            },
+            {
+              "band": [
+                0.167,
+                0.25
+              ],
+              "width_delta_H": 0.04,
+              "left_edge_delta_H": 0.08,
+              "right_edge_delta_H": -0.04
+            },
+            {
+              "band": [
+                0.25,
+                0.333
+              ],
+              "width_delta_H": -0.101,
+              "left_edge_delta_H": -0.07,
+              "right_edge_delta_H": -0.03
+            },
+            {
+              "band": [
+                0.333,
+                0.417
+              ],
+              "width_delta_H": -0.181,
+              "left_edge_delta_H": -0.392,
+              "right_edge_delta_H": 0.211
+            },
+            {
+              "band": [
+                0.417,
+                0.5
+              ],
+              "width_delta_H": -0.07,
+              "left_edge_delta_H": -0.151,
+              "right_edge_delta_H": 0.08
+            },
+            {
+              "band": [
+                0.5,
+                0.583
+              ],
+              "width_delta_H": 0.141,
+              "left_edge_delta_H": 0.06,
+              "right_edge_delta_H": 0.08
+            },
+            {
+              "band": [
+                0.583,
+                0.667
+              ],
+              "width_delta_H": 0.06,
+              "left_edge_delta_H": 0.01,
+              "right_edge_delta_H": 0.05
+            },
+            {
+              "band": [
+                0.667,
+                0.75
+              ],
+              "width_delta_H": -0.533,
+              "left_edge_delta_H": -0.472,
+              "right_edge_delta_H": -0.06
+            },
+            {
+              "band": [
+                0.75,
+                0.833
+              ],
+              "width_delta_H": -0.251,
+              "left_edge_delta_H": -0.191,
+              "right_edge_delta_H": -0.06
+            },
+            {
+              "band": [
+                0.833,
+                0.917
+              ],
+              "width_delta_H": -0.271,
+              "left_edge_delta_H": -0.211,
+              "right_edge_delta_H": -0.06
+            },
+            {
+              "band": [
+                0.917,
+                1.0
+              ],
+              "width_delta_H": -0.05,
+              "left_edge_delta_H": -0.09,
+              "right_edge_delta_H": 0.04
+            }
+          ],
+          "largest_mismatches": [
+            {
+              "zone": "feet centre",
+              "cell": [
+                7,
+                3
+              ],
+              "model_only_px": 941,
+              "reference_only_px": 477,
+              "error_H2": 0.143,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Foot_R",
+                "Shin_R",
+                "Toe_B_R"
+              ]
+            },
+            {
+              "zone": "horns / top centre",
+              "cell": [
+                1,
+                4
+              ],
+              "model_only_px": 0,
+              "reference_only_px": 1164,
+              "error_H2": 0.118,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Antler_P2P3_R",
+                "Antler_P3P4_R",
+                "Antler_P1P2_R"
+              ]
+            },
+            {
+              "zone": "feet right",
+              "cell": [
+                7,
+                5
+              ],
+              "model_only_px": 916,
+              "reference_only_px": 171,
+              "error_H2": 0.11,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Fist_R",
+                "Toe_B_R"
+              ]
+            },
+            {
+              "zone": "lower body left",
+              "cell": [
+                5,
+                0
+              ],
+              "model_only_px": 0,
+              "reference_only_px": 1030,
+              "error_H2": 0.104,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Tail_2",
+                "Spine_5",
+                "Tail_1"
+              ]
+            },
+            {
+              "zone": "feet centre",
+              "cell": [
+                7,
+                4
+              ],
+              "model_only_px": 1,
+              "reference_only_px": 1002,
+              "error_H2": 0.101,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Forearm_B_R",
+                "Fist_R",
+                "Toe_B_R"
+              ]
+            },
+            {
+              "zone": "head / shoulders centre",
+              "cell": [
+                2,
+                3
+              ],
+              "model_only_px": 3,
+              "reference_only_px": 972,
+              "error_H2": 0.099,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Spine_2",
+                "Spine_3",
+                "Antler_P1P2_R"
+              ]
+            },
+            {
+              "zone": "feet right",
+              "cell": [
+                7,
+                6
+              ],
+              "model_only_px": 616,
+              "reference_only_px": 292,
+              "error_H2": 0.092,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Fist_R",
+                "Claw_C_R",
+                "Claw_B_R"
+              ]
+            },
+            {
+              "zone": "feet left",
+              "cell": [
+                7,
+                2
+              ],
+              "model_only_px": 667,
+              "reference_only_px": 189,
+              "error_H2": 0.086,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Foot_R",
+                "Shin_R",
+                "Spine_6"
+              ]
+            }
+          ],
+          "model_only_px": 7701,
+          "reference_only_px": 12283
+        },
+        "gated": true,
+        "overlay": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\overlay_side.png",
+        "silhouette_reference": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_side_reference.png",
+        "silhouette_model": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_side_model.png",
+        "silhouette_diff": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_side_diff.png"
+      },
+      "three_quarter": {
+        "iou": 0.7665,
+        "pass_0_80": false,
+        "target_0_85": false,
+        "confidence": 0.4,
+        "scale_model_px_per_ref_px": 0.6163,
+        "alignment": "uniform scale by bbox height + bottom-centre translation",
+        "comparison": {
+          "iou": 0.7665,
+          "bbox_ratio": {
+            "model": 1.0523,
+            "reference": 1.0193
+          },
+          "features": {
+            "horn_spread": {
+              "model": 3.717,
+              "reference": 3.341,
+              "delta": 0.376
+            },
+            "head_band": {
+              "model": 3.023,
+              "reference": 2.917,
+              "delta": 0.106
+            },
+            "shoulder_band": {
+              "model": 3.27,
+              "reference": 3.235,
+              "delta": 0.035
+            },
+            "arm_span": {
+              "model": 4.493,
+              "reference": 4.352,
+              "delta": 0.141
+            },
+            "leg_band": {
+              "model": 4.435,
+              "reference": 4.329,
+              "delta": 0.106
+            },
+            "leg_gap": {
+              "model": 0.718,
+              "reference": 0.565,
+              "delta": 0.153
+            }
+          },
+          "bands": [
+            {
+              "band": [
+                0.0,
+                0.083
+              ],
+              "width_delta_H": 0.118,
+              "left_edge_delta_H": 0.012,
+              "right_edge_delta_H": 0.106
+            },
+            {
+              "band": [
+                0.083,
+                0.167
+              ],
+              "width_delta_H": 0.106,
+              "left_edge_delta_H": 0.047,
+              "right_edge_delta_H": 0.059
+            },
+            {
+              "band": [
+                0.167,
+                0.25
+              ],
+              "width_delta_H": 0.165,
+              "left_edge_delta_H": 0.118,
+              "right_edge_delta_H": 0.047
+            },
+            {
+              "band": [
+                0.25,
+                0.333
+              ],
+              "width_delta_H": 0.118,
+              "left_edge_delta_H": 0.106,
+              "right_edge_delta_H": 0.012
+            },
+            {
+              "band": [
+                0.333,
+                0.417
+              ],
+              "width_delta_H": 0.047,
+              "left_edge_delta_H": 0.129,
+              "right_edge_delta_H": -0.082
+            },
+            {
+              "band": [
+                0.417,
+                0.5
+              ],
+              "width_delta_H": 0.106,
+              "left_edge_delta_H": 0.0,
+              "right_edge_delta_H": 0.106
+            },
+            {
+              "band": [
+                0.5,
+                0.583
+              ],
+              "width_delta_H": 0.235,
+              "left_edge_delta_H": 0.153,
+              "right_edge_delta_H": 0.082
+            },
+            {
+              "band": [
+                0.583,
+                0.667
+              ],
+              "width_delta_H": 0.2,
+              "left_edge_delta_H": 0.024,
+              "right_edge_delta_H": 0.176
+            },
+            {
+              "band": [
+                0.667,
+                0.75
+              ],
+              "width_delta_H": 0.141,
+              "left_edge_delta_H": 0.0,
+              "right_edge_delta_H": 0.141
+            },
+            {
+              "band": [
+                0.75,
+                0.833
+              ],
+              "width_delta_H": 0.294,
+              "left_edge_delta_H": 0.223,
+              "right_edge_delta_H": 0.071
+            },
+            {
+              "band": [
+                0.833,
+                0.917
+              ],
+              "width_delta_H": 0.459,
+              "left_edge_delta_H": 0.388,
+              "right_edge_delta_H": 0.071
+            },
+            {
+              "band": [
+                0.917,
+                1.0
+              ],
+              "width_delta_H": 1.153,
+              "left_edge_delta_H": 0.506,
+              "right_edge_delta_H": 0.647
+            }
+          ],
+          "largest_mismatches": [
+            {
+              "zone": "horns / top left",
+              "cell": [
+                0,
+                1
+              ],
+              "model_only_px": 1354,
+              "reference_only_px": 93,
+              "error_H2": 0.2,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_P3C1_R",
+                "Antler_P3P4_R",
+                "Antler_B1B2_R"
+              ]
+            },
+            {
+              "zone": "horns / top right",
+              "cell": [
+                0,
+                6
+              ],
+              "model_only_px": 1103,
+              "reference_only_px": 195,
+              "error_H2": 0.18,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_P3C1_L",
+                "Antler_P3P4_L",
+                "Antler_B1B2_L"
+              ]
+            },
+            {
+              "zone": "horns / top left",
+              "cell": [
+                1,
+                1
+              ],
+              "model_only_px": 1074,
+              "reference_only_px": 161,
+              "error_H2": 0.171,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_P3C1_R",
+                "Antler_P2P3_R",
+                "Antler_B1B2_R"
+              ]
+            },
+            {
+              "zone": "horns / top left",
+              "cell": [
+                1,
+                2
+              ],
+              "model_only_px": 5,
+              "reference_only_px": 1138,
+              "error_H2": 0.158,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Antler_P2B1_R",
+                "Antler_B1B2_R",
+                "Antler_P1P2_R"
+              ]
+            },
+            {
+              "zone": "head / shoulders right",
+              "cell": [
+                2,
+                6
+              ],
+              "model_only_px": 893,
+              "reference_only_px": 0,
+              "error_H2": 0.124,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_P1P2_L",
+                "Antler_P2P3_L",
+                "Antler_P2B1_L"
+              ]
+            },
+            {
+              "zone": "lower body left",
+              "cell": [
+                6,
+                2
+              ],
+              "model_only_px": 801,
+              "reference_only_px": 84,
+              "error_H2": 0.122,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Forearm_B_R",
+                "Forearm_A_R",
+                "Thigh_R"
+              ]
+            },
+            {
+              "zone": "horns / top left",
+              "cell": [
+                0,
+                2
+              ],
+              "model_only_px": 475,
+              "reference_only_px": 326,
+              "error_H2": 0.111,
+              "action": "model too big here (trim / move in)",
+              "responsible_parts": [
+                "Antler_B1B2_R"
+              ]
+            },
+            {
+              "zone": "head / shoulders centre",
+              "cell": [
+                2,
+                4
+              ],
+              "model_only_px": 26,
+              "reference_only_px": 763,
+              "error_H2": 0.109,
+              "action": "model missing mass here (extend / move out)",
+              "responsible_parts": [
+                "Crest",
+                "Antler_P0P1_L",
+                "Antler_P1P2_L"
+              ]
+            }
+          ],
+          "model_only_px": 14771,
+          "reference_only_px": 7872
+        },
+        "gated": false,
+        "overlay": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\overlay_three_quarter.png",
+        "silhouette_reference": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_three_quarter_reference.png",
+        "silhouette_model": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_three_quarter_model.png",
+        "silhouette_diff": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_03\\silhouette_three_quarter_diff.png"
+      }
+    },
+    "mean_iou": 0.7865,
+    "score": 78.8
+  },
+  "landmarks": {
+    "errors": [
+      "landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.1195, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1369, 'pass_0_08': False, 'verified_annotation': False}})"
+    ],
+    "warnings": [
+      "reference landmarks are not human-verified: NME is a fit residual, not independent evidence"
+    ],
+    "items": [
+      {
+        "name": "left joints at +X, mirrored right",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "limb chains run downward",
+        "ok": true,
+        "evidence": "shoulder>elbow>wrist, hip>knee>ankle"
+      },
+      {
+        "name": "head forward of neck, neck forward of chest",
+        "ok": true,
+        "evidence": [
+          -0.74,
+          -0.4,
+          0.05
+        ]
+      },
+      {
+        "name": "tail behind the pelvis",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "landmark NME <= 0.08 H (per view)",
+        "ok": false,
+        "evidence": {
+          "front": {
+            "nme": 0.1195,
+            "pass_0_08": false,
+            "verified_annotation": false
+          },
+          "side": {
+            "nme": 0.1369,
+            "pass_0_08": false,
+            "verified_annotation": false
+          }
+        }
+      }
+    ],
+    "nme": {
+      "front": {
+        "nme": 0.1195,
+        "pass_0_08": false,
+        "verified_annotation": false
+      },
+      "side": {
+        "nme": 0.1369,
+        "pass_0_08": false,
+        "verified_annotation": false
+      }
+    },
+    "score": 80.0
+  },
+  "proportions": {
+    "head_height": {
+      "value": 1.04,
+      "range": [
+        0.85,
+        1.1
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.85,
+        0.95
+      ],
+      "spec_seed_ok": false
+    },
+    "chest_width": {
+      "value": 1.46,
+      "range": [
+        1.4,
+        1.75
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        1.25,
+        1.45
+      ],
+      "spec_seed_ok": false
+    },
+    "waist_width": {
+      "value": 1.15,
+      "range": [
+        1.0,
+        1.35
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.85,
+        1.05
+      ],
+      "spec_seed_ok": false
+    },
+    "arm_span": {
+      "value": 4.401,
+      "range": [
+        4.3,
+        5.2
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.8,
+        3.3
+      ],
+      "spec_seed_ok": false
+    },
+    "antler_span": {
+      "value": 3.691,
+      "range": [
+        3.3,
+        4.0
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.8,
+        3.5
+      ],
+      "spec_seed_ok": false
+    },
+    "height_no_antler": {
+      "value": 2.933,
+      "range": [
+        2.6,
+        3.1
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.2,
+        2.5
+      ],
+      "spec_seed_ok": false
+    },
+    "height_with_antler": {
+      "value": 4.289,
+      "range": [
+        3.9,
+        4.8
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        3.0,
+        3.4
+      ],
+      "spec_seed_ok": false
+    },
+    "upper_arm_width": {
+      "value": 0.82,
+      "range": [
+        0.6,
+        0.85
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.4,
+        0.55
+      ],
+      "spec_seed_ok": false
+    },
+    "forearm_width": {
+      "value": 1.14,
+      "range": [
+        0.95,
+        1.2
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.65,
+        0.8
+      ],
+      "spec_seed_ok": false
+    },
+    "visible_legs": {
+      "value": 0.787,
+      "range": [
+        0.75,
+        1.0
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.65,
+        0.85
+      ],
+      "spec_seed_ok": true
+    },
+    "torso_lean_deg": {
+      "value": 50.673,
+      "range": [
+        40,
+        56
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        15,
+        25
+      ],
+      "spec_seed_ok": false
+    }
+  },
+  "anatomy_rules": [
+    {
+      "name": "antlers at least shoulder width",
+      "ok": true,
+      "evidence": "3.691 vs shoulders 3.21"
+    },
+    {
+      "name": "forearm wider than upper arm",
+      "ok": true,
+      "evidence": "1.14 > 0.82"
+    },
+    {
+      "name": "legs separated",
+      "ok": true,
+      "evidence": "gap 0.753 H"
+    },
+    {
+      "name": "face ahead of the chest (not covered)",
+      "ok": true,
+      "evidence": "face front y -1.208 < chest front y -0.545"
+    },
+    {
+      "name": "no cyan ring around the wrist",
+      "ok": true,
+      "evidence": "[]"
+    }
+  ],
+  "face_checklist": [
+    {
+      "name": "roles present",
+      "ok": true,
+      "evidence": {
+        "brow": 2,
+        "eye": 2,
+        "snout": 1,
+        "nose": 1,
+        "mouth": 1,
+        "jaw": 1,
+        "fang": 2,
+        "cheek": 4,
+        "crest": 1
+      }
+    },
+    {
+      "name": "eyes visible front (>= 60 %)",
+      "ok": true,
+      "evidence": {
+        "Eye_L": 0.684,
+        "Eye_R": 0.684
+      }
+    },
+    {
+      "name": "eyes visible gameplay angle (>= 30 %)",
+      "ok": true,
+      "evidence": {
+        "Eye_L": 0.526,
+        "Eye_R": 0.485
+      }
+    },
+    {
+      "name": "mouth gap visible (front)",
+      "ok": true,
+      "evidence": "296 px of mouth backing visible"
+    },
+    {
+      "name": "fangs visible (front)",
+      "ok": true,
+      "evidence": {
+        "Fang_L": 72,
+        "Fang_R": 72
+      }
+    },
+    {
+      "name": "fangs on the jaw, short",
+      "ok": true,
+      "evidence": [
+        [
+          "Fang_L",
+          "Pivot_Jaw",
+          0.17
+        ],
+        [
+          "Fang_R",
+          "Pivot_Jaw",
+          0.17
+        ]
+      ]
+    },
+    {
+      "name": "brow tilt 8-12 deg, outer end up",
+      "ok": true,
+      "evidence": [
+        10.0
+      ]
+    },
+    {
+      "name": "nose protrudes past the snout",
+      "ok": true,
+      "evidence": "nose -1.208 vs snout -1.144"
+    },
+    {
+      "name": "cheeks flared 15-40 deg",
+      "ok": true,
+      "evidence": [
+        32.8,
+        38.3
+      ]
+    },
+    {
+      "name": "jaw opens 25 deg without hitting snout / nose",
+      "ok": true,
+      "evidence": "clear"
+    },
+    {
+      "name": "eye colour saturated + bright",
+      "ok": true,
+      "evidence": {
+        "hex": "#FFDA26",
+        "s": 0.85,
+        "v": 1.0
+      }
+    }
+  ],
+  "antler_checklist": [
+    {
+      "name": "graph connected + acyclic",
+      "ok": true,
+      "evidence": "8 nodes, 7 edges"
+    },
+    {
+      "name": ">= 2 tips per side",
+      "ok": true,
+      "evidence": [
+        "P4",
+        "B2",
+        "C1"
+      ]
+    },
+    {
+      "name": "first segment spreads sideways (>= 40 deg from vertical)",
+      "ok": true,
+      "evidence": [
+        63.0
+      ]
+    },
+    {
+      "name": "main beam reaches out (outermost node x >= 1.2 H)",
+      "ok": true,
+      "evidence": 1.66
+    },
+    {
+      "name": "left / right symmetric",
+      "ok": true,
+      "evidence": "14 boxes"
+    },
+    {
+      "name": "segments overlap at shared nodes",
+      "ok": true,
+      "evidence": "all joined"
+    }
+  ],
+  "topology_connectivity": {
+    "errors": [],
+    "warnings": [
+      "deep unplanned overlap Head_Cranium / Spine_1: 0.3652 m",
+      "deep unplanned overlap Spine_5 / Tail_1: 0.3023 m",
+      "deep unplanned overlap Spine_1 / Spine_2: 0.2994 m",
+      "deep unplanned overlap Spine_2 / Spine_3: 0.2875 m",
+      "deep unplanned overlap Abdomen / Spine_2: 0.246 m",
+      "deep unplanned overlap Spine_4 / Spine_5: 0.2398 m",
+      "deep unplanned overlap Chest / Spine_1: 0.2284 m",
+      "deep unplanned overlap Spine_3 / Spine_4: 0.2242 m"
+    ],
+    "items": [
+      {
+        "name": "every declared socket touches",
+        "ok": true,
+        "evidence": "149 contacts"
+      },
+      {
+        "name": "one connected cluster (no floating parts)",
+        "ok": true,
+        "evidence": "1 cluster"
+      },
+      {
+        "name": "cube count within 45-115",
+        "ok": true,
+        "evidence": 82
+      },
+      {
+        "name": "positive baked sizes",
+        "ok": true,
+        "evidence": "ok"
+      }
+    ],
+    "report": {
+      "floating": [],
+      "missing_sockets": [],
+      "collisions": [
+        [
+          "Head_Cranium",
+          "Spine_1",
+          0.3652
+        ],
+        [
+          "Spine_5",
+          "Tail_1",
+          0.3023
+        ],
+        [
+          "Spine_1",
+          "Spine_2",
+          0.2994
+        ],
+        [
+          "Spine_2",
+          "Spine_3",
+          0.2875
+        ],
+        [
+          "Abdomen",
+          "Spine_2",
+          0.246
+        ],
+        [
+          "Spine_4",
+          "Spine_5",
+          0.2398
+        ],
+        [
+          "Chest",
+          "Spine_1",
+          0.2284
+        ],
+        [
+          "Spine_3",
+          "Spine_4",
+          0.2242
+        ],
+        [
+          "Abdomen",
+          "Spine_3",
+          0.2167
+        ],
+        [
+          "Spine_6",
+          "Tail_2",
+          0.1933
+        ],
+        [
+          "Chest",
+          "Head_Cranium",
+          0.1845
+        ],
+        [
+          "Chest",
+          "Spine_4",
+          0.1732
+        ],
+        [
+          "Neck",
+          "Spine_2",
+          0.1729
+        ],
+        [
+          "Abdomen",
+          "Spine_5",
+          0.1698
+        ],
+        [
+          "Belly_Plate",
+          "Chest",
+          0.1639
+        ],
+        [
+          "Antler_P0P1_L",
+          "Cheek_L",
+          0.1565
+        ],
+        [
+          "Antler_P0P1_R",
+          "Cheek_R",
+          0.1565
+        ],
+        [
+          "Forearm_B_L",
+          "UpperArm_L",
+          0.1494
+        ],
+        [
+          "Forearm_B_R",
+          "UpperArm_R",
+          0.1494
+        ]
+      ],
+      "contacts": 149
+    },
+    "clusters": 1,
+    "score": 100.0
+  },
+  "pose": {
+    "errors": [],
+    "warnings": [],
+    "items": [
+      {
+        "name": "grounded (min Z = 0)",
+        "ok": true,
+        "evidence": 0.0
+      },
+      {
+        "name": "both feet on the ground (<= 0.04 H)",
+        "ok": true,
+        "evidence": {
+          "Foot_L": 0.0,
+          "Foot_R": 0.0
+        }
+      },
+      {
+        "name": "fists / claws not below the ground",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "animation smoke test (no detach, no deep ground penetration)",
+        "ok": true,
+        "evidence": {
+          "Idle": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.0
+          },
+          "Walk": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.066
+          },
+          "Run": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": 0.012
+          },
+          "Jump": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": 0.63
+          },
+          "Attack": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": 0.15
+          },
+          "Roar": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.083
+          }
+        }
+      }
+    ],
+    "smoke": {
+      "Idle": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.0
+      },
+      "Walk": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.066
+      },
+      "Run": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": 0.012
+      },
+      "Jump": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": 0.63
+      },
+      "Attack": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": 0.15
+      },
+      "Roar": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.083
+      }
+    },
+    "score": 100.0
+  },
+  "color": {
+    "items": [
+      {
+        "name": "every material is a palette key",
+        "ok": true,
+        "evidence": [
+          "base",
+          "cyan",
+          "cyan_shadow",
+          "cyan_tip",
+          "eye",
+          "highlight",
+          "light",
+          "mouth",
+          "shadow",
+          "teeth",
+          "yellow"
+        ]
+      },
+      {
+        "name": "emission <= 0.2 (no blown glow)",
+        "ok": true,
+        "evidence": {
+          "eye": 0.18
+        }
+      },
+      {
+        "name": "saturated daylight palette",
+        "ok": true,
+        "evidence": [
+          0.82,
+          0.83,
+          0.85
+        ]
+      },
+      {
+        "name": "no blown highlights in the hero render (< 0.5 % pure white)",
+        "ok": true,
+        "evidence": 3e-05
+      }
+    ],
+    "errors": [],
+    "score": 100.0
+  },
+  "missing_evidence": [
+    "reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)",
+    "reference landmarks annotated by Claude, not human-verified (NME is a fit residual)",
+    "Unity import not verified (Unity MCP not connected)",
+    "no separate style_reference / map_reference image supplied"
+  ],
+  "export": {
+    "files": {
+      "fbx": "output\\working\\purple_antler_brute\\v6_03\\candidate_export\\PurpleAntlerBrute.fbx",
+      "blend": "output\\working\\purple_antler_brute\\v6_03\\candidate_export\\PurpleAntlerBrute.blend",
+      "blueprint": "output\\working\\purple_antler_brute\\v6_03\\candidate_export\\blueprint.json",
+      "contact_sheet": "output\\working\\purple_antler_brute\\v6_03\\candidate_export\\contact_sheet.png"
+    },
+    "errors": [],
+    "warnings": [],
+    "size_kb": 231.0,
+    "imported_objects": 102,
+    "meshes": 82,
+    "max_position_drift_m": 0.0,
+    "unity_roundtrip": "NOT VERIFIED - Unity MCP (ai-game-developer) not connected",
+    "axis_preset": "legacy V5 preset (axis_forward -Y, axis_up Z, bake_space_transform false): Blender re-import checked; Unity forward/up not verified"
+  },
+  "report_text": "V6 run purple_antler_brute_v6_03_final  status: NEEDS_REVISION  approval: NOT_APPROVED\ninternal rubric total 91.7 (meaningful only after calibration + all hard gates)\nscores {'silhouette': 78.8, 'anatomy': 84.9, 'face': 100.0, 'antler': 100.0, 'geometry': 100.0, 'color': 100.0, 'pose': 100.0}\ncubes 82 / tris 984  calibration: approximate\nsilhouette: front IoU 0.7931 NME 0.1195, side IoU 0.7799 NME 0.1369, three_quarter IoU 0.7665 NME None\nSTAGE: silhouette IoU below 0.80 in ['front', 'side']\nSTAGE: landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.1195, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1369, 'pass_0_08': False, 'verified_annotation': False}})\nBlender mask vs raster IoU {'front': 1.0, 'side': 1.0, 'back': 1.0, 'top': 0.9999, 'three_quarter_ref': 1.0}\nBlender smoke: Idle ok, Walk ok, Run ok, Jump ok, Attack ok, Roar ok\ncandidate FBX: output\\working\\purple_antler_brute\\v6_03\\candidate_export\\PurpleAntlerBrute.fbx drift 0.0 m, errors []\nmissing evidence: reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)\nmissing evidence: reference landmarks annotated by Claude, not human-verified (NME is a fit residual)\nmissing evidence: Unity import not verified (Unity MCP not connected)\nmissing evidence: no separate style_reference / map_reference image supplied"
+}

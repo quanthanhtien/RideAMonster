@@ -1,0 +1,546 @@
+{
+  "_how": "silhouette masks (BiRefNet) + hand landmarks; H = cranium width; non-front panels scaled to the front height",
+  "views": {
+    "front": {
+      "bbox_px": [
+        11,
+        0,
+        267,
+        244
+      ],
+      "width_H": 4.741,
+      "height_H": 4.519,
+      "width_to_height": 1.0492,
+      "area_fill": 0.6194,
+      "features_H": {
+        "horn_spread": 3.704,
+        "head_band": 2.852,
+        "shoulder_band": 3.296,
+        "arm_span": 4.741,
+        "leg_band": 4.722,
+        "leg_gap": 0.704
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 11,
+          "right": 266,
+          "width": 255,
+          "fill": 0.67
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 11,
+          "right": 267,
+          "width": 256,
+          "fill": 0.751
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 12,
+          "right": 266,
+          "width": 254,
+          "fill": 0.834
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 19,
+          "right": 258,
+          "width": 239,
+          "fill": 0.693
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 23,
+          "right": 255,
+          "width": 232,
+          "fill": 0.769
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 32,
+          "right": 243,
+          "width": 211,
+          "fill": 0.631
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 54,
+          "right": 220,
+          "width": 166,
+          "fill": 0.435
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 62,
+          "right": 197,
+          "width": 135,
+          "fill": 0.432
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 43,
+          "right": 231,
+          "width": 188,
+          "fill": 0.55
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 37,
+          "right": 236,
+          "width": 199,
+          "fill": 0.425
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 37,
+          "right": 237,
+          "width": 200,
+          "fill": 0.392
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 40,
+          "right": 233,
+          "width": 193,
+          "fill": 0.235
+        }
+      ],
+      "landmarks_rel": {
+        "head": [
+          0.492,
+          0.488
+        ],
+        "jaw": [
+          0.492,
+          0.385
+        ],
+        "shoulder_L": [
+          0.758,
+          0.447
+        ],
+        "shoulder_R": [
+          0.227,
+          0.447
+        ],
+        "elbow_L": [
+          0.887,
+          0.295
+        ],
+        "elbow_R": [
+          0.098,
+          0.295
+        ],
+        "wrist_L": [
+          0.887,
+          0.131
+        ],
+        "wrist_R": [
+          0.098,
+          0.131
+        ],
+        "hip_L": [
+          0.645,
+          0.221
+        ],
+        "hip_R": [
+          0.34,
+          0.221
+        ],
+        "knee_L": [
+          0.645,
+          0.139
+        ],
+        "knee_R": [
+          0.34,
+          0.139
+        ],
+        "ankle_L": [
+          0.645,
+          0.066
+        ],
+        "ankle_R": [
+          0.34,
+          0.066
+        ]
+      },
+      "H_px": 54.0
+    },
+    "side": {
+      "bbox_px": [
+        14,
+        17,
+        218,
+        248
+      ],
+      "width_H": 3.99,
+      "height_H": 4.519,
+      "width_to_height": 0.8831,
+      "area_fill": 0.5186,
+      "features_H": {
+        "horn_spread": 1.35,
+        "head_band": 2.484,
+        "shoulder_band": 3.188,
+        "arm_span": 3.99,
+        "leg_band": 2.719,
+        "leg_gap": 0.43
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 48,
+          "right": 187,
+          "width": 139,
+          "fill": 0.322
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 17,
+          "right": 187,
+          "width": 170,
+          "fill": 0.521
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 14,
+          "right": 184,
+          "width": 170,
+          "fill": 0.655
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 14,
+          "right": 171,
+          "width": 157,
+          "fill": 0.59
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 23,
+          "right": 210,
+          "width": 187,
+          "fill": 0.661
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 52,
+          "right": 218,
+          "width": 166,
+          "fill": 0.622
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 75,
+          "right": 216,
+          "width": 141,
+          "fill": 0.524
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 86,
+          "right": 209,
+          "width": 123,
+          "fill": 0.446
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 91,
+          "right": 201,
+          "width": 110,
+          "fill": 0.263
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 124,
+          "right": 201,
+          "width": 77,
+          "fill": 0.266
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 122,
+          "right": 188,
+          "width": 66,
+          "fill": 0.251
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 125,
+          "right": 185,
+          "width": 60,
+          "fill": 0.112
+        }
+      ],
+      "landmarks_rel": {
+        "head": [
+          0.814,
+          0.532
+        ],
+        "jaw": [
+          0.887,
+          0.403
+        ],
+        "neck": [
+          0.716,
+          0.511
+        ],
+        "chest": [
+          0.618,
+          0.424
+        ],
+        "shoulder_L": [
+          0.593,
+          0.424
+        ],
+        "elbow_L": [
+          0.569,
+          0.251
+        ],
+        "wrist_L": [
+          0.74,
+          0.143
+        ],
+        "pelvis": [
+          0.348,
+          0.251
+        ],
+        "hip_L": [
+          0.373,
+          0.229
+        ],
+        "knee_L": [
+          0.397,
+          0.165
+        ],
+        "ankle_L": [
+          0.299,
+          0.087
+        ],
+        "tail_base": [
+          0.225,
+          0.251
+        ],
+        "tail_tip": [
+          0.005,
+          0.208
+        ]
+      },
+      "H_px": 51.12
+    },
+    "three_quarter": {
+      "bbox_px": [
+        68,
+        20,
+        668,
+        609
+      ],
+      "width_H": 4.603,
+      "height_H": 4.519,
+      "width_to_height": 1.0187,
+      "area_fill": 0.612,
+      "features_H": {
+        "horn_spread": 3.544,
+        "head_band": 3.084,
+        "shoulder_band": 3.429,
+        "arm_span": 4.603,
+        "leg_band": 4.58,
+        "leg_gap": 0.598
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 68,
+          "right": 664,
+          "width": 596,
+          "fill": 0.517
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 71,
+          "right": 668,
+          "width": 597,
+          "fill": 0.634
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 75,
+          "right": 667,
+          "width": 592,
+          "fill": 0.741
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 83,
+          "right": 659,
+          "width": 576,
+          "fill": 0.694
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 111,
+          "right": 657,
+          "width": 546,
+          "fill": 0.687
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 145,
+          "right": 604,
+          "width": 459,
+          "fill": 0.601
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 185,
+          "right": 578,
+          "width": 393,
+          "fill": 0.468
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 179,
+          "right": 545,
+          "width": 366,
+          "fill": 0.417
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 143,
+          "right": 595,
+          "width": 452,
+          "fill": 0.523
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 146,
+          "right": 615,
+          "width": 469,
+          "fill": 0.443
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 175,
+          "right": 615,
+          "width": 440,
+          "fill": 0.288
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 188,
+          "right": 538,
+          "width": 350,
+          "fill": 0.087
+        }
+      ],
+      "H_px": 130.35
+    }
+  }
+}

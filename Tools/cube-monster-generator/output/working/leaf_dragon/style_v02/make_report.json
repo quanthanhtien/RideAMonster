@@ -1,0 +1,151 @@
+{
+  "blueprint": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\blueprints\\examples\\leaf_dragon.json",
+  "steps": {
+    "qa": {
+      "status": "NEEDS_REVISION",
+      "iou": {
+        "front": 0.7852,
+        "side": 0.7682,
+        "back": 0.7691,
+        "top": 0.8357
+      },
+      "hard_failures": [],
+      "stage_failures": [
+        "silhouette IoU below 0.80 in ['front', 'side']"
+      ]
+    },
+    "style_pass": {
+      "ok": true,
+      "errors": [],
+      "mesh": {
+        "vertices": 704,
+        "faces": 744,
+        "triangles": 1192,
+        "feature_boxes": 35,
+        "materials": [
+          "base",
+          "brown",
+          "cyan",
+          "cyan_shadow",
+          "cyan_tip",
+          "eye",
+          "highlight",
+          "light",
+          "pink",
+          "shadow",
+          "teeth",
+          "yellow"
+        ],
+        "border_vertices": 0
+      },
+      "reimport": {
+        "armatures": 1,
+        "meshes": 1,
+        "bones": 19,
+        "dimensions_m": [
+          0.8111,
+          1.2932,
+          0.9938
+        ],
+        "unweighted_vertices": 0
+      },
+      "fbx": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v02\\LeafDragon.fbx",
+      "renders": {
+        "three_quarter": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v02\\renders\\three_quarter.png",
+        "gameplay_view": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v02\\renders\\gameplay_view.png",
+        "front": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v02\\renders\\front.png",
+        "side": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\leaf_dragon\\style_v02\\renders\\side.png"
+      }
+    },
+    "style_check": {
+      "style": "chunky_lowpoly_block_v1",
+      "items": [
+        {
+          "name": "triangles",
+          "value": 1192,
+          "range": [
+            900,
+            1500
+          ],
+          "ok": true
+        },
+        {
+          "name": "median_face_area_H2",
+          "value": 0.1204,
+          "range": [
+            0.05,
+            0.16
+          ],
+          "ok": true
+        },
+        {
+          "name": "dihedral_chamfer_15_60",
+          "value": 0.2224,
+          "range": [
+            0.18,
+            0.38
+          ],
+          "ok": true
+        },
+        {
+          "name": "dihedral_box_edge_60_120",
+          "value": 0.6507,
+          "range": [
+            0.38,
+            0.62
+          ],
+          "ok": false
+        },
+        {
+          "name": "dihedral_coplanar_0_15",
+          "value": 0.1127,
+          "range": [
+            0.1,
+            0.35
+          ],
+          "ok": true
+        },
+        {
+          "name": "axis_aligned_area_share",
+          "value": 0.6585,
+          "range": [
+            0.3,
+            0.65
+          ],
+          "ok": false
+        },
+        {
+          "name": "distinct_colours",
+          "value": 11,
+          "range": [
+            1,
+            11
+          ],
+          "ok": true
+        },
+        {
+          "name": "rig_bones",
+          "value": 19,
+          "range": [
+            19,
+            19
+          ],
+          "ok": true
+        },
+        {
+          "name": "colour mix vs own reference (main/accent/feature, total variation)",
+          "value": 0.0468,
+          "range": [
+            0,
+            0.15
+          ],
+          "ok": true
+        }
+      ],
+      "pass": false,
+      "score": 77.8
+    }
+  },
+  "status": "FAILED",
+  "error": "style lock check failed"
+}

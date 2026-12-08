@@ -1,0 +1,1349 @@
+{
+  "schema_version": 2,
+  "id": "purple_antler_brute",
+  "name": "Purple Antler Brute",
+  "description": "A bulky hunched purple cube beast with a fierce overhanging brow, glowing yellow eyes, protruding snout with upward lower tusks, flared cheek tufts, wide-spreading cyan antlers, heavy forearms with yellow studs, and cyan claws.",
+  "style": "roblox_simulator_cube_monster",
+  "geometry_mode": "cube_only",
+  "cube_count_min": 45,
+  "cube_count_target": 90,
+  "cube_count_max": 115,
+  "body_plan": "hunched_brawler_creature",
+  "reference": "references/style_reference.png",
+  "colors": {
+    "primary_base": "#6B38F5",
+    "primary_light": "#8C61FF",
+    "primary_dark": "#441BB0",
+    "secondary": "#24B8FF",
+    "accent_1": "#7CEEFF",
+    "accent_2": "#FFD91A",
+    "eye": "#FFF000",
+    "mouth": "#1A0E30",
+    "teeth": "#FFFDF7"
+  },
+  "pivots": [
+    {
+      "name": "Pivot_Body",
+      "parent": "Monster_Root",
+      "position": [
+        0,
+        0,
+        1.15
+      ]
+    },
+    {
+      "name": "Pivot_Head",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        -0.95,
+        0.5
+      ]
+    },
+    {
+      "name": "Pivot_Jaw",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.25,
+        -0.3
+      ]
+    },
+    {
+      "name": "Pivot_Arm_L",
+      "parent": "Pivot_Body",
+      "position": [
+        1.05,
+        -0.15,
+        0.3
+      ],
+      "mirror_x": true
+    },
+    {
+      "name": "Pivot_Leg_L",
+      "parent": "Pivot_Body",
+      "position": [
+        0.68,
+        0.15,
+        -0.35
+      ],
+      "mirror_x": true
+    },
+    {
+      "name": "Pivot_Tail",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.85,
+        -0.15
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "name": "Head_Cranium",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        0,
+        0.05
+      ],
+      "rotation": [
+        6,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.15,
+        1.05,
+        0.92
+      ],
+      "material": "primary_base",
+      "role": "main_head"
+    },
+    {
+      "name": "Head_Brow_Ridge",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.54,
+        0.22
+      ],
+      "rotation": [
+        12,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.22,
+        0.36,
+        0.24
+      ],
+      "material": "primary_dark",
+      "role": "brow"
+    },
+    {
+      "name": "Brow_Scowl_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.36,
+        -0.68,
+        0.17
+      ],
+      "rotation": [
+        10,
+        -10,
+        0
+      ],
+      "dimensions": [
+        0.46,
+        0.2,
+        0.16
+      ],
+      "material": "primary_dark",
+      "role": "brow",
+      "mirror_x": true
+    },
+    {
+      "name": "Eye_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.3,
+        -0.6,
+        0.02
+      ],
+      "rotation": [
+        0,
+        -6,
+        0
+      ],
+      "dimensions": [
+        0.32,
+        0.07,
+        0.2
+      ],
+      "material": "eye",
+      "role": "eye",
+      "mirror_x": true
+    },
+    {
+      "name": "Pupil_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.25,
+        -0.64,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.09,
+        0.03,
+        0.15
+      ],
+      "material": "mouth",
+      "role": "pupil",
+      "mirror_x": true
+    },
+    {
+      "name": "Head_Snout_Upper",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.68,
+        -0.19
+      ],
+      "rotation": [
+        4,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.72,
+        0.48,
+        0.32
+      ],
+      "material": "primary_light",
+      "role": "snout"
+    },
+    {
+      "name": "Head_Snout_Front",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.96,
+        -0.17
+      ],
+      "rotation": [
+        4,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.56,
+        0.18,
+        0.26
+      ],
+      "material": "primary_light",
+      "role": "snout"
+    },
+    {
+      "name": "Head_Nose_Tip",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -1.0,
+        -0.02
+      ],
+      "rotation": [
+        4,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.36,
+        0.2,
+        0.14
+      ],
+      "material": "mouth",
+      "role": "nose"
+    },
+    {
+      "name": "Mouth_Inner",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.82,
+        -0.37
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.62,
+        0.34,
+        0.1
+      ],
+      "material": "mouth",
+      "role": "mouth"
+    },
+    {
+      "name": "Fang_Upper_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.2,
+        -0.99,
+        -0.37
+      ],
+      "rotation": [
+        0,
+        0,
+        -6
+      ],
+      "dimensions": [
+        0.08,
+        0.07,
+        0.12
+      ],
+      "material": "teeth",
+      "role": "tooth",
+      "mirror_x": true
+    },
+    {
+      "name": "Cheek_Tuft_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.64,
+        -0.4,
+        -0.08
+      ],
+      "rotation": [
+        0,
+        -22,
+        -25
+      ],
+      "dimensions": [
+        0.42,
+        0.24,
+        0.3
+      ],
+      "material": "primary_dark",
+      "role": "cheek",
+      "mirror_x": true
+    },
+    {
+      "name": "Cheek_Tuft_Tip_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.9,
+        -0.34,
+        0.0
+      ],
+      "rotation": [
+        0,
+        -32,
+        -35
+      ],
+      "dimensions": [
+        0.26,
+        0.16,
+        0.2
+      ],
+      "material": "primary_light",
+      "role": "cheek",
+      "mirror_x": true
+    },
+    {
+      "name": "Head_Crest_1",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        -0.12,
+        0.6
+      ],
+      "rotation": [
+        -10,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.2,
+        0.36,
+        0.24
+      ],
+      "material": "secondary",
+      "role": "crest"
+    },
+    {
+      "name": "Head_Crest_2",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0,
+        0.26,
+        0.5
+      ],
+      "rotation": [
+        -22,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.24,
+        0.3,
+        0.22
+      ],
+      "material": "accent_1",
+      "role": "crest"
+    },
+    {
+      "name": "Jaw_Lower",
+      "type": "cube",
+      "parent": "Pivot_Jaw",
+      "position": [
+        0,
+        -0.5,
+        -0.12
+      ],
+      "rotation": [
+        -6,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.84,
+        0.64,
+        0.24
+      ],
+      "material": "primary_dark",
+      "role": "jaw"
+    },
+    {
+      "name": "Jaw_Chin",
+      "type": "cube",
+      "parent": "Pivot_Jaw",
+      "position": [
+        0,
+        -0.86,
+        -0.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.62,
+        0.16,
+        0.22
+      ],
+      "material": "primary_base",
+      "role": "jaw"
+    },
+    {
+      "name": "Tusk_L",
+      "type": "cube",
+      "parent": "Pivot_Jaw",
+      "position": [
+        0.27,
+        -0.9,
+        0.11
+      ],
+      "rotation": [
+        -4,
+        8,
+        0
+      ],
+      "dimensions": [
+        0.12,
+        0.1,
+        0.26
+      ],
+      "material": "teeth",
+      "role": "tooth",
+      "mirror_x": true
+    },
+    {
+      "name": "Lower_Fang_L",
+      "type": "cube",
+      "parent": "Pivot_Jaw",
+      "position": [
+        0.1,
+        -0.92,
+        0.06
+      ],
+      "rotation": [
+        0,
+        6,
+        0
+      ],
+      "dimensions": [
+        0.07,
+        0.06,
+        0.12
+      ],
+      "material": "teeth",
+      "role": "tooth",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Base_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.68,
+        -0.05,
+        0.52
+      ],
+      "rotation": [
+        0,
+        -20,
+        0
+      ],
+      "dimensions": [
+        0.52,
+        0.27,
+        0.27
+      ],
+      "material": "secondary",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Beam_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        1.1,
+        -0.05,
+        0.72
+      ],
+      "rotation": [
+        0,
+        -34,
+        0
+      ],
+      "dimensions": [
+        0.48,
+        0.24,
+        0.24
+      ],
+      "material": "secondary",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Rise_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        1.36,
+        -0.05,
+        1.04
+      ],
+      "rotation": [
+        0,
+        14,
+        0
+      ],
+      "dimensions": [
+        0.22,
+        0.22,
+        0.44
+      ],
+      "material": "accent_1",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Tip_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        1.44,
+        -0.05,
+        1.4
+      ],
+      "rotation": [
+        0,
+        8,
+        0
+      ],
+      "dimensions": [
+        0.18,
+        0.18,
+        0.34
+      ],
+      "material": "accent_1",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Tine_Front_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        1.04,
+        -0.2,
+        0.98
+      ],
+      "rotation": [
+        24,
+        18,
+        0
+      ],
+      "dimensions": [
+        0.17,
+        0.17,
+        0.36
+      ],
+      "material": "accent_1",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Antler_Tine_Back_L",
+      "type": "cube",
+      "parent": "Pivot_Head",
+      "position": [
+        0.8,
+        0.1,
+        0.86
+      ],
+      "rotation": [
+        -26,
+        14,
+        0
+      ],
+      "dimensions": [
+        0.16,
+        0.16,
+        0.32
+      ],
+      "material": "secondary",
+      "role": "antler",
+      "mirror_x": true
+    },
+    {
+      "name": "Torso_Chest",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        -0.2,
+        0.15
+      ],
+      "rotation": [
+        20,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.8,
+        1.3,
+        1.15
+      ],
+      "material": "primary_base",
+      "role": "torso"
+    },
+    {
+      "name": "Torso_Hunch",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.2,
+        0.62
+      ],
+      "rotation": [
+        28,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.45,
+        1.0,
+        0.6
+      ],
+      "material": "primary_light",
+      "role": "torso_detail"
+    },
+    {
+      "name": "Torso_Lower",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.4,
+        -0.3
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.3,
+        0.9,
+        0.7
+      ],
+      "material": "primary_base",
+      "role": "torso"
+    },
+    {
+      "name": "Hip_Block",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.3,
+        -0.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        1.15,
+        0.8,
+        0.36
+      ],
+      "material": "primary_dark",
+      "role": "torso"
+    },
+    {
+      "name": "Torso_Belly",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        -0.86,
+        -0.12
+      ],
+      "rotation": [
+        16,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.95,
+        0.12,
+        0.7
+      ],
+      "material": "primary_dark",
+      "role": "belly"
+    },
+    {
+      "name": "Chest_Plate_L",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0.46,
+        -0.9,
+        0.3
+      ],
+      "rotation": [
+        20,
+        0,
+        10
+      ],
+      "dimensions": [
+        0.55,
+        0.12,
+        0.42
+      ],
+      "material": "primary_light",
+      "role": "torso_detail",
+      "mirror_x": true
+    },
+    {
+      "name": "Spine_Ridge_1",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        -0.32,
+        1.02
+      ],
+      "rotation": [
+        -22,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.18,
+        0.32,
+        0.28800000000000003
+      ],
+      "material": "secondary",
+      "role": "spine"
+    },
+    {
+      "name": "Spine_Ridge_2",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.06,
+        1.08
+      ],
+      "rotation": [
+        -27,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.22,
+        0.38,
+        0.342
+      ],
+      "material": "accent_1",
+      "role": "spine"
+    },
+    {
+      "name": "Spine_Ridge_3",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.42,
+        0.96
+      ],
+      "rotation": [
+        -32,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.18,
+        0.36,
+        0.324
+      ],
+      "material": "secondary",
+      "role": "spine"
+    },
+    {
+      "name": "Spine_Ridge_4",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.7,
+        0.7
+      ],
+      "rotation": [
+        -37,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.22,
+        0.3,
+        0.27
+      ],
+      "material": "accent_1",
+      "role": "spine"
+    },
+    {
+      "name": "Spine_Ridge_5",
+      "type": "cube",
+      "parent": "Pivot_Body",
+      "position": [
+        0,
+        0.76,
+        0.18
+      ],
+      "rotation": [
+        -42,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.18,
+        0.26,
+        0.234
+      ],
+      "material": "secondary",
+      "role": "spine"
+    },
+    {
+      "name": "Shoulder_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.08,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -15,
+        0
+      ],
+      "dimensions": [
+        0.62,
+        0.66,
+        0.6
+      ],
+      "material": "primary_light",
+      "role": "shoulder",
+      "mirror_x": true
+    },
+    {
+      "name": "Shoulder_Stud_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.12,
+        0,
+        0.36
+      ],
+      "rotation": [
+        0,
+        -15,
+        45
+      ],
+      "dimensions": [
+        0.24,
+        0.24,
+        0.14
+      ],
+      "material": "accent_2",
+      "role": "stud",
+      "mirror_x": true
+    },
+    {
+      "name": "UpperArm_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.24,
+        -0.06,
+        -0.42
+      ],
+      "rotation": [
+        -15,
+        -14,
+        0
+      ],
+      "dimensions": [
+        0.48,
+        0.52,
+        0.52
+      ],
+      "material": "primary_base",
+      "role": "upper_arm",
+      "mirror_x": true
+    },
+    {
+      "name": "Forearm_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.4,
+        -0.3,
+        -1.0
+      ],
+      "rotation": [
+        -25,
+        -6,
+        0
+      ],
+      "dimensions": [
+        0.84,
+        0.86,
+        0.7
+      ],
+      "material": "primary_base",
+      "role": "forearm",
+      "mirror_x": true
+    },
+    {
+      "name": "Forearm_Plate_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.4,
+        -0.76,
+        -0.94
+      ],
+      "rotation": [
+        -25,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.6,
+        0.1,
+        0.46
+      ],
+      "material": "primary_light",
+      "role": "forearm",
+      "mirror_x": true
+    },
+    {
+      "name": "Forearm_Stud_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.86,
+        -0.3,
+        -0.92
+      ],
+      "rotation": [
+        45,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.1,
+        0.22,
+        0.22
+      ],
+      "material": "accent_2",
+      "role": "stud",
+      "mirror_x": true
+    },
+    {
+      "name": "Wrist_Cuff_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.42,
+        -0.44,
+        -1.3
+      ],
+      "rotation": [
+        -15,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.98,
+        0.96,
+        0.18
+      ],
+      "material": "secondary",
+      "role": "arm_segment",
+      "mirror_x": true
+    },
+    {
+      "name": "Fist_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.44,
+        -0.5,
+        -1.45
+      ],
+      "rotation": [
+        -10,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.86,
+        0.84,
+        0.5
+      ],
+      "material": "primary_dark",
+      "role": "fist",
+      "mirror_x": true
+    },
+    {
+      "name": "Claw_A_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.18,
+        -0.98,
+        -1.6
+      ],
+      "rotation": [
+        -30,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.16,
+        0.24,
+        0.26
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Claw_B_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.44,
+        -0.98,
+        -1.6
+      ],
+      "rotation": [
+        -30,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.16,
+        0.24,
+        0.26
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Claw_C_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.7,
+        -0.98,
+        -1.6
+      ],
+      "rotation": [
+        -30,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.16,
+        0.24,
+        0.26
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Thumb_Claw_L",
+      "type": "cube",
+      "parent": "Pivot_Arm_L",
+      "position": [
+        0.04,
+        -0.78,
+        -1.5
+      ],
+      "rotation": [
+        -20,
+        0,
+        25
+      ],
+      "dimensions": [
+        0.16,
+        0.22,
+        0.22
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Thigh_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.1,
+        0,
+        -0.1
+      ],
+      "rotation": [
+        -20,
+        0,
+        -14
+      ],
+      "dimensions": [
+        0.56,
+        0.62,
+        0.48
+      ],
+      "material": "primary_base",
+      "role": "thigh",
+      "mirror_x": true
+    },
+    {
+      "name": "Shin_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.17,
+        -0.08,
+        -0.42
+      ],
+      "rotation": [
+        15,
+        0,
+        -12
+      ],
+      "dimensions": [
+        0.46,
+        0.5,
+        0.42
+      ],
+      "material": "primary_dark",
+      "role": "shin",
+      "mirror_x": true
+    },
+    {
+      "name": "Foot_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.21,
+        -0.2,
+        -0.62
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.62,
+        0.76,
+        0.16
+      ],
+      "material": "primary_dark",
+      "role": "foot",
+      "mirror_x": true
+    },
+    {
+      "name": "Toe_Claw_A_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.03,
+        -0.62,
+        -0.63
+      ],
+      "rotation": [
+        -15,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.15,
+        0.18,
+        0.14
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Toe_Claw_B_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.21,
+        -0.62,
+        -0.63
+      ],
+      "rotation": [
+        -15,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.15,
+        0.18,
+        0.14
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Toe_Claw_C_L",
+      "type": "cube",
+      "parent": "Pivot_Leg_L",
+      "position": [
+        0.39,
+        -0.62,
+        -0.63
+      ],
+      "rotation": [
+        -15,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.15,
+        0.18,
+        0.14
+      ],
+      "material": "accent_1",
+      "role": "claw",
+      "mirror_x": true
+    },
+    {
+      "name": "Tail_Seg_1",
+      "type": "cube",
+      "parent": "Pivot_Tail",
+      "position": [
+        0,
+        0.05,
+        -0.05
+      ],
+      "rotation": [
+        -30,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.45,
+        0.5,
+        0.4
+      ],
+      "material": "primary_base",
+      "role": "tail"
+    },
+    {
+      "name": "Tail_Seg_2",
+      "type": "cube",
+      "parent": "Pivot_Tail",
+      "position": [
+        0,
+        0.36,
+        0.12
+      ],
+      "rotation": [
+        -45,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.34,
+        0.4,
+        0.3
+      ],
+      "material": "primary_dark",
+      "role": "tail"
+    },
+    {
+      "name": "Tail_Tip",
+      "type": "cube",
+      "parent": "Pivot_Tail",
+      "position": [
+        0,
+        0.55,
+        0.33
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
+      ],
+      "dimensions": [
+        0.24,
+        0.3,
+        0.22
+      ],
+      "material": "accent_1",
+      "role": "tail"
+    }
+  ]
+}

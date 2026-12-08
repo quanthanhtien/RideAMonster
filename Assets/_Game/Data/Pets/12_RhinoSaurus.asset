@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fad0ce70a8b3b91438ad705df3a0a102, type: 3}
+  m_Name: 12_RhinoSaurus
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.DinosaurConfigSO
+  dinosaurId: pet_101
+  displayName: Rhino Saurus
+  rarity: 6
+  zoneIndex: 12
+  requiredStamina: 27280
+  baseIncomePerSecond: 90000000
+  captureTime: 6.7
+  runSpeed: 15.58
+  spawnWeight: 1.95
+  isEvent: 0
+  sellValue: 5400000000
+  prefab: {fileID: 2295106597848865116, guid: 175c92344b336ec41931eb470cc763af, type: 3}
+  icon: {fileID: 21300000, guid: 0f009b88a187d3d4b9fab5278eb789cd, type: 2}
+  roar: {fileID: 0}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelLength: 5.4
+  description: 

@@ -1,0 +1,95 @@
+{
+  "geometry_mode": "cube_only",
+  "cube_count_target": 75,
+  "cube_count_max": 115,
+  "max_iterations": 3,
+  "create_preview": true,
+  "create_contact_sheet": true,
+  "create_validation_report": true,
+  "auto_export_fbx": true,
+  "allowed_part_types": [
+    "cube"
+  ],
+  "dimension_min": 0.02,
+  "dimension_max": 10.0,
+  "position_limit": 20.0,
+  "required_color_keys": [
+    "eye",
+    "mouth"
+  ],
+  "max_palette_colors": 10,
+  "scene_prefix": "CMG_",
+  "cube_count_min": 45,
+  "v2_required_color_keys": [
+    "primary_base",
+    "primary_light",
+    "primary_dark",
+    "secondary",
+    "accent_1",
+    "accent_2",
+    "eye",
+    "mouth",
+    "teeth"
+  ],
+  "v2_required_pivots": [
+    "Pivot_Body",
+    "Pivot_Head",
+    "Pivot_Jaw",
+    "Pivot_Arm_L",
+    "Pivot_Arm_R",
+    "Pivot_Leg_L",
+    "Pivot_Leg_R"
+  ],
+  "v2_rotation_required_roles": [
+    "horn",
+    "antler",
+    "arm_segment",
+    "forearm",
+    "claw",
+    "tail",
+    "spine"
+  ],
+  "single_box_limb_max_length": 1.4,
+  "v2_dimension_max": 4.0,
+  "joint_min_overlap_ratio": 0.0,
+  "require_visual_qa": true,
+  "visual_qa_threshold": 90,
+  "visual_qa_weights": {
+    "face": 35,
+    "silhouette": 30,
+    "spacing": 20,
+    "map": 15
+  },
+  "accent_roles": [
+    "stud",
+    "surface_plate"
+  ],
+  "face_layers": {
+    "brow": [
+      "brow"
+    ],
+    "eye": [
+      "eye"
+    ],
+    "snout": [
+      "snout"
+    ],
+    "nose": [
+      "nose"
+    ],
+    "jaw": [
+      "jaw"
+    ],
+    "fang": [
+      "tooth",
+      "fang",
+      "tusk"
+    ],
+    "cheek": [
+      "cheek"
+    ],
+    "crest": [
+      "crest"
+    ]
+  }
+}

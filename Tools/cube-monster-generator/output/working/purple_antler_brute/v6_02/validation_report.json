@@ -1,0 +1,1224 @@
+{
+  "run_id": "purple_antler_brute_v6_02_final",
+  "monster_id": "purple_antler_brute",
+  "version": "v6_02",
+  "stage": "final",
+  "time": "2026-11-20 14:06:52",
+  "blender_version": "5.2.1 LTS",
+  "generator_version": "6.0.0",
+  "seed": 42,
+  "geometry_mode": "strict_cube",
+  "approval_status": "NOT_APPROVED",
+  "revision_history": [
+    {
+      "round": 1,
+      "change": "spec seed landmarks fitted to the reference front/side annotations (arms 4.8 H span, hunched torso)",
+      "total": 71.0,
+      "iou": [
+        0.712,
+        0.592
+      ]
+    },
+    {
+      "round": 2,
+      "change": "side refit: pelvis/hip/ankle back, cyan dorsal mane, mouth gap",
+      "total": 82.1,
+      "iou": [
+        0.761,
+        0.602
+      ]
+    },
+    {
+      "round": 3,
+      "change": "jaw hinge kept inside cranium (Roar detach), antlers swept back, mane raised",
+      "total": 87.2,
+      "iou": [
+        0.774,
+        0.704
+      ]
+    },
+    {
+      "round": 4,
+      "change": "elbows in, shoulders up, wrists back",
+      "total": 88.2,
+      "iou": [
+        0.785,
+        0.712
+      ]
+    },
+    {
+      "round": 5,
+      "change": "body depth, shorter tail, shorter snout; shin poking under foot fixed",
+      "total": 90.5,
+      "iou": [
+        0.786,
+        0.737
+      ]
+    },
+    {
+      "round": 6,
+      "change": "larger flared cheeks, taller shoulders, mane pushed out",
+      "total": 90.9,
+      "iou": [
+        0.786,
+        0.746
+      ]
+    },
+    {
+      "round": 7,
+      "change": "thicker antler roots, shoulder slope, wrist out -> score fell; shoulder/wrist ROLLED BACK",
+      "total": 91.5,
+      "iou": [
+        0.794,
+        0.75
+      ]
+    },
+    {
+      "round": 8,
+      "change": "thicker upper arm and forearm A",
+      "total": 91.8,
+      "iou": [
+        0.802,
+        0.75
+      ]
+    },
+    {
+      "round": 9,
+      "change": "tail bulk, antler sweep, rear feet, mane; mane / tail width / sweep partially rolled back",
+      "total": 92.9,
+      "iou": [
+        0.795,
+        0.783
+      ]
+    }
+  ],
+  "blueprint_validation": {
+    "errors": []
+  },
+  "input_hashes": {
+    "blueprint": "fcd95f61718f20ea",
+    "resolved": "9bd9fd8a48a26bce",
+    "character_sheet.png": "92ac3143fefc6d3f",
+    "purple_antler_brute_v5_contact_sheet.png": "395d03fa1f8f9ab7",
+    "calibration": "14ee5820f5a77c15"
+  },
+  "scene": "CMG_purple_antler_brute_v6",
+  "root": "Monster_Root",
+  "collection": "PurpleAntlerBrute_v6_02",
+  "grounding_check_m": -0.0,
+  "camera_matrices": {
+    "three_quarter": [
+      [
+        0.81915,
+        -0.17724,
+        0.5455,
+        5.51422
+      ],
+      [
+        0.57358,
+        0.25313,
+        -0.77906,
+        -7.52511
+      ],
+      [
+        -0.0,
+        0.95106,
+        0.30902,
+        4.86607
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "gameplay_view": [
+      [
+        0.86603,
+        -0.33457,
+        0.37157,
+        3.97617
+      ],
+      [
+        0.5,
+        0.57948,
+        -0.64358,
+        -6.53691
+      ],
+      [
+        0.0,
+        0.74314,
+        0.66913,
+        8.90268
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "front": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -18.56598
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.74237
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "side": [
+      [
+        -0.0,
+        -0.0,
+        -1.0,
+        -16.72679
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.35001
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        1.74237
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "back": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        1.0,
+        19.26601
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.74237
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "top": [
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.35001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        20.65837
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "face": [
+      [
+        0.93969,
+        -0.0476,
+        0.33869,
+        2.00204
+      ],
+      [
+        0.34202,
+        0.13078,
+        -0.93055,
+        -6.09257
+      ],
+      [
+        0.0,
+        0.99027,
+        0.13917,
+        2.67067
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "camera_defs": {
+    "front": {
+      "view": "front",
+      "centre": [
+        0.0,
+        0.350014328,
+        1.7423736447725
+      ],
+      "ortho_scale": 4.7289984028787995,
+      "res": 512,
+      "right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "side": {
+      "view": "side",
+      "centre": [
+        0.0,
+        0.350014328,
+        1.7423736447725
+      ],
+      "ortho_scale": 4.181696747454,
+      "res": 512,
+      "right": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "back": {
+      "view": "back",
+      "centre": [
+        0.0,
+        0.350014328,
+        1.7423736447725
+      ],
+      "ortho_scale": 4.7289984028787995,
+      "res": 512,
+      "right": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "top": {
+      "view": "top",
+      "centre": [
+        0.0,
+        0.350014328,
+        1.7423736447725
+      ],
+      "ortho_scale": 4.7289984028787995,
+      "res": 512,
+      "right": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "forward": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  },
+  "blend": "output\\working\\purple_antler_brute\\v6_02\\purple_antler_brute_v6_02.blend",
+  "mask_paths": {
+    "front": "output\\working\\purple_antler_brute\\v6_02\\pass_front.png",
+    "side": "output\\working\\purple_antler_brute\\v6_02\\pass_side.png",
+    "back": "output\\working\\purple_antler_brute\\v6_02\\pass_back.png",
+    "top": "output\\working\\purple_antler_brute\\v6_02\\pass_top.png"
+  },
+  "blender_vs_raster_mask_iou": {
+    "front": 1.0,
+    "side": 1.0,
+    "back": 1.0,
+    "top": 1.0
+  },
+  "render_engine": "CYCLES",
+  "turf_views": {
+    "gameplay_view": true
+  },
+  "previews": {
+    "three_quarter": "output\\working\\purple_antler_brute\\v6_02\\three_quarter.png",
+    "gameplay_view": "output\\working\\purple_antler_brute\\v6_02\\gameplay_view.png",
+    "front": "output\\working\\purple_antler_brute\\v6_02\\front.png",
+    "side": "output\\working\\purple_antler_brute\\v6_02\\side.png",
+    "back": "output\\working\\purple_antler_brute\\v6_02\\back.png",
+    "top": "output\\working\\purple_antler_brute\\v6_02\\top.png",
+    "face": "output\\working\\purple_antler_brute\\v6_02\\face.png",
+    "contact_sheet": "output\\working\\purple_antler_brute\\v6_02\\contact_sheet.png",
+    "overlay_sheet": "output\\working\\purple_antler_brute\\v6_02\\overlay_sheet.png"
+  },
+  "blender_smoke_test": {
+    "Idle": {
+      "max_matrix_diff_vs_fk": 6e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Walk": {
+      "max_matrix_diff_vs_fk": 6e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Run": {
+      "max_matrix_diff_vs_fk": 7e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Jump": {
+      "max_matrix_diff_vs_fk": 7e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Attack": {
+      "max_matrix_diff_vs_fk": 6e-07,
+      "clusters": 1,
+      "ok": true
+    },
+    "Roar": {
+      "max_matrix_diff_vs_fk": 6e-07,
+      "clusters": 1,
+      "ok": true
+    }
+  },
+  "status": "NEEDS_REVISION",
+  "total": 92.9,
+  "scores": {
+    "silhouette": 79.6,
+    "anatomy": 90.0,
+    "face": 100.0,
+    "antler": 100.0,
+    "geometry": 100.0,
+    "color": 100.0,
+    "pose": 100.0
+  },
+  "weights": {
+    "silhouette": 25,
+    "anatomy": 20,
+    "face": 20,
+    "antler": 15,
+    "geometry": 10,
+    "color": 5,
+    "pose": 5
+  },
+  "hard_failures": [],
+  "stage_failures": [
+    "silhouette IoU below 0.80 in ['front', 'side']",
+    "landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.0806, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1432, 'pass_0_08': False, 'verified_annotation': False}})"
+  ],
+  "cube_count": 80,
+  "tri_count": 960,
+  "calibration": "approximate",
+  "silhouette": {
+    "status": "approximate",
+    "errors": [
+      "silhouette IoU below 0.80 in ['front', 'side']"
+    ],
+    "warnings": [],
+    "views": {
+      "front": {
+        "iou": 0.7946,
+        "pass_0_80": false,
+        "target_0_85": false,
+        "confidence": 0.6,
+        "scale_model_px_per_ref_px": 1.6017,
+        "alignment": "uniform scale by bbox height + bottom-centre translation",
+        "nme": 0.0806,
+        "nme_pass_0_08": false,
+        "landmark_errors_H": {
+          "head": 0.029,
+          "jaw": 0.06,
+          "shoulder_L": 0.038,
+          "shoulder_R": 0.088,
+          "elbow_L": 0.215,
+          "elbow_R": 0.268,
+          "wrist_L": 0.057,
+          "wrist_R": 0.043,
+          "hip_L": 0.081,
+          "hip_R": 0.115,
+          "knee_L": 0.047,
+          "knee_R": 0.009,
+          "ankle_L": 0.067,
+          "ankle_R": 0.012
+        },
+        "landmark_annotation": {
+          "annotator": "Claude (vision, 4x zoom grid)",
+          "verified_by_human": false
+        },
+        "overlay": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_02\\overlay_front.png"
+      },
+      "side": {
+        "iou": 0.783,
+        "pass_0_80": false,
+        "target_0_85": false,
+        "confidence": 0.45,
+        "scale_model_px_per_ref_px": 1.8603,
+        "alignment": "uniform scale by bbox height + bottom-centre translation",
+        "nme": 0.1432,
+        "nme_pass_0_08": false,
+        "landmark_errors_H": {
+          "head": 0.092,
+          "jaw": 0.159,
+          "neck": 0.081,
+          "chest": 0.085,
+          "shoulder_L": 0.201,
+          "elbow_L": 0.224,
+          "wrist_L": 0.165,
+          "pelvis": 0.165,
+          "hip_L": 0.136,
+          "knee_L": 0.047,
+          "ankle_L": 0.064,
+          "tail_base": 0.152,
+          "tail_tip": 0.293
+        },
+        "landmark_annotation": {
+          "annotator": "Claude (vision, 4x zoom grid)",
+          "verified_by_human": false
+        },
+        "overlay": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute\\v6_02\\overlay_side.png"
+      }
+    },
+    "mean_iou": 0.7888,
+    "score": 79.6
+  },
+  "landmarks": {
+    "errors": [
+      "landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.0806, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1432, 'pass_0_08': False, 'verified_annotation': False}})"
+    ],
+    "warnings": [
+      "reference landmarks are not human-verified: NME is a fit residual, not independent evidence"
+    ],
+    "items": [
+      {
+        "name": "left joints at +X, mirrored right",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "limb chains run downward",
+        "ok": true,
+        "evidence": "shoulder>elbow>wrist, hip>knee>ankle"
+      },
+      {
+        "name": "head forward of neck, neck forward of chest",
+        "ok": true,
+        "evidence": [
+          -0.74,
+          -0.4,
+          0.05
+        ]
+      },
+      {
+        "name": "tail behind the pelvis",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "landmark NME <= 0.08 H (per view)",
+        "ok": false,
+        "evidence": {
+          "front": {
+            "nme": 0.0806,
+            "pass_0_08": false,
+            "verified_annotation": false
+          },
+          "side": {
+            "nme": 0.1432,
+            "pass_0_08": false,
+            "verified_annotation": false
+          }
+        }
+      }
+    ],
+    "nme": {
+      "front": {
+        "nme": 0.0806,
+        "pass_0_08": false,
+        "verified_annotation": false
+      },
+      "side": {
+        "nme": 0.1432,
+        "pass_0_08": false,
+        "verified_annotation": false
+      }
+    },
+    "score": 80.0
+  },
+  "proportions": {
+    "head_height": {
+      "value": 1.04,
+      "range": [
+        0.85,
+        1.1
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.85,
+        0.95
+      ],
+      "spec_seed_ok": false
+    },
+    "chest_width": {
+      "value": 1.6,
+      "range": [
+        1.4,
+        1.75
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        1.25,
+        1.45
+      ],
+      "spec_seed_ok": false
+    },
+    "waist_width": {
+      "value": 1.15,
+      "range": [
+        1.0,
+        1.35
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.85,
+        1.05
+      ],
+      "spec_seed_ok": false
+    },
+    "arm_span": {
+      "value": 4.926,
+      "range": [
+        4.3,
+        5.2
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.8,
+        3.3
+      ],
+      "spec_seed_ok": false
+    },
+    "antler_span": {
+      "value": 3.649,
+      "range": [
+        3.3,
+        4.0
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.8,
+        3.5
+      ],
+      "spec_seed_ok": false
+    },
+    "height_no_antler": {
+      "value": 3.076,
+      "range": [
+        2.6,
+        3.1
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        2.2,
+        2.5
+      ],
+      "spec_seed_ok": false
+    },
+    "height_with_antler": {
+      "value": 4.356,
+      "range": [
+        3.9,
+        4.8
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        3.0,
+        3.4
+      ],
+      "spec_seed_ok": false
+    },
+    "upper_arm_width": {
+      "value": 0.82,
+      "range": [
+        0.6,
+        0.85
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.4,
+        0.55
+      ],
+      "spec_seed_ok": false
+    },
+    "forearm_width": {
+      "value": 1.15,
+      "range": [
+        0.95,
+        1.2
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.65,
+        0.8
+      ],
+      "spec_seed_ok": false
+    },
+    "visible_legs": {
+      "value": 0.787,
+      "range": [
+        0.75,
+        1.0
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        0.65,
+        0.85
+      ],
+      "spec_seed_ok": true
+    },
+    "torso_lean_deg": {
+      "value": 50.673,
+      "range": [
+        40,
+        56
+      ],
+      "ok": true,
+      "spec_seed_range": [
+        15,
+        25
+      ],
+      "spec_seed_ok": false
+    }
+  },
+  "anatomy_rules": [
+    {
+      "name": "antlers at least shoulder width",
+      "ok": true,
+      "evidence": "3.649 vs shoulders 3.488"
+    },
+    {
+      "name": "forearm wider than upper arm",
+      "ok": true,
+      "evidence": "1.15 > 0.82"
+    },
+    {
+      "name": "legs separated",
+      "ok": true,
+      "evidence": "gap 0.675 H"
+    },
+    {
+      "name": "face ahead of the chest (not covered)",
+      "ok": true,
+      "evidence": "face front y -1.208 < chest front y -0.545"
+    },
+    {
+      "name": "no cyan ring around the wrist",
+      "ok": true,
+      "evidence": "[]"
+    }
+  ],
+  "face_checklist": [
+    {
+      "name": "roles present",
+      "ok": true,
+      "evidence": {
+        "brow": 2,
+        "eye": 2,
+        "snout": 1,
+        "nose": 1,
+        "mouth": 1,
+        "jaw": 1,
+        "fang": 2,
+        "cheek": 4,
+        "crest": 1
+      }
+    },
+    {
+      "name": "eyes visible front (>= 60 %)",
+      "ok": true,
+      "evidence": {
+        "Eye_L": 0.698,
+        "Eye_R": 0.698
+      }
+    },
+    {
+      "name": "eyes visible gameplay angle (>= 30 %)",
+      "ok": true,
+      "evidence": {
+        "Eye_L": 0.562,
+        "Eye_R": 0.5
+      }
+    },
+    {
+      "name": "mouth gap visible (front)",
+      "ok": true,
+      "evidence": "326 px of mouth backing visible"
+    },
+    {
+      "name": "fangs visible (front)",
+      "ok": true,
+      "evidence": {
+        "Fang_L": 90,
+        "Fang_R": 90
+      }
+    },
+    {
+      "name": "fangs on the jaw, short",
+      "ok": true,
+      "evidence": [
+        [
+          "Fang_L",
+          "Pivot_Jaw",
+          0.17
+        ],
+        [
+          "Fang_R",
+          "Pivot_Jaw",
+          0.17
+        ]
+      ]
+    },
+    {
+      "name": "brow tilt 8-12 deg, outer end up",
+      "ok": true,
+      "evidence": [
+        10.0
+      ]
+    },
+    {
+      "name": "nose protrudes past the snout",
+      "ok": true,
+      "evidence": "nose -1.208 vs snout -1.144"
+    },
+    {
+      "name": "cheeks flared 15-40 deg",
+      "ok": true,
+      "evidence": [
+        29.4,
+        37.2
+      ]
+    },
+    {
+      "name": "jaw opens 25 deg without hitting snout / nose",
+      "ok": true,
+      "evidence": "clear"
+    },
+    {
+      "name": "eye colour saturated + bright",
+      "ok": true,
+      "evidence": {
+        "hex": "#FFDA26",
+        "s": 0.85,
+        "v": 1.0
+      }
+    }
+  ],
+  "antler_checklist": [
+    {
+      "name": "graph connected + acyclic",
+      "ok": true,
+      "evidence": "7 nodes, 6 edges"
+    },
+    {
+      "name": ">= 2 tips per side",
+      "ok": true,
+      "evidence": [
+        "P4",
+        "B2"
+      ]
+    },
+    {
+      "name": "first segment spreads sideways (>= 40 deg from vertical)",
+      "ok": true,
+      "evidence": [
+        51.0
+      ]
+    },
+    {
+      "name": "main beam reaches out (outermost node x >= 1.2 H)",
+      "ok": true,
+      "evidence": 1.66
+    },
+    {
+      "name": "left / right symmetric",
+      "ok": true,
+      "evidence": "12 boxes"
+    },
+    {
+      "name": "segments overlap at shared nodes",
+      "ok": true,
+      "evidence": "all joined"
+    }
+  ],
+  "topology_connectivity": {
+    "errors": [],
+    "warnings": [
+      "deep unplanned overlap Head_Cranium / Spine_1: 0.3652 m",
+      "deep unplanned overlap Spine_5 / Tail_1: 0.2955 m",
+      "deep unplanned overlap Spine_1 / Spine_2: 0.2564 m",
+      "deep unplanned overlap Spine_4 / Spine_5: 0.2398 m",
+      "deep unplanned overlap Chest / Spine_1: 0.2284 m",
+      "deep unplanned overlap Spine_3 / Spine_4: 0.2242 m",
+      "deep unplanned overlap Abdomen / Spine_3: 0.2167 m",
+      "deep unplanned overlap Spine_6 / Tail_2: 0.209 m"
+    ],
+    "items": [
+      {
+        "name": "every declared socket touches",
+        "ok": true,
+        "evidence": "135 contacts"
+      },
+      {
+        "name": "one connected cluster (no floating parts)",
+        "ok": true,
+        "evidence": "1 cluster"
+      },
+      {
+        "name": "cube count within 45-115",
+        "ok": true,
+        "evidence": 80
+      },
+      {
+        "name": "positive baked sizes",
+        "ok": true,
+        "evidence": "ok"
+      }
+    ],
+    "report": {
+      "floating": [],
+      "missing_sockets": [],
+      "collisions": [
+        [
+          "Head_Cranium",
+          "Spine_1",
+          0.3652
+        ],
+        [
+          "Spine_5",
+          "Tail_1",
+          0.2955
+        ],
+        [
+          "Spine_1",
+          "Spine_2",
+          0.2564
+        ],
+        [
+          "Spine_4",
+          "Spine_5",
+          0.2398
+        ],
+        [
+          "Chest",
+          "Spine_1",
+          0.2284
+        ],
+        [
+          "Spine_3",
+          "Spine_4",
+          0.2242
+        ],
+        [
+          "Abdomen",
+          "Spine_3",
+          0.2167
+        ],
+        [
+          "Spine_6",
+          "Tail_2",
+          0.209
+        ],
+        [
+          "Chest",
+          "Head_Cranium",
+          0.1845
+        ],
+        [
+          "Abdomen",
+          "Thigh_L",
+          0.1788
+        ],
+        [
+          "Abdomen",
+          "Thigh_R",
+          0.1788
+        ],
+        [
+          "Spine_2",
+          "Spine_3",
+          0.177
+        ],
+        [
+          "Chest",
+          "Spine_4",
+          0.1732
+        ],
+        [
+          "Abdomen",
+          "Spine_5",
+          0.1698
+        ],
+        [
+          "Belly_Plate",
+          "Chest",
+          0.1639
+        ],
+        [
+          "Antler_P0P1_L",
+          "Spine_1",
+          0.1541
+        ],
+        [
+          "Antler_P0P1_R",
+          "Spine_1",
+          0.1541
+        ]
+      ],
+      "contacts": 135
+    },
+    "clusters": 1,
+    "score": 100.0
+  },
+  "pose": {
+    "errors": [],
+    "warnings": [],
+    "items": [
+      {
+        "name": "grounded (min Z = 0)",
+        "ok": true,
+        "evidence": 0.0
+      },
+      {
+        "name": "both feet on the ground (<= 0.04 H)",
+        "ok": true,
+        "evidence": {
+          "Foot_L": 0.0,
+          "Foot_R": 0.0
+        }
+      },
+      {
+        "name": "fists / claws not below the ground",
+        "ok": true,
+        "evidence": "ok"
+      },
+      {
+        "name": "animation smoke test (no detach, no deep ground penetration)",
+        "ok": true,
+        "evidence": {
+          "Idle": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.0
+          },
+          "Walk": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.078
+          },
+          "Run": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.012
+          },
+          "Jump": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": 0.696
+          },
+          "Attack": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": 0.15
+          },
+          "Roar": {
+            "ok": true,
+            "clusters": 1,
+            "detached": [],
+            "min_z_H": -0.124
+          }
+        }
+      }
+    ],
+    "smoke": {
+      "Idle": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.0
+      },
+      "Walk": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.078
+      },
+      "Run": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.012
+      },
+      "Jump": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": 0.696
+      },
+      "Attack": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": 0.15
+      },
+      "Roar": {
+        "ok": true,
+        "clusters": 1,
+        "detached": [],
+        "min_z_H": -0.124
+      }
+    },
+    "score": 100.0
+  },
+  "color": {
+    "items": [
+      {
+        "name": "every material is a palette key",
+        "ok": true,
+        "evidence": [
+          "base",
+          "cyan",
+          "cyan_shadow",
+          "cyan_tip",
+          "eye",
+          "highlight",
+          "light",
+          "mouth",
+          "shadow",
+          "teeth",
+          "yellow"
+        ]
+      },
+      {
+        "name": "emission <= 0.2 (no blown glow)",
+        "ok": true,
+        "evidence": {
+          "eye": 0.18
+        }
+      },
+      {
+        "name": "saturated daylight palette",
+        "ok": true,
+        "evidence": [
+          0.82,
+          0.83,
+          0.85
+        ]
+      },
+      {
+        "name": "no blown highlights in the hero render (< 0.5 % pure white)",
+        "ok": true,
+        "evidence": 3e-05
+      }
+    ],
+    "errors": [],
+    "score": 100.0
+  },
+  "missing_evidence": [
+    "reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)",
+    "reference landmarks annotated by Claude, not human-verified (NME is a fit residual)",
+    "Unity import not verified (Unity MCP not connected)",
+    "no separate style_reference / map_reference image supplied"
+  ],
+  "export": {
+    "files": {
+      "fbx": "output\\working\\purple_antler_brute\\v6_02\\candidate_export\\PurpleAntlerBrute.fbx",
+      "blend": "output\\working\\purple_antler_brute\\v6_02\\candidate_export\\PurpleAntlerBrute.blend",
+      "blueprint": "output\\working\\purple_antler_brute\\v6_02\\candidate_export\\blueprint.json",
+      "contact_sheet": "output\\working\\purple_antler_brute\\v6_02\\candidate_export\\contact_sheet.png"
+    },
+    "errors": [],
+    "warnings": [],
+    "size_kb": 226.5,
+    "imported_objects": 100,
+    "meshes": 80,
+    "max_position_drift_m": 0.0,
+    "unity_roundtrip": "NOT VERIFIED - Unity MCP (ai-game-developer) not connected",
+    "axis_preset": "legacy V5 preset (axis_forward -Y, axis_up Z, bake_space_transform false): Blender re-import checked; Unity forward/up not verified"
+  },
+  "report_text": "V6 run purple_antler_brute_v6_02_final  status: NEEDS_REVISION  approval: NOT_APPROVED\ninternal rubric total 92.9 (meaningful only after calibration + all hard gates)\nscores {'silhouette': 79.6, 'anatomy': 90.0, 'face': 100.0, 'antler': 100.0, 'geometry': 100.0, 'color': 100.0, 'pose': 100.0}\ncubes 80 / tris 960  calibration: approximate\nsilhouette: front IoU 0.7946 NME 0.0806, side IoU 0.783 NME 0.1432\nSTAGE: silhouette IoU below 0.80 in ['front', 'side']\nSTAGE: landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.0806, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.1432, 'pass_0_08': False, 'verified_annotation': False}})\nBlender mask vs raster IoU {'front': 1.0, 'side': 1.0, 'back': 1.0, 'top': 1.0}\nBlender smoke: Idle ok, Walk ok, Run ok, Jump ok, Attack ok, Roar ok\ncandidate FBX: output\\working\\purple_antler_brute\\v6_02\\candidate_export\\PurpleAntlerBrute.fbx drift 0.0 m, errors []\nmissing evidence: reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)\nmissing evidence: reference landmarks annotated by Claude, not human-verified (NME is a fit residual)\nmissing evidence: Unity import not verified (Unity MCP not connected)\nmissing evidence: no separate style_reference / map_reference image supplied"
+}

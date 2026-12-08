@@ -1,0 +1,88 @@
+{
+  "blueprint": "blueprints\\generated\\antler_brute.json",
+  "time": "2026-11-19 20:46:20",
+  "status": "SUCCESS",
+  "blueprint_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Cube count 75 is above the target 70 (allowed, max 80)."
+    ],
+    "cube_count": 75
+  },
+  "monster_id": "antler_brute",
+  "version": "v03",
+  "geometry": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 75,
+    "empties": 8,
+    "objects": 83,
+    "cube_count_max": 80
+  },
+  "signature": "92af88ab89429f9b",
+  "scene": "CMG_antler_brute",
+  "root": "AntlerBrute_Root",
+  "blend": "output\\working\\antler_brute\\v03\\antler_brute.blend",
+  "cameras": {
+    "ortho_scale": 5.991,
+    "monster_size_m": [
+      3.35,
+      3.432,
+      4.422
+    ],
+    "framing": {
+      "front": {
+        "ok": true,
+        "min": [
+          0.22,
+          0.121
+        ],
+        "max": [
+          0.78,
+          0.862
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.214,
+          0.116
+        ],
+        "max": [
+          0.786,
+          0.875
+        ]
+      },
+      "back": {
+        "ok": true,
+        "min": [
+          0.22,
+          0.127
+        ],
+        "max": [
+          0.78,
+          0.877
+        ]
+      },
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.287,
+          0.063
+        ],
+        "max": [
+          0.841,
+          0.854
+        ]
+      }
+    }
+  },
+  "previews": {
+    "front": "output\\previews\\antler_brute\\v03\\front.png",
+    "side": "output\\previews\\antler_brute\\v03\\side.png",
+    "back": "output\\previews\\antler_brute\\v03\\back.png",
+    "three_quarter": "output\\previews\\antler_brute\\v03\\three_quarter.png",
+    "contact_sheet": "output\\previews\\antler_brute\\v03\\contact_sheet.png"
+  }
+}

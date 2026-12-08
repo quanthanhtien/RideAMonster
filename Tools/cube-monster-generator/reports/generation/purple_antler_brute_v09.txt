@@ -1,0 +1,38 @@
+Monster Generation Report
+
+Monster ID: purple_antler_brute
+Version: v09
+Status: SUCCESS
+
+Blueprint:
+- Valid: YES (v2)
+- Geometry Mode: Cube Only
+
+Geometry:
+- Cube Count: 89 (min 45, target 90, max 115)
+- Cube-only: PASS
+- Grounding offset applied: 0.3226 m
+- Connectivity (structural cubes all touch the body): PASS
+
+Hierarchy:
+- Root: Monster_Root
+- Pivots: 8
+- Result: PASS
+
+Proportions / stance:
+- PASS
+
+Views:
+- three_quarter: PASS
+- gameplay_view: PASS
+- front: PASS
+- side: PASS
+
+Export:
+- FBX: SUCCESS (239.5 KB, 89 meshes, drift 0.0 m)
+
+Visual QA: APPROVED (90.7%)
+
+Render engine: CYCLES
+Build signature: b414a70def07c813
+Output: output\exports\purple_antler_brute

@@ -1,0 +1,1224 @@
+{
+  "id": "purple_antler_brute_blocks",
+  "name": "Purple Antler Brute Blocks",
+  "version": "6.0",
+  "geometry_mode": "strict_cube",
+  "unit": "head_width",
+  "H_m": 0.177,
+  "body_plan": "hunched_brawler",
+  "seed": 42,
+  "description": "Cube-block rebuild of the Tripo sample model (Assets/_Game/Models/tripo_convert_...fbx): same silhouette, assembled blocks, reference palette, clean rigid rig.",
+  "landmarks_spec_seed": {
+    "pelvis": [
+      0,
+      0.2,
+      0.86
+    ],
+    "chest": [
+      0,
+      0,
+      1.52
+    ],
+    "neck": [
+      0,
+      -0.3,
+      1.77
+    ],
+    "head": [
+      0,
+      -0.55,
+      1.94
+    ],
+    "jaw": [
+      0,
+      -0.67,
+      1.62
+    ],
+    "shoulder_L": [
+      0.73,
+      0,
+      1.68
+    ],
+    "elbow_L": [
+      0.94,
+      0.1,
+      1.1
+    ],
+    "wrist_L": [
+      1.16,
+      -0.37,
+      0.38
+    ],
+    "hip_L": [
+      0.43,
+      0.2,
+      0.86
+    ],
+    "knee_L": [
+      0.49,
+      -0.04,
+      0.48
+    ],
+    "ankle_L": [
+      0.53,
+      0.2,
+      0.15
+    ],
+    "tail_base": [
+      0,
+      0.63,
+      0.89
+    ],
+    "tail_tip": [
+      0,
+      1.16,
+      0.75
+    ]
+  },
+  "landmarks": {
+    "pelvis": [
+      0,
+      0.63,
+      1.35
+    ],
+    "chest": [
+      0,
+      -0.12,
+      2.24
+    ],
+    "neck": [
+      0,
+      -0.87,
+      2.24
+    ],
+    "head": [
+      0,
+      -1.77,
+      2.72
+    ],
+    "jaw": [
+      0,
+      -2.22,
+      2.12
+    ],
+    "shoulder_L": [
+      1.34,
+      -0.63,
+      1.96
+    ],
+    "elbow_L": [
+      1.88,
+      -0.95,
+      1.32
+    ],
+    "wrist_L": [
+      2.12,
+      -1.34,
+      0.43
+    ],
+    "hip_L": [
+      0.48,
+      0.79,
+      1.04
+    ],
+    "knee_L": [
+      0.84,
+      0.66,
+      0.63
+    ],
+    "ankle_L": [
+      0.84,
+      0.98,
+      0.21
+    ],
+    "tail_base": [
+      0,
+      1.18,
+      1.27
+    ],
+    "tail_tip": [
+      0,
+      2.38,
+      0.89
+    ]
+  },
+  "modules": {
+    "blockout": "brawler_v6",
+    "face": "brute_face_v6",
+    "antlers": "wide_branch_v6",
+    "limbs": "heavy_forearm_v6",
+    "tail": "short_segmented_v6"
+  },
+  "params": {
+    "blockout": {
+      "pelvis": {
+        "size": [
+          1.3778,
+          1.65,
+          0.72
+        ]
+      },
+      "abdomen": {
+        "width": 2.0,
+        "depth": 1.35,
+        "overlap": 0.4,
+        "from": 0.1
+      },
+      "chest": {
+        "size": [
+          2.178,
+          1.584,
+          1.8634
+        ]
+      },
+      "shoulder": {
+        "size": [
+          1.17,
+          0.9477,
+          0.9477
+        ],
+        "offset": [
+          0,
+          0,
+          0.0
+        ],
+        "rot": [
+          0,
+          -12,
+          0
+        ]
+      },
+      "upper_arm": {
+        "width": 1.1385,
+        "depth": 1.035,
+        "overlap": 0.4
+      },
+      "forearm": {
+        "width": 1.05,
+        "depth": 1.0,
+        "overlap": 0.2
+      },
+      "fist": {
+        "size": [
+          0.9514,
+          0.9477,
+          0.72
+        ],
+        "offset": [
+          0,
+          -0.05,
+          -0.15
+        ],
+        "rot": [
+          -8,
+          0,
+          0
+        ]
+      },
+      "thigh": {
+        "width": 0.729,
+        "depth": 0.99,
+        "overlap": 0.3
+      },
+      "shin": {
+        "width": 0.8415,
+        "depth": 0.72,
+        "overlap": 0.1
+      },
+      "foot": {
+        "size": [
+          0.729,
+          1.0692,
+          0.4792
+        ],
+        "offset": [
+          0,
+          -0.2,
+          -0.12
+        ]
+      },
+      "antler_proxy": {
+        "width": 0.26
+      }
+    },
+    "face": {
+      "head_pitch_deg": 0.0,
+      "parts": [
+        {
+          "id": "Head_Cranium",
+          "role": "cranium",
+          "center": [
+            0,
+            0.1,
+            0
+          ],
+          "size": [
+            1.1,
+            1.5125,
+            1.331
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "base",
+          "owner": "head",
+          "mirror": false,
+          "adjacency": []
+        },
+        {
+          "id": "Brow_L",
+          "role": "brow",
+          "center": [
+            0.25,
+            -0.6913,
+            0.3327
+          ],
+          "size": [
+            0.51,
+            0.23,
+            0.18
+          ],
+          "rot": [
+            0,
+            -10,
+            0
+          ],
+          "material": "shadow",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Eye_Socket_L",
+          "role": "eye_socket",
+          "center": [
+            0.28,
+            -0.6913,
+            0.0907
+          ],
+          "size": [
+            0.33,
+            0.17,
+            0.22
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "shadow",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Eye_L",
+          "role": "eye",
+          "center": [
+            0.28,
+            -0.7812,
+            0.0907
+          ],
+          "size": [
+            0.24,
+            0.06,
+            0.18
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "eye",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Eye_Socket_L"
+          ]
+        },
+        {
+          "id": "Pupil_L",
+          "role": "pupil",
+          "center": [
+            0.21,
+            -0.7962,
+            0.0756
+          ],
+          "size": [
+            0.07,
+            0.05,
+            0.13
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "mouth",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Eye_L"
+          ]
+        },
+        {
+          "id": "Snout_Upper",
+          "role": "snout",
+          "center": [
+            0,
+            -0.7212,
+            -0.1966
+          ],
+          "size": [
+            0.58,
+            0.4,
+            0.28
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "light",
+          "owner": "head",
+          "mirror": false,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Nose",
+          "role": "nose",
+          "center": [
+            0,
+            -0.9212,
+            -0.0907
+          ],
+          "size": [
+            0.43,
+            0.16,
+            0.19
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "shadow",
+          "owner": "head",
+          "mirror": false,
+          "adjacency": [
+            "Snout_Upper"
+          ]
+        },
+        {
+          "id": "Mouth_Backing",
+          "role": "mouth",
+          "center": [
+            0,
+            -0.6813,
+            -0.5294
+          ],
+          "size": [
+            0.56,
+            0.14,
+            0.24
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "mouth",
+          "owner": "head",
+          "mirror": false,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Jaw_Lower",
+          "role": "jaw",
+          "center": [
+            0,
+            -0.7012,
+            -0.7162
+          ],
+          "size": [
+            0.68,
+            0.56,
+            0.24
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "light",
+          "owner": "jaw",
+          "mirror": false,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Fang_L",
+          "role": "fang",
+          "center": [
+            0.22,
+            -0.8813,
+            -0.5747
+          ],
+          "size": [
+            0.12,
+            0.12,
+            0.17
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "teeth",
+          "owner": "jaw",
+          "mirror": true,
+          "adjacency": [
+            "Jaw_Lower"
+          ]
+        },
+        {
+          "id": "Cheek_L",
+          "role": "cheek",
+          "center": [
+            0.66,
+            0.0,
+            0.3
+          ],
+          "size": [
+            0.66,
+            0.34,
+            0.24
+          ],
+          "rot": [
+            0,
+            -30,
+            -14
+          ],
+          "material": "light",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        },
+        {
+          "id": "Cheek_Tip_L",
+          "role": "cheek",
+          "center": [
+            0.95,
+            0.06,
+            0.56
+          ],
+          "size": [
+            0.38,
+            0.22,
+            0.16
+          ],
+          "rot": [
+            0,
+            -36,
+            -14
+          ],
+          "material": "highlight",
+          "owner": "head",
+          "mirror": true,
+          "adjacency": [
+            "Cheek_L"
+          ]
+        },
+        {
+          "id": "Crest",
+          "role": "crest",
+          "center": [
+            0,
+            -0.12,
+            0.8
+          ],
+          "size": [
+            0.44,
+            0.4,
+            0.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "owner": "head",
+          "mirror": false,
+          "adjacency": [
+            "Head_Cranium"
+          ]
+        }
+      ]
+    },
+    "antlers": {
+      "root_node": "P0",
+      "nodes": {
+        "P0": [
+          0.33,
+          0.3,
+          0.4
+        ],
+        "P1": [
+          0.95,
+          0.52,
+          0.87
+        ],
+        "P2": [
+          1.57,
+          0.21,
+          1.17
+        ],
+        "P3": [
+          1.95,
+          0.74,
+          1.52
+        ],
+        "P4": [
+          1.88,
+          0.55,
+          2.17
+        ],
+        "B1": [
+          1.01,
+          0.4,
+          1.74
+        ],
+        "B2": [
+          0.96,
+          0.52,
+          2.0
+        ],
+        "C1": [
+          1.7,
+          0.33,
+          1.85
+        ]
+      },
+      "edges": [
+        [
+          "P0",
+          "P1"
+        ],
+        [
+          "P1",
+          "P2"
+        ],
+        [
+          "P2",
+          "P3"
+        ],
+        [
+          "P3",
+          "P4"
+        ],
+        [
+          "P2",
+          "B1"
+        ],
+        [
+          "B1",
+          "B2"
+        ],
+        [
+          "P3",
+          "C1"
+        ]
+      ],
+      "widths": [
+        0.7025,
+        0.4534,
+        0.5018,
+        0.34,
+        0.4265,
+        0.336,
+        0.28
+      ],
+      "materials": [
+        "cyan_shadow",
+        "cyan",
+        "cyan",
+        "cyan_tip",
+        "cyan",
+        "cyan_tip",
+        "cyan_tip"
+      ],
+      "overlap": 0.04,
+      "proxy_edge": [
+        "P0",
+        "P3"
+      ]
+    },
+    "limbs": {
+      "forearm_split": 0.5,
+      "forearm_overlap": 0.22,
+      "forearm_a": {
+        "width": 0.9477,
+        "depth": 0.9477,
+        "material": "base"
+      },
+      "forearm_b": {
+        "width": 1.215,
+        "depth": 1.0571,
+        "material": "light"
+      },
+      "neck": {
+        "width": 0.75,
+        "depth": 0.7,
+        "from": 0.3,
+        "to": 0.55,
+        "overlap": 0.1,
+        "material": "shadow"
+      },
+      "accents": [
+        {
+          "id": "Claw_A_L",
+          "role": "claw",
+          "host": "Fist_L",
+          "at": [
+            -0.6,
+            -1.0,
+            -0.55
+          ],
+          "size": [
+            0.2,
+            0.26,
+            0.22
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Claw_B_L",
+          "role": "claw",
+          "host": "Fist_L",
+          "at": [
+            0.0,
+            -1.0,
+            -0.55
+          ],
+          "size": [
+            0.2,
+            0.26,
+            0.22
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Claw_C_L",
+          "role": "claw",
+          "host": "Fist_L",
+          "at": [
+            0.6,
+            -1.0,
+            -0.55
+          ],
+          "size": [
+            0.2,
+            0.26,
+            0.22
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Stud_Shoulder_L",
+          "role": "stud",
+          "host": "Shoulder_L",
+          "at": [
+            0.55,
+            -0.2,
+            1.0
+          ],
+          "size": [
+            0.26,
+            0.26,
+            0.12
+          ],
+          "rot": [
+            0,
+            0,
+            45
+          ],
+          "material": "yellow",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Stud_Elbow_L",
+          "role": "stud",
+          "host": "Forearm_A_L",
+          "at": [
+            1.0,
+            0.0,
+            0.2
+          ],
+          "size": [
+            0.1,
+            0.24,
+            0.24
+          ],
+          "rot": [
+            45,
+            0,
+            0
+          ],
+          "material": "yellow",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Stud_Forearm_L",
+          "role": "stud",
+          "host": "Forearm_B_L",
+          "at": [
+            1.0,
+            -0.3,
+            -0.3
+          ],
+          "size": [
+            0.1,
+            0.26,
+            0.26
+          ],
+          "rot": [
+            45,
+            0,
+            0
+          ],
+          "material": "yellow",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Toe_A_L",
+          "role": "toe_claw",
+          "host": "Foot_L",
+          "at": [
+            -0.5,
+            -1.0,
+            -0.3
+          ],
+          "size": [
+            0.2,
+            0.22,
+            0.18
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Toe_B_L",
+          "role": "toe_claw",
+          "host": "Foot_L",
+          "at": [
+            0.5,
+            -1.0,
+            -0.3
+          ],
+          "size": [
+            0.2,
+            0.22,
+            0.18
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": true,
+          "sink": 0.03
+        },
+        {
+          "id": "Chest_Plate_L",
+          "role": "chest_plate",
+          "host": "Chest",
+          "at": [
+            0.55,
+            -1.0,
+            0.45
+          ],
+          "size": [
+            0.42,
+            0.14,
+            0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan_shadow",
+          "mirror": false,
+          "sink": 0.03
+        },
+        {
+          "id": "Chest_Plate_R",
+          "role": "chest_plate",
+          "host": "Chest",
+          "at": [
+            -0.55,
+            -1.0,
+            0.45
+          ],
+          "size": [
+            0.42,
+            0.14,
+            0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "cyan_shadow",
+          "mirror": false,
+          "sink": 0.03
+        },
+        {
+          "id": "Belly_Plate",
+          "role": "chest_plate",
+          "host": "Abdomen",
+          "at": [
+            0.0,
+            -1.0,
+            0.1
+          ],
+          "size": [
+            0.62,
+            0.12,
+            0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "material": "light",
+          "mirror": false,
+          "sink": 0.03
+        },
+        {
+          "id": "Spine_1",
+          "role": "spine",
+          "host": "Neck",
+          "at": [
+            0,
+            1.0,
+            0.3
+          ],
+          "size": [
+            0.5,
+            0.7,
+            0.7
+          ],
+          "rot": [
+            -20,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": false,
+          "sink": 0.05
+        },
+        {
+          "id": "Spine_2",
+          "role": "spine",
+          "host": "Chest",
+          "at": [
+            0,
+            1.0,
+            0.4
+          ],
+          "size": [
+            0.66,
+            0.9,
+            0.8
+          ],
+          "rot": [
+            -15,
+            0,
+            0
+          ],
+          "material": "cyan_tip",
+          "mirror": false,
+          "sink": 0.0
+        },
+        {
+          "id": "Spine_3",
+          "role": "spine",
+          "host": "Chest",
+          "at": [
+            0,
+            1.0,
+            -0.45
+          ],
+          "size": [
+            0.62,
+            0.9,
+            0.75
+          ],
+          "rot": [
+            -15,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": false,
+          "sink": -0.16
+        },
+        {
+          "id": "Spine_4",
+          "role": "spine",
+          "host": "Abdomen",
+          "at": [
+            0,
+            1.0,
+            -0.35
+          ],
+          "size": [
+            0.56,
+            0.85,
+            0.66
+          ],
+          "rot": [
+            -15,
+            0,
+            0
+          ],
+          "material": "cyan_tip",
+          "mirror": false,
+          "sink": -0.15
+        },
+        {
+          "id": "Spine_5",
+          "role": "spine",
+          "host": "Pelvis",
+          "at": [
+            0,
+            0.6,
+            1.0
+          ],
+          "size": [
+            0.5,
+            0.7,
+            0.7
+          ],
+          "rot": [
+            -35,
+            0,
+            0
+          ],
+          "material": "cyan",
+          "mirror": false,
+          "sink": -0.12
+        },
+        {
+          "id": "Spine_6",
+          "role": "spine",
+          "host": "Tail_1",
+          "at": [
+            0,
+            1.0,
+            0.1
+          ],
+          "size": [
+            0.42,
+            0.55,
+            0.5
+          ],
+          "rot": [
+            -10,
+            0,
+            0
+          ],
+          "material": "cyan_tip",
+          "mirror": false,
+          "sink": 0.0
+        }
+      ]
+    },
+    "tail": {
+      "mid_t": 0.5,
+      "mid_offset": [
+        0,
+        0,
+        0.12
+      ],
+      "segments": [
+        {
+          "width": 1.2645,
+          "depth": 1.008,
+          "material": "base"
+        },
+        {
+          "width": 0.5808,
+          "depth": 1.0537,
+          "material": "shadow"
+        }
+      ],
+      "tip": {
+        "length": 0.22,
+        "width": 0.3,
+        "depth": 0.32,
+        "material": "highlight"
+      }
+    }
+  },
+  "palette": {
+    "shadow": "#2D1879",
+    "base": "#5324B4",
+    "light": "#7D38EA",
+    "highlight": "#AC54F7",
+    "cyan": "#51C0F8",
+    "cyan_shadow": "#2E8ADA",
+    "cyan_tip": "#81E4FB",
+    "yellow": "#FAE351",
+    "eye": "#FFD62E",
+    "mouth": "#1E0E33",
+    "teeth": "#FFF6E6"
+  },
+  "emission": {
+    "eye": 0.18
+  },
+  "budget": {
+    "min": 45,
+    "target": 70,
+    "max": 115
+  },
+  "reference_manifest": {
+    "character_reference": [
+      "references/monster_reference/purple_antler_brute/character_sheet.png"
+    ],
+    "calibration": "references/monster_reference/purple_antler_brute/calibration.json",
+    "style_reference": [
+      "references/monster_reference/purple_antler_brute/character_sheet.png"
+    ],
+    "map_reference": [],
+    "rejected_reference": [
+      "references/rejected/purple_antler_brute_v5_contact_sheet.png"
+    ],
+    "mesh_target": "references/monster_reference/purple_antler_brute/mesh_target/tripo_sample.npz",
+    "sample_model": "../../Assets/_Game/Models/tripo_convert_16326527-3c49-4796-96c9-579513b16649.fbx"
+  },
+  "proportion_ranges": {
+    "_source": "measured on the 3D sample's exact silhouettes (H = 0.19 m); loose because the sample has no part segmentation - silhouette IoU against the sample is the primary gate; chest_width from the sample front torso width between the arms (0.437 m = 2.47 H at Z 0.2 m), corrected 2026-11-21 after the first fit; head_height includes the open lower jaw (sample side view head + jaw Z 0.31-0.61 m = 1.7 H)",
+    "head_height": [
+      1.1,
+      1.8
+    ],
+    "chest_width": [
+      1.8,
+      2.6
+    ],
+    "waist_width": [
+      1.0,
+      2.2
+    ],
+    "arm_span": [
+      4.8,
+      5.8
+    ],
+    "antler_span": [
+      4.0,
+      4.9
+    ],
+    "height_no_antler": [
+      3.1,
+      3.8
+    ],
+    "height_with_antler": [
+      4.4,
+      5.3
+    ],
+    "upper_arm_width": [
+      0.6,
+      1.3
+    ],
+    "forearm_width": [
+      1.0,
+      1.7
+    ],
+    "visible_legs": [
+      0.4,
+      1.2
+    ],
+    "torso_lean_deg": [
+      30,
+      75
+    ]
+  },
+  "fit_history": [
+    {
+      "tool": "fit_to_mesh_target",
+      "time": "2026-11-21 12:50",
+      "objective": 0.8744,
+      "views": {
+        "front": 0.8761,
+        "side": 0.8205,
+        "top": 0.9101,
+        "three_quarter": 0.8907
+      },
+      "accepted_steps": 162
+    }
+  ],
+  "smoke_pose_overrides": {
+    "_note": "knuckle-walker: the fists rest on the ground, so Walk/Run lift the body while the arms swing (a gait choice, not a looser threshold: the -0.15 H ground limit is unchanged)",
+    "Walk": {
+      "_lift": 0.2
+    },
+    "Run": {
+      "_lift": 0.35
+    }
+  },
+  "palette_source": "k-means (12 clusters) over the character pixels of the reference sheet (hero, front, side masks), 2026-11-21: purple 60 %, cyan 34 %, yellow 3 %",
+  "rig": {
+    "type": "armature_rigid",
+    "export_name": "PurpleAntlerBrute_Blocks",
+    "note": "one bone per joint, every block 100 % on its bone (Unity: Generic rig)"
+  }
+}

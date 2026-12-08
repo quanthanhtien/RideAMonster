@@ -1,0 +1,2640 @@
+{
+ "zones": [
+  {
+   "file": "ZoneConfig 1.asset",
+   "index": "1",
+   "name": "Green Hill",
+   "speedReq": "0",
+   "speed": "6",
+   "speedMax": "13",
+   "pets": [
+    {
+     "id": "pet_001",
+     "name": "Chicken",
+     "rarity": 0,
+     "prefab": "GameObject/Pet 1.prefab",
+     "icon": "Sprite/Z1_Chicken.asset",
+     "income": 1.0,
+     "spawn": 20.58,
+     "cash": 10.0,
+     "speed": 420.0
+    },
+    {
+     "id": "pet_002",
+     "name": "Dog",
+     "rarity": 0,
+     "prefab": "GameObject/Z1_Dog.prefab",
+     "icon": "Sprite/Z1_Dog.asset",
+     "income": 2.0,
+     "spawn": 20.58,
+     "cash": 20.0,
+     "speed": 460.0
+    },
+    {
+     "id": "pet_003",
+     "name": "Bird",
+     "rarity": 1,
+     "prefab": "GameObject/Z1_Bird.prefab",
+     "icon": "Sprite/Z1_Bird.asset",
+     "income": 8.0,
+     "spawn": 16.46,
+     "cash": 80.0,
+     "speed": 500.0
+    },
+    {
+     "id": "pet_004",
+     "name": "Owl",
+     "rarity": 2,
+     "prefab": "GameObject/Z1_Owl.prefab",
+     "icon": "Sprite/Z1_Owl.asset",
+     "income": 35.0,
+     "spawn": 12.35,
+     "cash": 350.0,
+     "speed": 560.0
+    },
+    {
+     "id": "pet_005",
+     "name": "Raccoon",
+     "rarity": 2,
+     "prefab": "GameObject/Z1_Raccon.prefab",
+     "icon": "Sprite/Z1_Raccon.asset",
+     "income": 45.0,
+     "spawn": 12.35,
+     "cash": 450.0,
+     "speed": 620.0
+    },
+    {
+     "id": "pet_006",
+     "name": "Fox",
+     "rarity": 3,
+     "prefab": "GameObject/Z1_Fox.prefab",
+     "icon": "Sprite/Z1_Fox.asset",
+     "income": 180.0,
+     "spawn": 8.23,
+     "cash": 1800.0,
+     "speed": 720.0
+    },
+    {
+     "id": "pet_007",
+     "name": "Bear",
+     "rarity": 3,
+     "prefab": "GameObject/Z1_Bear.prefab",
+     "icon": "Sprite/Z1_Bear.asset",
+     "income": 240.0,
+     "spawn": 8.23,
+     "cash": 2400.0,
+     "speed": 820.0
+    },
+    {
+     "id": "pet_008",
+     "name": "Brr Brr Patapim",
+     "rarity": 4,
+     "prefab": "GameObject/Z1_Brbrpatabim.prefab",
+     "icon": "Sprite/Z1_Brbrpatabim.asset",
+     "income": 1800.0,
+     "spawn": 1.23,
+     "cash": 18000.0,
+     "speed": 1000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 2.asset",
+   "index": "2",
+   "name": "Ancient Forest",
+   "speedReq": "900",
+   "speed": "13",
+   "speedMax": "20",
+   "pets": [
+    {
+     "id": "pet_009",
+     "name": "Frog",
+     "rarity": 0,
+     "prefab": "GameObject/Z2_Frog.prefab",
+     "icon": "Sprite/Z2_Frog.asset",
+     "income": 3.0,
+     "spawn": 23.42,
+     "cash": 30.0,
+     "speed": 2000.0
+    },
+    {
+     "id": "pet_010",
+     "name": "Duckling",
+     "rarity": 0,
+     "prefab": "GameObject/Z2_Duckling.prefab",
+     "icon": "Sprite/Z2_Duckling.asset",
+     "income": 4.0,
+     "spawn": 23.42,
+     "cash": 40.0,
+     "speed": 2200.0
+    },
+    {
+     "id": "pet_011",
+     "name": "Catfish",
+     "rarity": 1,
+     "prefab": "GameObject/Z2_Catfish.prefab",
+     "icon": "Sprite/Z2_Catfish.asset",
+     "income": 12.0,
+     "spawn": 18.74,
+     "cash": 120.0,
+     "speed": 2500.0
+    },
+    {
+     "id": "pet_012",
+     "name": "Turtle",
+     "rarity": 2,
+     "prefab": "GameObject/Z2_Turtle.prefab",
+     "icon": "Sprite/Z2_Turtle.asset",
+     "income": 60.0,
+     "spawn": 14.05,
+     "cash": 600.0,
+     "speed": 2700.0
+    },
+    {
+     "id": "pet_013",
+     "name": "Trulimero Trulicina",
+     "rarity": 3,
+     "prefab": "GameObject/Z2_TrulimeroTrulicina.prefab",
+     "icon": "Sprite/Z2_TrulimeroTrulicina.asset",
+     "income": 260.0,
+     "spawn": 9.37,
+     "cash": 2600.0,
+     "speed": 3000.0
+    },
+    {
+     "id": "pet_014",
+     "name": "Swan",
+     "rarity": 3,
+     "prefab": "GameObject/Z2_Swan.prefab",
+     "icon": "Sprite/Z2_Swan.asset",
+     "income": 320.0,
+     "spawn": 9.37,
+     "cash": 3200.0,
+     "speed": 3500.0
+    },
+    {
+     "id": "pet_015",
+     "name": "Axolotl",
+     "rarity": 4,
+     "prefab": "GameObject/Z2_Axolotl_Rig.prefab",
+     "icon": "Sprite/Z2_Axolotl_Rig.asset",
+     "income": 2800.0,
+     "spawn": 1.41,
+     "cash": 28000.0,
+     "speed": 4000.0
+    },
+    {
+     "id": "pet_016",
+     "name": "Hawk",
+     "rarity": 8,
+     "prefab": "GameObject/Z2_Hawk.prefab",
+     "icon": "Sprite/Z2_Hawk.asset",
+     "income": 220000.0,
+     "spawn": 0.23,
+     "cash": 2200000.0,
+     "speed": 5000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 3.asset",
+   "index": "3",
+   "name": "Sandy Dunes",
+   "speedReq": "10000",
+   "speed": "20",
+   "speedMax": "27",
+   "pets": [
+    {
+     "id": "pet_017",
+     "name": "Jerboa",
+     "rarity": 0,
+     "prefab": "GameObject/Z3_JerBoa.prefab",
+     "icon": "Sprite/Z3_JerBoa.asset",
+     "income": 6.0,
+     "spawn": 34.36,
+     "cash": 60.0,
+     "speed": 7200.0
+    },
+    {
+     "id": "pet_018",
+     "name": "Fennec Fox",
+     "rarity": 1,
+     "prefab": "GameObject/Z3_FennecFox.prefab",
+     "icon": "Sprite/Z3_FennecFox.asset",
+     "income": 18.0,
+     "spawn": 27.49,
+     "cash": 180.0,
+     "speed": 8100.0
+    },
+    {
+     "id": "pet_019",
+     "name": "Camel",
+     "rarity": 2,
+     "prefab": "GameObject/Z3_Camel.prefab",
+     "icon": "Sprite/Z3_Camel.asset",
+     "income": 75.0,
+     "spawn": 20.62,
+     "cash": 750.0,
+     "speed": 9000.0
+    },
+    {
+     "id": "pet_020",
+     "name": "Tob Tob",
+     "rarity": 3,
+     "prefab": "GameObject/Z3_TobTob.prefab",
+     "icon": "Sprite/Z3_TobTob.asset",
+     "income": 325.0,
+     "spawn": 13.75,
+     "cash": 3250.0,
+     "speed": 9900.0
+    },
+    {
+     "id": "pet_021",
+     "name": "Snake",
+     "rarity": 4,
+     "prefab": "GameObject/Z3_Snake.prefab",
+     "icon": "Sprite/Z3_Snake.asset",
+     "income": 3600.0,
+     "spawn": 2.06,
+     "cash": 36000.0,
+     "speed": 10800.0
+    },
+    {
+     "id": "pet_022",
+     "name": "Scorpion",
+     "rarity": 5,
+     "prefab": "GameObject/Z3_Scorpion.prefab",
+     "icon": "Sprite/Z3_Scorpion.asset",
+     "income": 16000.0,
+     "spawn": 0.69,
+     "cash": 160000.0,
+     "speed": 12600.0
+    },
+    {
+     "id": "pet_023",
+     "name": "Spider",
+     "rarity": 5,
+     "prefab": "GameObject/Z3_Spider.prefab",
+     "icon": "Sprite/Z3_Spider.asset",
+     "income": 18500.0,
+     "spawn": 0.69,
+     "cash": 185000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_024",
+     "name": "Spinex",
+     "rarity": 8,
+     "prefab": "GameObject/Z3_Spinex.prefab",
+     "icon": "Sprite/Z3_Spinex.asset",
+     "income": 280000.0,
+     "spawn": 0.34,
+     "cash": 2800000.0,
+     "speed": 18000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 4.asset",
+   "index": "4",
+   "name": "Jungle Forest",
+   "speedReq": "40000",
+   "speed": "27",
+   "speedMax": "34",
+   "pets": [
+    {
+     "id": "pet_025",
+     "name": "Toucan",
+     "rarity": 2,
+     "prefab": "GameObject/Z4_Toucan.prefab",
+     "icon": "Sprite/Z4_Toucan.asset",
+     "income": 90.0,
+     "spawn": 33.98,
+     "cash": 900.0,
+     "speed": 7200.0
+    },
+    {
+     "id": "pet_026",
+     "name": "Chimpanzee",
+     "rarity": 2,
+     "prefab": "GameObject/Z4_Chimpanzee.prefab",
+     "icon": "Sprite/Z4_Chimpanzee.asset",
+     "income": 110.0,
+     "spawn": 33.98,
+     "cash": 1100.0,
+     "speed": 8100.0
+    },
+    {
+     "id": "pet_027",
+     "name": "Crocodile",
+     "rarity": 3,
+     "prefab": "GameObject/Z4_Crocodile.prefab",
+     "icon": "Sprite/Z4_Crocodile.asset",
+     "income": 420.0,
+     "spawn": 22.65,
+     "cash": 4200.0,
+     "speed": 9000.0
+    },
+    {
+     "id": "pet_028",
+     "name": "Gorilla",
+     "rarity": 4,
+     "prefab": "GameObject/Z4_Gorilla.prefab",
+     "icon": "Sprite/Z4_Gorilla.asset",
+     "income": 4800.0,
+     "spawn": 3.4,
+     "cash": 48000.0,
+     "speed": 9900.0
+    },
+    {
+     "id": "pet_029",
+     "name": "Orangutini Ananassini",
+     "rarity": 4,
+     "prefab": "GameObject/Z4_OrangutiniAnanassini.prefab",
+     "icon": "Sprite/Z4_OrangutiniAnanassini.asset",
+     "income": 5500.0,
+     "spawn": 3.4,
+     "cash": 55000.0,
+     "speed": 10800.0
+    },
+    {
+     "id": "pet_030",
+     "name": "Spider Ver 2",
+     "rarity": 5,
+     "prefab": "GameObject/Z4_Spider_ver2.prefab",
+     "icon": "Sprite/Z4_Spider_ver2.asset",
+     "income": 22000.0,
+     "spawn": 1.13,
+     "cash": 220000.0,
+     "speed": 12600.0
+    },
+    {
+     "id": "pet_031",
+     "name": "Tiger",
+     "rarity": 5,
+     "prefab": "GameObject/Z4_Tiger.prefab",
+     "icon": "Sprite/Z4_Tiger.asset",
+     "income": 28000.0,
+     "spawn": 1.13,
+     "cash": 280000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_032",
+     "name": "Leviathan",
+     "rarity": 7,
+     "prefab": "GameObject/Z4_Leviathan.prefab",
+     "icon": "Sprite/Z4_Leviathan.asset",
+     "income": 3500000.0,
+     "spawn": 0.34,
+     "cash": 35000000.0,
+     "speed": 18000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 5.asset",
+   "index": "5",
+   "name": "Frosty Snow",
+   "speedReq": "170000",
+   "speed": "34",
+   "speedMax": "43",
+   "pets": [
+    {
+     "id": "pet_033",
+     "name": "Penguin",
+     "rarity": 2,
+     "prefab": "GameObject/Z5_Penguin.prefab",
+     "icon": "Sprite/Z5_Penguin.asset",
+     "income": 140.0,
+     "spawn": 53.57,
+     "cash": 1400.0,
+     "speed": 12800.0
+    },
+    {
+     "id": "pet_034",
+     "name": "Walrus",
+     "rarity": 3,
+     "prefab": "GameObject/Z5_Walrus.prefab",
+     "icon": "Sprite/Z5_Walrus.asset",
+     "income": 600.0,
+     "spawn": 35.71,
+     "cash": 6000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_035",
+     "name": "Polar Bear",
+     "rarity": 4,
+     "prefab": "GameObject/Z5_Polar_Bear.prefab",
+     "icon": "Sprite/Z5_Polar_Bear.asset",
+     "income": 7000.0,
+     "spawn": 5.36,
+     "cash": 70000.0,
+     "speed": 16000.0
+    },
+    {
+     "id": "pet_036",
+     "name": "Sabertooth Tiger",
+     "rarity": 5,
+     "prefab": "GameObject/Z5_SabertoothTiger.prefab",
+     "icon": "Sprite/Z5_SabertoothTiger.asset",
+     "income": 35000.0,
+     "spawn": 1.79,
+     "cash": 350000.0,
+     "speed": 17600.0
+    },
+    {
+     "id": "pet_037",
+     "name": "Mammoth",
+     "rarity": 5,
+     "prefab": "GameObject/Z5_Mammoth.prefab",
+     "icon": "Sprite/Z5_Mammoth.asset",
+     "income": 42000.0,
+     "spawn": 1.79,
+     "cash": 420000.0,
+     "speed": 19200.0
+    },
+    {
+     "id": "pet_038",
+     "name": "King Mammoth",
+     "rarity": 8,
+     "prefab": "GameObject/Z5_KingMammoth.prefab",
+     "icon": "Sprite/Z5_KingMammoth.asset",
+     "income": 400000.0,
+     "spawn": 0.89,
+     "cash": 4000000.0,
+     "speed": 22400.0
+    },
+    {
+     "id": "pet_039",
+     "name": "Yeti",
+     "rarity": 7,
+     "prefab": "GameObject/Z5_Yeti.prefab",
+     "icon": "Sprite/Z5_Yeti.asset",
+     "income": 5000000.0,
+     "spawn": 0.54,
+     "cash": 50000000.0,
+     "speed": 25600.0
+    },
+    {
+     "id": "pet_040",
+     "name": "Ice Dragon",
+     "rarity": 9,
+     "prefab": "GameObject/Z5_IceDragon.prefab",
+     "icon": "Sprite/Z5_IceDragon.asset",
+     "income": 65000000.0,
+     "spawn": 0.36,
+     "cash": 650000000.0,
+     "speed": 32000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 6.asset",
+   "index": "6",
+   "name": "Lava Ridge",
+   "speedReq": "700000",
+   "speed": "41",
+   "speedMax": "50",
+   "pets": [
+    {
+     "id": "pet_041",
+     "name": "Lava Gecko",
+     "rarity": 2,
+     "prefab": "GameObject/Z6_LavaGecko.prefab",
+     "icon": "Sprite/Z6_LavaGecko.asset",
+     "income": 180.0,
+     "spawn": 51.99,
+     "cash": 1800.0,
+     "speed": 24000.0
+    },
+    {
+     "id": "pet_042",
+     "name": "Lava Frog",
+     "rarity": 3,
+     "prefab": "GameObject/Z6_LavaFrog_Rig.prefab",
+     "icon": "Sprite/Z6_LavaFrog_Rig.asset",
+     "income": 850.0,
+     "spawn": 34.66,
+     "cash": 8500.0,
+     "speed": 27000.0
+    },
+    {
+     "id": "pet_043",
+     "name": "Flaming Bull",
+     "rarity": 4,
+     "prefab": "GameObject/Z6_FlamingBull.prefab",
+     "icon": "Sprite/Z6_FlamingBull.asset",
+     "income": 9500.0,
+     "spawn": 5.2,
+     "cash": 95000.0,
+     "speed": 30000.0
+    },
+    {
+     "id": "pet_044",
+     "name": "Lava Iguana",
+     "rarity": 4,
+     "prefab": "GameObject/Z6_Lavalguana_Idle.prefab",
+     "icon": "Sprite/Z6_Lavalguana_Idle.asset",
+     "income": 11000.0,
+     "spawn": 5.2,
+     "cash": 110000.0,
+     "speed": 36000.0
+    },
+    {
+     "id": "pet_045",
+     "name": "Chillin Chilli",
+     "rarity": 5,
+     "prefab": "GameObject/Z6_ChillinChilli.prefab",
+     "icon": "Sprite/Z6_ChillinChilli.asset",
+     "income": 55000.0,
+     "spawn": 1.73,
+     "cash": 550000.0,
+     "speed": 33000.0
+    },
+    {
+     "id": "pet_046",
+     "name": "Cerberus",
+     "rarity": 7,
+     "prefab": "GameObject/Z6_Cerberus.prefab",
+     "icon": "Sprite/Z6_Cerberus.asset",
+     "income": 8000000.0,
+     "spawn": 0.52,
+     "cash": 80000000.0,
+     "speed": 42000.0
+    },
+    {
+     "id": "pet_047",
+     "name": "Phoenix",
+     "rarity": 9,
+     "prefab": "GameObject/Z6_Phoenix.prefab",
+     "icon": "Sprite/Z6_Phoenix.asset",
+     "income": 85000000.0,
+     "spawn": 0.35,
+     "cash": 850000000.0,
+     "speed": 48000.0
+    },
+    {
+     "id": "pet_048",
+     "name": "Lava Dragon",
+     "rarity": 9,
+     "prefab": "GameObject/Z6_LavaDragon.prefab",
+     "icon": "Sprite/Z6_LavaDragon.asset",
+     "income": 100000000.0,
+     "spawn": 0.35,
+     "cash": 1000000000.0,
+     "speed": 60000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 7.asset",
+   "index": "7",
+   "name": "Coral Reef",
+   "speedReq": "2500000",
+   "speed": "48",
+   "speedMax": "60",
+   "pets": [
+    {
+     "id": "pet_049",
+     "name": "Parrotfish",
+     "rarity": 2,
+     "prefab": "GameObject/Z7_Pet_Parrotfish.prefab",
+     "icon": "Sprite/Z7_Parrotfish.asset",
+     "income": 220.0,
+     "spawn": 54.05,
+     "cash": 2200.0,
+     "speed": 72000.0
+    },
+    {
+     "id": "pet_050",
+     "name": "Swordfish",
+     "rarity": 3,
+     "prefab": "GameObject/Z7_Swordfish.prefab",
+     "icon": "Sprite/Z7_Swordfish.asset",
+     "income": 1100.0,
+     "spawn": 36.04,
+     "cash": 11000.0,
+     "speed": 81000.0
+    },
+    {
+     "id": "pet_051",
+     "name": "Shark",
+     "rarity": 4,
+     "prefab": "GameObject/Z7_Shark.prefab",
+     "icon": "Sprite/Z7_Shark.asset",
+     "income": 15000.0,
+     "spawn": 5.41,
+     "cash": 150000.0,
+     "speed": 90000.0
+    },
+    {
+     "id": "pet_052",
+     "name": "Orca",
+     "rarity": 5,
+     "prefab": "GameObject/Z7_Orca.prefab",
+     "icon": "Sprite/Z7_Orca.asset",
+     "income": 80000.0,
+     "spawn": 1.8,
+     "cash": 800000.0,
+     "speed": 99000.0
+    },
+    {
+     "id": "pet_053",
+     "name": "Whale Shark",
+     "rarity": 8,
+     "prefab": "GameObject/Z7_WhaleShark.prefab",
+     "icon": "Sprite/Z7_WhaleShark.asset",
+     "income": 700000.0,
+     "spawn": 0.9,
+     "cash": 7000000.0,
+     "speed": 108000.0
+    },
+    {
+     "id": "pet_054",
+     "name": "Beluga Whale",
+     "rarity": 8,
+     "prefab": "GameObject/Z7_BelugaWhale.prefab",
+     "icon": "Sprite/Z7_BelugaWhale.asset",
+     "income": 850000.0,
+     "spawn": 0.9,
+     "cash": 8500000.0,
+     "speed": 126000.0
+    },
+    {
+     "id": "pet_055",
+     "name": "Kraken",
+     "rarity": 7,
+     "prefab": "GameObject/Z7_Kraken.prefab",
+     "icon": "Sprite/Z7_Kraken.asset",
+     "income": 15000000.0,
+     "spawn": 0.54,
+     "cash": 150000000.0,
+     "speed": 144000.0
+    },
+    {
+     "id": "pet_056",
+     "name": "El Maia",
+     "rarity": 9,
+     "prefab": "GameObject/Z7_ElMaia.prefab",
+     "icon": "Sprite/Z7_ElMaia.asset",
+     "income": 130000000.0,
+     "spawn": 0.36,
+     "cash": 1300000000.0,
+     "speed": 180000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 8.asset",
+   "index": "8",
+   "name": "Prehistory",
+   "speedReq": "18000000",
+   "speed": "55",
+   "speedMax": "66",
+   "pets": [
+    {
+     "id": "pet_057",
+     "name": "Dodo",
+     "rarity": 2,
+     "prefab": "GameObject/Z8_Dodo.prefab",
+     "icon": "Sprite/Z8_Dodo.asset",
+     "income": 280.0,
+     "spawn": 83.8,
+     "cash": 2800.0,
+     "speed": 240000.0
+    },
+    {
+     "id": "pet_058",
+     "name": "Pterodactyl",
+     "rarity": 4,
+     "prefab": "GameObject/Z8_Pterodactyl.prefab",
+     "icon": "Sprite/Z8_Pterodactyl.asset",
+     "income": 22000.0,
+     "spawn": 8.38,
+     "cash": 220000.0,
+     "speed": 270000.0
+    },
+    {
+     "id": "pet_059",
+     "name": "Triceratops",
+     "rarity": 5,
+     "prefab": "GameObject/Z8_Triceratops.prefab",
+     "icon": "Sprite/Z8_Triceratops.asset",
+     "income": 120000.0,
+     "spawn": 2.79,
+     "cash": 1200000.0,
+     "speed": 330000.0
+    },
+    {
+     "id": "pet_060",
+     "name": "Ankylosaurus",
+     "rarity": 8,
+     "prefab": "GameObject/Z8_Ankylosaurus.prefab",
+     "icon": "Sprite/Z8_Ankylosaurus.asset",
+     "income": 1200000.0,
+     "spawn": 1.4,
+     "cash": 12000000.0,
+     "speed": 360000.0
+    },
+    {
+     "id": "pet_061",
+     "name": "Tralaledon",
+     "rarity": 8,
+     "prefab": "GameObject/Z8_Tralaledon.prefab",
+     "icon": "Sprite/Z8_Tralaledon.asset",
+     "income": 1500000.0,
+     "spawn": 1.4,
+     "cash": 15000000.0,
+     "speed": 300000.0
+    },
+    {
+     "id": "pet_062",
+     "name": "Mosasaurus",
+     "rarity": 7,
+     "prefab": "GameObject/Z8_Mosasaurus.prefab",
+     "icon": "Sprite/Z8_Mosasaurus.asset",
+     "income": 32000000.0,
+     "spawn": 0.84,
+     "cash": 320000000.0,
+     "speed": 480000.0
+    },
+    {
+     "id": "pet_063",
+     "name": "Bronto",
+     "rarity": 7,
+     "prefab": "GameObject/Z8_Bronto.prefab",
+     "icon": "Sprite/Z8_Bronto.asset",
+     "income": 25000000.0,
+     "spawn": 0.84,
+     "cash": 250000000.0,
+     "speed": 420000.0
+    },
+    {
+     "id": "pet_064",
+     "name": "T-Rex",
+     "rarity": 9,
+     "prefab": "GameObject/Z8_Trex.prefab",
+     "icon": "Sprite/Z8_Trex.asset",
+     "income": 180000000.0,
+     "spawn": 0.56,
+     "cash": 1800000000.0,
+     "speed": 600000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 9.asset",
+   "index": "9",
+   "name": "Starry Night",
+   "speedReq": "700000000",
+   "speed": "62",
+   "speedMax": "73",
+   "pets": [
+    {
+     "id": "pet_065",
+     "name": "Centipede",
+     "rarity": 3,
+     "prefab": "GameObject/Z9_Centapede.prefab",
+     "icon": "Sprite/Z9_Centapede.asset",
+     "income": 1500.0,
+     "spawn": 78.74,
+     "cash": 15000.0,
+     "speed": 960000.0
+    },
+    {
+     "id": "pet_066",
+     "name": "Cosmic Gecko",
+     "rarity": 4,
+     "prefab": "GameObject/Z9_CosmicGecko.prefab",
+     "icon": "Sprite/Z9_CosmicGecko.asset",
+     "income": 30000.0,
+     "spawn": 11.81,
+     "cash": 300000.0,
+     "speed": 1000000.0
+    },
+    {
+     "id": "pet_067",
+     "name": "La Vacca Saturno",
+     "rarity": 5,
+     "prefab": "GameObject/Z9_LaVaccaSaturnoSaturnita.prefab",
+     "icon": "Sprite/Z9_LaVaccaSaturnoSaturnita.asset",
+     "income": 180000.0,
+     "spawn": 3.94,
+     "cash": 1800000.0,
+     "speed": 1200000.0
+    },
+    {
+     "id": "pet_068",
+     "name": "Cosmic Gorilla",
+     "rarity": 8,
+     "prefab": "GameObject/Z9_CosmicGorilla.prefab",
+     "icon": "Sprite/Z9_CosmicGorilla.asset",
+     "income": 2200000.0,
+     "spawn": 1.97,
+     "cash": 22000000.0,
+     "speed": 1300000.0
+    },
+    {
+     "id": "pet_069",
+     "name": "Cosmic Dragon",
+     "rarity": 7,
+     "prefab": "GameObject/Z9_CosmicDragon.prefab",
+     "icon": "Sprite/Z9_CosmicDragon.asset",
+     "income": 60000000.0,
+     "spawn": 1.18,
+     "cash": 600000000.0,
+     "speed": 1400000.0
+    },
+    {
+     "id": "pet_070",
+     "name": "Cosmic Skeleton Boss",
+     "rarity": 7,
+     "prefab": "GameObject/Z9_CosmisSkeletonBoss.prefab",
+     "icon": "Sprite/Z9_CosmisSkeletonBoss.asset",
+     "income": 45000000.0,
+     "spawn": 1.18,
+     "cash": 450000000.0,
+     "speed": 1600000.0
+    },
+    {
+     "id": "pet_071",
+     "name": "Unicorn",
+     "rarity": 9,
+     "prefab": "GameObject/Z9_Unicorn.prefab",
+     "icon": "Sprite/Z9_Unicorn.asset",
+     "income": 250000000.0,
+     "spawn": 0.79,
+     "cash": 2500000000.0,
+     "speed": 1900000.0
+    },
+    {
+     "id": "pet_072",
+     "name": "Eternal Lunar Dragon",
+     "rarity": 6,
+     "prefab": "GameObject/Z9_EternalLunarDragon.prefab",
+     "icon": "Sprite/Z9_EternalLunarDragon.asset",
+     "income": 1000000000.0,
+     "spawn": 0.39,
+     "cash": 10000000000.0,
+     "speed": 2400000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 10.asset",
+   "index": "10",
+   "name": "Sakura Village",
+   "speedReq": "2500000000",
+   "speed": "69",
+   "speedMax": "83",
+   "pets": [
+    {
+     "id": "pet_073",
+     "name": "Koi",
+     "rarity": 3,
+     "prefab": "GameObject/Z10_Koi.prefab",
+     "icon": "Sprite/Z10_Koi.asset",
+     "income": 4000.0,
+     "spawn": 78.13,
+     "cash": 40000.0,
+     "speed": 2700000.0
+    },
+    {
+     "id": "pet_074",
+     "name": "Wolf",
+     "rarity": 4,
+     "prefab": "GameObject/Z10_Wolf.prefab",
+     "icon": "Sprite/Z10_Wolf.asset",
+     "income": 74000.0,
+     "spawn": 11.72,
+     "cash": 740000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_075",
+     "name": "Snake News",
+     "rarity": 5,
+     "prefab": "GameObject/Z10_Snake_News.prefab",
+     "icon": "Sprite/Z10_Snake_News.asset",
+     "income": 450000.0,
+     "spawn": 3.91,
+     "cash": 4500000.0,
+     "speed": 3400000.0
+    },
+    {
+     "id": "pet_076",
+     "name": "King Snake",
+     "rarity": 8,
+     "prefab": "GameObject/Z10_KingSnake.prefab",
+     "icon": "Sprite/Z10_KingSnake.asset",
+     "income": 12000000.0,
+     "spawn": 1.95,
+     "cash": 120000000.0,
+     "speed": 4100000.0
+    },
+    {
+     "id": "pet_077",
+     "name": "Crane",
+     "rarity": 8,
+     "prefab": "GameObject/Z10_Crane.prefab",
+     "icon": "Sprite/Z10_Crane.asset",
+     "income": 7500000.0,
+     "spawn": 1.95,
+     "cash": 75000000.0,
+     "speed": 3700000.0
+    },
+    {
+     "id": "pet_078",
+     "name": "Minotaur",
+     "rarity": 7,
+     "prefab": "GameObject/Z10_Minotaur.prefab",
+     "icon": "Sprite/Z10_Minotaur.asset",
+     "income": 145000000.0,
+     "spawn": 1.17,
+     "cash": 1450000000.0,
+     "speed": 4800000.0
+    },
+    {
+     "id": "pet_079",
+     "name": "Stag",
+     "rarity": 9,
+     "prefab": "GameObject/Z10_Stag.prefab",
+     "icon": "Sprite/Z10_Stag.asset",
+     "income": 600000000.0,
+     "spawn": 0.78,
+     "cash": 6000000000.0,
+     "speed": 5400000.0
+    },
+    {
+     "id": "pet_080",
+     "name": "Oni Tiger",
+     "rarity": 6,
+     "prefab": "GameObject/Z10_OniTiger.prefab",
+     "icon": "Sprite/Z10_OniTiger.asset",
+     "income": 1800000000.0,
+     "spawn": 0.39,
+     "cash": 18000000000.0,
+     "speed": 6800000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 11.asset",
+   "index": "11",
+   "name": "Sugar Kingdom",
+   "speedReq": "7000000000",
+   "speed": "76",
+   "speedMax": "95",
+   "pets": [
+    {
+     "id": "pet_081",
+     "name": "Red Panda",
+     "rarity": 4,
+     "prefab": "GameObject/Z11_RedPanda.prefab",
+     "icon": "Sprite/Z11_RedPanda.asset",
+     "income": 95000.0,
+     "spawn": 34.88,
+     "cash": 950000.0,
+     "speed": 2700000.0
+    },
+    {
+     "id": "pet_082",
+     "name": "Salamander",
+     "rarity": 4,
+     "prefab": "GameObject/Z11_Salamander.prefab",
+     "icon": "Sprite/Z11_Salamander.asset",
+     "income": 130000.0,
+     "spawn": 34.88,
+     "cash": 1300000.0,
+     "speed": 3700000.0
+    },
+    {
+     "id": "pet_083",
+     "name": "Crustacia",
+     "rarity": 5,
+     "prefab": "GameObject/Z11_Crustacia.prefab",
+     "icon": "Sprite/Z11_Crustacia.asset",
+     "income": 750000.0,
+     "spawn": 11.63,
+     "cash": 7500000.0,
+     "speed": 4800000.0
+    },
+    {
+     "id": "pet_084",
+     "name": "Mantaris",
+     "rarity": 8,
+     "prefab": "GameObject/Z11_Mantaris.prefab",
+     "icon": "Sprite/Z11_Mantaris.asset",
+     "income": 11000000.0,
+     "spawn": 5.81,
+     "cash": 110000000.0,
+     "speed": 3400000.0
+    },
+    {
+     "id": "pet_085",
+     "name": "Colossotrops",
+     "rarity": 8,
+     "prefab": "GameObject/Z11_Colossotrops.prefab",
+     "icon": "Sprite/Z11_Colossotrops.asset",
+     "income": 17500000.0,
+     "spawn": 5.81,
+     "cash": 175000000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_086",
+     "name": "Rhinotaur",
+     "rarity": 7,
+     "prefab": "GameObject/Z11_Rhinotaur.prefab",
+     "icon": "Sprite/Z11_Rhinotaur.asset",
+     "income": 215000000.0,
+     "spawn": 3.49,
+     "cash": 2150000000.0,
+     "speed": 4100000.0
+    },
+    {
+     "id": "pet_087",
+     "name": "Mutant Shark",
+     "rarity": 9,
+     "prefab": "GameObject/Z11_MutantShark.prefab",
+     "icon": "Sprite/Z11_MutantShark.asset",
+     "income": 880000000.0,
+     "spawn": 2.33,
+     "cash": 8800000000.0,
+     "speed": 5400000.0
+    },
+    {
+     "id": "pet_088",
+     "name": "Gorilla King",
+     "rarity": 6,
+     "prefab": "GameObject/Z11_GorillaKing.prefab",
+     "icon": "Sprite/Z11_GorillaKing.asset",
+     "income": 3000000000.0,
+     "spawn": 0.39,
+     "cash": 30000000000.0,
+     "speed": 6800000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 12.asset",
+   "index": "12",
+   "name": "Nether Citadel",
+   "speedReq": "20000000000",
+   "speed": "83",
+   "speedMax": "107",
+   "pets": [
+    {
+     "id": "pet_089",
+     "name": "Race Lizard",
+     "rarity": 4,
+     "prefab": "GameObject/Z12_RaceLizard.prefab",
+     "icon": "Sprite/Z12_RaceLizard.asset",
+     "income": 225000.0,
+     "spawn": 78.13,
+     "cash": 2250000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_090",
+     "name": "Fire Imp",
+     "rarity": 5,
+     "prefab": "GameObject/Z12_FireImp.prefab",
+     "icon": "Sprite/Z12_FireImp.asset",
+     "income": 1250000.0,
+     "spawn": 11.72,
+     "cash": 12500000.0,
+     "speed": 4000000.0
+    },
+    {
+     "id": "pet_091",
+     "name": "Flame Sprite",
+     "rarity": 8,
+     "prefab": "GameObject/Z12_FlameSprite.prefab",
+     "icon": "Sprite/Z12_FlameSprite.asset",
+     "income": 16000000.0,
+     "spawn": 3.91,
+     "cash": 160000000.0,
+     "speed": 8000000.0
+    },
+    {
+     "id": "pet_092",
+     "name": "Silver Toro",
+     "rarity": 8,
+     "prefab": "GameObject/Z12_SilverToro.prefab",
+     "icon": "Sprite/Z12_SilverToro.asset",
+     "income": 25000000.0,
+     "spawn": 1.95,
+     "cash": 250000000.0,
+     "speed": 20000000.0
+    },
+    {
+     "id": "pet_093",
+     "name": "Demon Hound",
+     "rarity": 7,
+     "prefab": "GameObject/Z12_DemonHound.prefab",
+     "icon": "Sprite/Z12_DemonHound.asset",
+     "income": 225000000.0,
+     "spawn": 1.95,
+     "cash": 2250000000.0,
+     "speed": 30000000.0
+    },
+    {
+     "id": "pet_094",
+     "name": "Crowdyn",
+     "rarity": 7,
+     "prefab": "GameObject/Z12_Crowdyn.prefab",
+     "icon": "Sprite/Z12_Crowdyn.asset",
+     "income": 350000000.0,
+     "spawn": 1.17,
+     "cash": 3500000000.0,
+     "speed": 90000000.0
+    },
+    {
+     "id": "pet_095",
+     "name": "Hell Mammoth",
+     "rarity": 9,
+     "prefab": "GameObject/Z12_HellMammoth.prefab",
+     "icon": "Sprite/Z12_HellMammoth.asset",
+     "income": 1300000000.0,
+     "spawn": 0.78,
+     "cash": 13000000000.0,
+     "speed": 200000000.0
+    },
+    {
+     "id": "pet_096",
+     "name": "Equinox",
+     "rarity": 6,
+     "prefab": "GameObject/Z12_Equinox.prefab",
+     "icon": "Sprite/Z12_Equinox.asset",
+     "income": 5000000000.0,
+     "spawn": 0.39,
+     "cash": 50000000000.0,
+     "speed": 600000000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 13.asset",
+   "index": "13",
+   "name": "Crystal Jungle",
+   "speedReq": "50000000000",
+   "speed": "90",
+   "speedMax": "130",
+   "pets": [
+    {
+     "id": "pet_097",
+     "name": "Prism Gecko",
+     "rarity": 4,
+     "prefab": "GameObject/Z13_PrismGecko.prefab",
+     "icon": "Sprite/Z13_PrismGecko.asset",
+     "income": 350000.0,
+     "spawn": 78.13,
+     "cash": 3500000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_098",
+     "name": "Bluejay",
+     "rarity": 5,
+     "prefab": "GameObject/Z13_Bluejay.prefab",
+     "icon": "Sprite/Z13_Bluejay.asset",
+     "income": 1200000.0,
+     "spawn": 11.72,
+     "cash": 12000000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_099",
+     "name": "Astral Jackalope",
+     "rarity": 5,
+     "prefab": "GameObject/Z13_AstralJackalope.prefab",
+     "icon": "Sprite/Z13_AstralJackalope.asset",
+     "income": 2500000.0,
+     "spawn": 3.91,
+     "cash": 25000000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_100",
+     "name": "Fox Tail",
+     "rarity": 8,
+     "prefab": "GameObject/Z13_FoxTail.prefab",
+     "icon": "Sprite/Z13_FoxTail.asset",
+     "income": 30000000.0,
+     "spawn": 1.95,
+     "cash": 300000000.0,
+     "speed": 16000000.0
+    },
+    {
+     "id": "pet_101",
+     "name": "Rhino Saurus",
+     "rarity": 8,
+     "prefab": "GameObject/Z13_RhinoSaurus.prefab",
+     "icon": "Sprite/Z13_RhinoSaurus.asset",
+     "income": 90000000.0,
+     "spawn": 1.95,
+     "cash": 900000000.0,
+     "speed": 16000000.0
+    },
+    {
+     "id": "pet_102",
+     "name": "Petal Beetle",
+     "rarity": 7,
+     "prefab": "GameObject/Z13_PetalBeetle.prefab",
+     "icon": "Sprite/Z13_PetalBeetle.asset",
+     "income": 750000000.0,
+     "spawn": 1.17,
+     "cash": 7500000000.0,
+     "speed": 32000000.0
+    },
+    {
+     "id": "pet_103",
+     "name": "Starry Fox",
+     "rarity": 9,
+     "prefab": "GameObject/Z13_StarryFox.prefab",
+     "icon": "Sprite/Z13_StarryFox.asset",
+     "income": 2000000000.0,
+     "spawn": 0.78,
+     "cash": 20000000000.0,
+     "speed": 120000000.0
+    },
+    {
+     "id": "pet_104",
+     "name": "Lion King",
+     "rarity": 6,
+     "prefab": "GameObject/Z13_LionKing.prefab",
+     "icon": "Sprite/Z13_LionKing.asset",
+     "income": 8000000000.0,
+     "spawn": 0.39,
+     "cash": 80000000000.0,
+     "speed": 160000000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig Event.asset",
+   "index": "100001",
+   "name": "Event",
+   "speedReq": "200000000000",
+   "speed": "0",
+   "speedMax": "10",
+   "pets": [
+    {
+     "id": "pet_081_event_0",
+     "name": "SacredMoth",
+     "rarity": 3,
+     "prefab": "GameObject/Pet_Event0_SacredMoth_Anim.prefab",
+     "icon": "Sprite/Event0_SacredMoth.asset",
+     "income": 300.0,
+     "spawn": 45.0,
+     "cash": 3000.0,
+     "speed": 800.0
+    },
+    {
+     "id": "pet_081_event_1",
+     "name": "Gemtrail",
+     "rarity": 4,
+     "prefab": "GameObject/Pet_Event1_Gemtrail_Anim.prefab",
+     "icon": "Sprite/Event1_Gemtrail.asset",
+     "income": 3000.0,
+     "spawn": 30.0,
+     "cash": 30000.0,
+     "speed": 1000.0
+    },
+    {
+     "id": "pet_081_event_2",
+     "name": "Spideron",
+     "rarity": 5,
+     "prefab": "GameObject/Pet_Event2_Spideron_Anim.prefab",
+     "icon": "Sprite/Event2_Spideron.asset",
+     "income": 26000.0,
+     "spawn": 16.0,
+     "cash": 260000.0,
+     "speed": 3000.0
+    },
+    {
+     "id": "pet_081_event_3",
+     "name": "RedDemon",
+     "rarity": 8,
+     "prefab": "GameObject/Pet_Event3_RedDemon_Anim.prefab",
+     "icon": "Sprite/Event3_RedDemon.asset",
+     "income": 300000.0,
+     "spawn": 5.5,
+     "cash": 3000000.0,
+     "speed": 5000.0
+    },
+    {
+     "id": "pet_081_event_4",
+     "name": "Gargoyle",
+     "rarity": 7,
+     "prefab": "GameObject/Pet_Event4_Gargoyle_Anim.prefab",
+     "icon": "Sprite/Event4_Gargoyle.asset",
+     "income": 27000000.0,
+     "spawn": 2.0,
+     "cash": 270000000.0,
+     "speed": 18000.0
+    },
+    {
+     "id": "pet_081_event_5",
+     "name": "DemonHouse",
+     "rarity": 9,
+     "prefab": "GameObject/Pet_Event5_DemonHouse_Anim.prefab",
+     "icon": "Sprite/Event5_DemonHouse.asset",
+     "income": 200000000.0,
+     "spawn": 1.0,
+     "cash": 2000000000.0,
+     "speed": 32000.0
+    },
+    {
+     "id": "pet_081_event_6",
+     "name": "WorldBurner",
+     "rarity": 6,
+     "prefab": "GameObject/Pet_Event6_WorldBurner_Anim.prefab",
+     "icon": "Sprite/Event6_WorldBurner.asset",
+     "income": 1000000000.0,
+     "spawn": 0.5,
+     "cash": 10000000000.0,
+     "speed": 50000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 1_0.asset",
+   "index": "1",
+   "name": "Green Hill",
+   "speedReq": "0",
+   "speed": "6",
+   "speedMax": "13",
+   "pets": [
+    {
+     "id": "pet_001",
+     "name": "Chicken",
+     "rarity": 0,
+     "prefab": "GameObject/Pet 1_0.prefab",
+     "icon": "Sprite/Z1_Chicken_0.asset",
+     "income": 1.0,
+     "spawn": 20.58,
+     "cash": 10.0,
+     "speed": 420.0
+    },
+    {
+     "id": "pet_002",
+     "name": "Dog",
+     "rarity": 0,
+     "prefab": "GameObject/Z1_Dog_0.prefab",
+     "icon": "Sprite/Z1_Dog_0.asset",
+     "income": 2.0,
+     "spawn": 20.58,
+     "cash": 20.0,
+     "speed": 460.0
+    },
+    {
+     "id": "pet_003",
+     "name": "Bird",
+     "rarity": 1,
+     "prefab": "GameObject/Z1_Bird_0.prefab",
+     "icon": "Sprite/Z1_Bird_0.asset",
+     "income": 8.0,
+     "spawn": 16.46,
+     "cash": 80.0,
+     "speed": 500.0
+    },
+    {
+     "id": "pet_004",
+     "name": "Owl",
+     "rarity": 2,
+     "prefab": "GameObject/Z1_Owl_0.prefab",
+     "icon": "Sprite/Z1_Owl_0.asset",
+     "income": 35.0,
+     "spawn": 12.35,
+     "cash": 350.0,
+     "speed": 560.0
+    },
+    {
+     "id": "pet_005",
+     "name": "Raccoon",
+     "rarity": 2,
+     "prefab": "GameObject/Z1_Raccon_0.prefab",
+     "icon": "Sprite/Z1_Raccon_0.asset",
+     "income": 45.0,
+     "spawn": 12.35,
+     "cash": 450.0,
+     "speed": 620.0
+    },
+    {
+     "id": "pet_006",
+     "name": "Fox",
+     "rarity": 3,
+     "prefab": "GameObject/Z1_Fox_0.prefab",
+     "icon": "Sprite/Z1_Fox_0.asset",
+     "income": 180.0,
+     "spawn": 8.23,
+     "cash": 1800.0,
+     "speed": 720.0
+    },
+    {
+     "id": "pet_007",
+     "name": "Bear",
+     "rarity": 3,
+     "prefab": "GameObject/Z1_Bear_0.prefab",
+     "icon": "Sprite/Z1_Bear_0.asset",
+     "income": 240.0,
+     "spawn": 8.23,
+     "cash": 2400.0,
+     "speed": 820.0
+    },
+    {
+     "id": "pet_008",
+     "name": "Brr Brr Patapim",
+     "rarity": 4,
+     "prefab": "GameObject/Z1_Brbrpatabim_0.prefab",
+     "icon": "Sprite/Z1_Brbrpatabim_0.asset",
+     "income": 1800.0,
+     "spawn": 1.23,
+     "cash": 18000.0,
+     "speed": 1000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 2_0.asset",
+   "index": "2",
+   "name": "Ancient Forest",
+   "speedReq": "900",
+   "speed": "13",
+   "speedMax": "20",
+   "pets": [
+    {
+     "id": "pet_009",
+     "name": "Frog",
+     "rarity": 0,
+     "prefab": "GameObject/Z2_Frog_0.prefab",
+     "icon": "Sprite/Z2_Frog_0.asset",
+     "income": 3.0,
+     "spawn": 23.42,
+     "cash": 30.0,
+     "speed": 2000.0
+    },
+    {
+     "id": "pet_010",
+     "name": "Duckling",
+     "rarity": 0,
+     "prefab": "GameObject/Z2_Duckling_0.prefab",
+     "icon": "Sprite/Z2_Duckling_0.asset",
+     "income": 4.0,
+     "spawn": 23.42,
+     "cash": 40.0,
+     "speed": 2200.0
+    },
+    {
+     "id": "pet_011",
+     "name": "Catfish",
+     "rarity": 1,
+     "prefab": "GameObject/Z2_Catfish_0.prefab",
+     "icon": "Sprite/Z2_Catfish_0.asset",
+     "income": 12.0,
+     "spawn": 18.74,
+     "cash": 120.0,
+     "speed": 2500.0
+    },
+    {
+     "id": "pet_012",
+     "name": "Turtle",
+     "rarity": 2,
+     "prefab": "GameObject/Z2_Turtle_0.prefab",
+     "icon": "Sprite/Z2_Turtle_0.asset",
+     "income": 60.0,
+     "spawn": 14.05,
+     "cash": 600.0,
+     "speed": 2700.0
+    },
+    {
+     "id": "pet_013",
+     "name": "Trulimero Trulicina",
+     "rarity": 3,
+     "prefab": "GameObject/Z2_TrulimeroTrulicina_0.prefab",
+     "icon": "Sprite/Z2_TrulimeroTrulicina_0.asset",
+     "income": 260.0,
+     "spawn": 9.37,
+     "cash": 2600.0,
+     "speed": 3000.0
+    },
+    {
+     "id": "pet_014",
+     "name": "Swan",
+     "rarity": 3,
+     "prefab": "GameObject/Z2_Swan_0.prefab",
+     "icon": "Sprite/Z2_Swan_0.asset",
+     "income": 320.0,
+     "spawn": 9.37,
+     "cash": 3200.0,
+     "speed": 3500.0
+    },
+    {
+     "id": "pet_015",
+     "name": "Axolotl",
+     "rarity": 4,
+     "prefab": "GameObject/Z2_Axolotl_Rig_0.prefab",
+     "icon": "Sprite/Z2_Axolotl_Rig_0.asset",
+     "income": 2800.0,
+     "spawn": 1.41,
+     "cash": 28000.0,
+     "speed": 4000.0
+    },
+    {
+     "id": "pet_016",
+     "name": "Hawk",
+     "rarity": 8,
+     "prefab": "GameObject/Z2_Hawk_0.prefab",
+     "icon": "Sprite/Z2_Hawk_0.asset",
+     "income": 220000.0,
+     "spawn": 0.23,
+     "cash": 2200000.0,
+     "speed": 5000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 3_0.asset",
+   "index": "3",
+   "name": "Sandy Dunes",
+   "speedReq": "10000",
+   "speed": "20",
+   "speedMax": "27",
+   "pets": [
+    {
+     "id": "pet_017",
+     "name": "Jerboa",
+     "rarity": 0,
+     "prefab": "GameObject/Z3_JerBoa_0.prefab",
+     "icon": "Sprite/Z3_JerBoa_0.asset",
+     "income": 6.0,
+     "spawn": 34.36,
+     "cash": 60.0,
+     "speed": 7200.0
+    },
+    {
+     "id": "pet_018",
+     "name": "Fennec Fox",
+     "rarity": 1,
+     "prefab": "GameObject/Z3_FennecFox_0.prefab",
+     "icon": "Sprite/Z3_FennecFox_0.asset",
+     "income": 18.0,
+     "spawn": 27.49,
+     "cash": 180.0,
+     "speed": 8100.0
+    },
+    {
+     "id": "pet_019",
+     "name": "Camel",
+     "rarity": 2,
+     "prefab": "GameObject/Z3_Camel_0.prefab",
+     "icon": "Sprite/Z3_Camel_0.asset",
+     "income": 75.0,
+     "spawn": 20.62,
+     "cash": 750.0,
+     "speed": 9000.0
+    },
+    {
+     "id": "pet_020",
+     "name": "Tob Tob",
+     "rarity": 3,
+     "prefab": "GameObject/Z3_TobTob_0.prefab",
+     "icon": "Sprite/Z3_TobTob_0.asset",
+     "income": 325.0,
+     "spawn": 13.75,
+     "cash": 3250.0,
+     "speed": 9900.0
+    },
+    {
+     "id": "pet_021",
+     "name": "Snake",
+     "rarity": 4,
+     "prefab": "GameObject/Z3_Snake_0.prefab",
+     "icon": "Sprite/Z3_Snake_0.asset",
+     "income": 3600.0,
+     "spawn": 2.06,
+     "cash": 36000.0,
+     "speed": 10800.0
+    },
+    {
+     "id": "pet_022",
+     "name": "Scorpion",
+     "rarity": 5,
+     "prefab": "GameObject/Z3_Scorpion_0.prefab",
+     "icon": "Sprite/Z3_Scorpion_0.asset",
+     "income": 16000.0,
+     "spawn": 0.69,
+     "cash": 160000.0,
+     "speed": 12600.0
+    },
+    {
+     "id": "pet_023",
+     "name": "Spider",
+     "rarity": 5,
+     "prefab": "GameObject/Z3_Spider_0.prefab",
+     "icon": "Sprite/Z3_Spider_0.asset",
+     "income": 18500.0,
+     "spawn": 0.69,
+     "cash": 185000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_024",
+     "name": "Spinex",
+     "rarity": 8,
+     "prefab": "GameObject/Z3_Spinex_0.prefab",
+     "icon": "Sprite/Z3_Spinex_0.asset",
+     "income": 280000.0,
+     "spawn": 0.34,
+     "cash": 2800000.0,
+     "speed": 18000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 4_0.asset",
+   "index": "4",
+   "name": "Jungle Forest",
+   "speedReq": "40000",
+   "speed": "27",
+   "speedMax": "34",
+   "pets": [
+    {
+     "id": "pet_025",
+     "name": "Toucan",
+     "rarity": 2,
+     "prefab": "GameObject/Z4_Toucan_0.prefab",
+     "icon": "Sprite/Z4_Toucan_0.asset",
+     "income": 90.0,
+     "spawn": 33.98,
+     "cash": 900.0,
+     "speed": 7200.0
+    },
+    {
+     "id": "pet_026",
+     "name": "Chimpanzee",
+     "rarity": 2,
+     "prefab": "GameObject/Z4_Chimpanzee_0.prefab",
+     "icon": "Sprite/Z4_Chimpanzee_0.asset",
+     "income": 110.0,
+     "spawn": 33.98,
+     "cash": 1100.0,
+     "speed": 8100.0
+    },
+    {
+     "id": "pet_027",
+     "name": "Crocodile",
+     "rarity": 3,
+     "prefab": "GameObject/Z4_Crocodile_0.prefab",
+     "icon": "Sprite/Z4_Crocodile_0.asset",
+     "income": 420.0,
+     "spawn": 22.65,
+     "cash": 4200.0,
+     "speed": 9000.0
+    },
+    {
+     "id": "pet_028",
+     "name": "Gorilla",
+     "rarity": 4,
+     "prefab": "GameObject/Z4_Gorilla_0.prefab",
+     "icon": "Sprite/Z4_Gorilla_0.asset",
+     "income": 4800.0,
+     "spawn": 3.4,
+     "cash": 48000.0,
+     "speed": 9900.0
+    },
+    {
+     "id": "pet_029",
+     "name": "Orangutini Ananassini",
+     "rarity": 4,
+     "prefab": "GameObject/Z4_OrangutiniAnanassini_0.prefab",
+     "icon": "Sprite/Z4_OrangutiniAnanassini_0.asset",
+     "income": 5500.0,
+     "spawn": 3.4,
+     "cash": 55000.0,
+     "speed": 10800.0
+    },
+    {
+     "id": "pet_030",
+     "name": "Spider Ver 2",
+     "rarity": 5,
+     "prefab": "GameObject/Z4_Spider_ver2_0.prefab",
+     "icon": "Sprite/Z4_Spider_ver2_0.asset",
+     "income": 22000.0,
+     "spawn": 1.13,
+     "cash": 220000.0,
+     "speed": 12600.0
+    },
+    {
+     "id": "pet_031",
+     "name": "Tiger",
+     "rarity": 5,
+     "prefab": "GameObject/Z4_Tiger_0.prefab",
+     "icon": "Sprite/Z4_Tiger_0.asset",
+     "income": 28000.0,
+     "spawn": 1.13,
+     "cash": 280000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_032",
+     "name": "Leviathan",
+     "rarity": 7,
+     "prefab": "GameObject/Z4_Leviathan_0.prefab",
+     "icon": "Sprite/Z4_Leviathan_0.asset",
+     "income": 3500000.0,
+     "spawn": 0.34,
+     "cash": 35000000.0,
+     "speed": 18000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 5_0.asset",
+   "index": "5",
+   "name": "Frosty Snow",
+   "speedReq": "170000",
+   "speed": "34",
+   "speedMax": "43",
+   "pets": [
+    {
+     "id": "pet_033",
+     "name": "Penguin",
+     "rarity": 2,
+     "prefab": "GameObject/Z5_Penguin_0.prefab",
+     "icon": "Sprite/Z5_Penguin_0.asset",
+     "income": 140.0,
+     "spawn": 53.57,
+     "cash": 1400.0,
+     "speed": 12800.0
+    },
+    {
+     "id": "pet_034",
+     "name": "Walrus",
+     "rarity": 3,
+     "prefab": "GameObject/Z5_Walrus_0.prefab",
+     "icon": "Sprite/Z5_Walrus_0.asset",
+     "income": 600.0,
+     "spawn": 35.71,
+     "cash": 6000.0,
+     "speed": 14400.0
+    },
+    {
+     "id": "pet_035",
+     "name": "Polar Bear",
+     "rarity": 4,
+     "prefab": "GameObject/Z5_Polar_Bear_0.prefab",
+     "icon": "Sprite/Z5_Polar_Bear_0.asset",
+     "income": 7000.0,
+     "spawn": 5.36,
+     "cash": 70000.0,
+     "speed": 16000.0
+    },
+    {
+     "id": "pet_036",
+     "name": "Sabertooth Tiger",
+     "rarity": 5,
+     "prefab": "GameObject/Z5_SabertoothTiger_0.prefab",
+     "icon": "Sprite/Z5_SabertoothTiger_0.asset",
+     "income": 35000.0,
+     "spawn": 1.79,
+     "cash": 350000.0,
+     "speed": 17600.0
+    },
+    {
+     "id": "pet_037",
+     "name": "Mammoth",
+     "rarity": 5,
+     "prefab": "GameObject/Z5_Mammoth_0.prefab",
+     "icon": "Sprite/Z5_Mammoth_0.asset",
+     "income": 42000.0,
+     "spawn": 1.79,
+     "cash": 420000.0,
+     "speed": 19200.0
+    },
+    {
+     "id": "pet_038",
+     "name": "King Mammoth",
+     "rarity": 8,
+     "prefab": "GameObject/Z5_KingMammoth_0.prefab",
+     "icon": "Sprite/Z5_KingMammoth_0.asset",
+     "income": 400000.0,
+     "spawn": 0.89,
+     "cash": 4000000.0,
+     "speed": 22400.0
+    },
+    {
+     "id": "pet_039",
+     "name": "Yeti",
+     "rarity": 7,
+     "prefab": "GameObject/Z5_Yeti_0.prefab",
+     "icon": "Sprite/Z5_Yeti_0.asset",
+     "income": 5000000.0,
+     "spawn": 0.54,
+     "cash": 50000000.0,
+     "speed": 25600.0
+    },
+    {
+     "id": "pet_040",
+     "name": "Ice Dragon",
+     "rarity": 9,
+     "prefab": "GameObject/Z5_IceDragon_0.prefab",
+     "icon": "Sprite/Z5_IceDragon_0.asset",
+     "income": 65000000.0,
+     "spawn": 0.36,
+     "cash": 650000000.0,
+     "speed": 32000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 6_0.asset",
+   "index": "6",
+   "name": "Lava Ridge",
+   "speedReq": "700000",
+   "speed": "41",
+   "speedMax": "50",
+   "pets": [
+    {
+     "id": "pet_041",
+     "name": "Lava Gecko",
+     "rarity": 2,
+     "prefab": "GameObject/Z6_LavaGecko_0.prefab",
+     "icon": "Sprite/Z6_LavaGecko_0.asset",
+     "income": 180.0,
+     "spawn": 51.99,
+     "cash": 1800.0,
+     "speed": 24000.0
+    },
+    {
+     "id": "pet_042",
+     "name": "Lava Frog",
+     "rarity": 3,
+     "prefab": "GameObject/Z6_LavaFrog_Rig_0.prefab",
+     "icon": "Sprite/Z6_LavaFrog_Rig_0.asset",
+     "income": 850.0,
+     "spawn": 34.66,
+     "cash": 8500.0,
+     "speed": 27000.0
+    },
+    {
+     "id": "pet_043",
+     "name": "Flaming Bull",
+     "rarity": 4,
+     "prefab": "GameObject/Z6_FlamingBull_0.prefab",
+     "icon": "Sprite/Z6_FlamingBull_0.asset",
+     "income": 9500.0,
+     "spawn": 5.2,
+     "cash": 95000.0,
+     "speed": 30000.0
+    },
+    {
+     "id": "pet_044",
+     "name": "Lava Iguana",
+     "rarity": 4,
+     "prefab": "GameObject/Z6_Lavalguana_Idle_0.prefab",
+     "icon": "Sprite/Z6_Lavalguana_Idle_0.asset",
+     "income": 11000.0,
+     "spawn": 5.2,
+     "cash": 110000.0,
+     "speed": 36000.0
+    },
+    {
+     "id": "pet_045",
+     "name": "Chillin Chilli",
+     "rarity": 5,
+     "prefab": "GameObject/Z6_ChillinChilli_0.prefab",
+     "icon": "Sprite/Z6_ChillinChilli_0.asset",
+     "income": 55000.0,
+     "spawn": 1.73,
+     "cash": 550000.0,
+     "speed": 33000.0
+    },
+    {
+     "id": "pet_046",
+     "name": "Cerberus",
+     "rarity": 7,
+     "prefab": "GameObject/Z6_Cerberus_0.prefab",
+     "icon": "Sprite/Z6_Cerberus_0.asset",
+     "income": 8000000.0,
+     "spawn": 0.52,
+     "cash": 80000000.0,
+     "speed": 42000.0
+    },
+    {
+     "id": "pet_047",
+     "name": "Phoenix",
+     "rarity": 9,
+     "prefab": "GameObject/Z6_Phoenix_0.prefab",
+     "icon": "Sprite/Z6_Phoenix_0.asset",
+     "income": 85000000.0,
+     "spawn": 0.35,
+     "cash": 850000000.0,
+     "speed": 48000.0
+    },
+    {
+     "id": "pet_048",
+     "name": "Lava Dragon",
+     "rarity": 9,
+     "prefab": "GameObject/Z6_LavaDragon_0.prefab",
+     "icon": "Sprite/Z6_LavaDragon_0.asset",
+     "income": 100000000.0,
+     "spawn": 0.35,
+     "cash": 1000000000.0,
+     "speed": 60000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 7_0.asset",
+   "index": "7",
+   "name": "Coral Reef",
+   "speedReq": "2500000",
+   "speed": "48",
+   "speedMax": "60",
+   "pets": [
+    {
+     "id": "pet_049",
+     "name": "Parrotfish",
+     "rarity": 2,
+     "prefab": "GameObject/Z7_Pet_Parrotfish_0.prefab",
+     "icon": "Sprite/Z7_Parrotfish_0.asset",
+     "income": 220.0,
+     "spawn": 54.05,
+     "cash": 2200.0,
+     "speed": 72000.0
+    },
+    {
+     "id": "pet_050",
+     "name": "Swordfish",
+     "rarity": 3,
+     "prefab": "GameObject/Z7_Swordfish_0.prefab",
+     "icon": "Sprite/Z7_Swordfish_0.asset",
+     "income": 1100.0,
+     "spawn": 36.04,
+     "cash": 11000.0,
+     "speed": 81000.0
+    },
+    {
+     "id": "pet_051",
+     "name": "Shark",
+     "rarity": 4,
+     "prefab": "GameObject/Z7_Shark_0.prefab",
+     "icon": "Sprite/Z7_Shark_0.asset",
+     "income": 15000.0,
+     "spawn": 5.41,
+     "cash": 150000.0,
+     "speed": 90000.0
+    },
+    {
+     "id": "pet_052",
+     "name": "Orca",
+     "rarity": 5,
+     "prefab": "GameObject/Z7_Orca_0.prefab",
+     "icon": "Sprite/Z7_Orca_0.asset",
+     "income": 80000.0,
+     "spawn": 1.8,
+     "cash": 800000.0,
+     "speed": 99000.0
+    },
+    {
+     "id": "pet_053",
+     "name": "Whale Shark",
+     "rarity": 8,
+     "prefab": "GameObject/Z7_WhaleShark_0.prefab",
+     "icon": "Sprite/Z7_WhaleShark_0.asset",
+     "income": 700000.0,
+     "spawn": 0.9,
+     "cash": 7000000.0,
+     "speed": 108000.0
+    },
+    {
+     "id": "pet_054",
+     "name": "Beluga Whale",
+     "rarity": 8,
+     "prefab": "GameObject/Z7_BelugaWhale_0.prefab",
+     "icon": "Sprite/Z7_BelugaWhale_0.asset",
+     "income": 850000.0,
+     "spawn": 0.9,
+     "cash": 8500000.0,
+     "speed": 126000.0
+    },
+    {
+     "id": "pet_055",
+     "name": "Kraken",
+     "rarity": 7,
+     "prefab": "GameObject/Z7_Kraken_0.prefab",
+     "icon": "Sprite/Z7_Kraken_0.asset",
+     "income": 15000000.0,
+     "spawn": 0.54,
+     "cash": 150000000.0,
+     "speed": 144000.0
+    },
+    {
+     "id": "pet_056",
+     "name": "El Maia",
+     "rarity": 9,
+     "prefab": "GameObject/Z7_ElMaia_0.prefab",
+     "icon": "Sprite/Z7_ElMaia_0.asset",
+     "income": 130000000.0,
+     "spawn": 0.36,
+     "cash": 1300000000.0,
+     "speed": 180000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 8_0.asset",
+   "index": "8",
+   "name": "Prehistory",
+   "speedReq": "18000000",
+   "speed": "55",
+   "speedMax": "66",
+   "pets": [
+    {
+     "id": "pet_057",
+     "name": "Dodo",
+     "rarity": 2,
+     "prefab": "GameObject/Z8_Dodo_0.prefab",
+     "icon": "Sprite/Z8_Dodo_0.asset",
+     "income": 280.0,
+     "spawn": 83.8,
+     "cash": 2800.0,
+     "speed": 240000.0
+    },
+    {
+     "id": "pet_058",
+     "name": "Pterodactyl",
+     "rarity": 4,
+     "prefab": "GameObject/Z8_Pterodactyl_0.prefab",
+     "icon": "Sprite/Z8_Pterodactyl_0.asset",
+     "income": 22000.0,
+     "spawn": 8.38,
+     "cash": 220000.0,
+     "speed": 270000.0
+    },
+    {
+     "id": "pet_059",
+     "name": "Triceratops",
+     "rarity": 5,
+     "prefab": "GameObject/Z8_Triceratops_0.prefab",
+     "icon": "Sprite/Z8_Triceratops_0.asset",
+     "income": 120000.0,
+     "spawn": 2.79,
+     "cash": 1200000.0,
+     "speed": 330000.0
+    },
+    {
+     "id": "pet_060",
+     "name": "Ankylosaurus",
+     "rarity": 8,
+     "prefab": "GameObject/Z8_Ankylosaurus_0.prefab",
+     "icon": "Sprite/Z8_Ankylosaurus_0.asset",
+     "income": 1200000.0,
+     "spawn": 1.4,
+     "cash": 12000000.0,
+     "speed": 360000.0
+    },
+    {
+     "id": "pet_061",
+     "name": "Tralaledon",
+     "rarity": 8,
+     "prefab": "GameObject/Z8_Tralaledon_0.prefab",
+     "icon": "Sprite/Z8_Tralaledon_0.asset",
+     "income": 1500000.0,
+     "spawn": 1.4,
+     "cash": 15000000.0,
+     "speed": 300000.0
+    },
+    {
+     "id": "pet_062",
+     "name": "Mosasaurus",
+     "rarity": 7,
+     "prefab": "GameObject/Z8_Mosasaurus_0.prefab",
+     "icon": "Sprite/Z8_Mosasaurus_0.asset",
+     "income": 32000000.0,
+     "spawn": 0.84,
+     "cash": 320000000.0,
+     "speed": 480000.0
+    },
+    {
+     "id": "pet_063",
+     "name": "Bronto",
+     "rarity": 7,
+     "prefab": "GameObject/Z8_Bronto_0.prefab",
+     "icon": "Sprite/Z8_Bronto_0.asset",
+     "income": 25000000.0,
+     "spawn": 0.84,
+     "cash": 250000000.0,
+     "speed": 420000.0
+    },
+    {
+     "id": "pet_064",
+     "name": "T-Rex",
+     "rarity": 9,
+     "prefab": "GameObject/Z8_Trex_0.prefab",
+     "icon": "Sprite/Z8_Trex_0.asset",
+     "income": 180000000.0,
+     "spawn": 0.56,
+     "cash": 1800000000.0,
+     "speed": 600000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 9_0.asset",
+   "index": "9",
+   "name": "Starry Night",
+   "speedReq": "700000000",
+   "speed": "62",
+   "speedMax": "73",
+   "pets": [
+    {
+     "id": "pet_065",
+     "name": "Centipede",
+     "rarity": 3,
+     "prefab": "GameObject/Z9_Centapede_0.prefab",
+     "icon": "Sprite/Z9_Centapede_0.asset",
+     "income": 1500.0,
+     "spawn": 78.74,
+     "cash": 15000.0,
+     "speed": 960000.0
+    },
+    {
+     "id": "pet_066",
+     "name": "Cosmic Gecko",
+     "rarity": 4,
+     "prefab": "GameObject/Z9_CosmicGecko_0.prefab",
+     "icon": "Sprite/Z9_CosmicGecko_0.asset",
+     "income": 30000.0,
+     "spawn": 11.81,
+     "cash": 300000.0,
+     "speed": 1000000.0
+    },
+    {
+     "id": "pet_067",
+     "name": "La Vacca Saturno",
+     "rarity": 5,
+     "prefab": "GameObject/Z9_LaVaccaSaturnoSaturnita_0.prefab",
+     "icon": "Sprite/Z9_LaVaccaSaturnoSaturnita_0.asset",
+     "income": 180000.0,
+     "spawn": 3.94,
+     "cash": 1800000.0,
+     "speed": 1200000.0
+    },
+    {
+     "id": "pet_068",
+     "name": "Cosmic Gorilla",
+     "rarity": 8,
+     "prefab": "GameObject/Z9_CosmicGorilla_0.prefab",
+     "icon": "Sprite/Z9_CosmicGorilla_0.asset",
+     "income": 2200000.0,
+     "spawn": 1.97,
+     "cash": 22000000.0,
+     "speed": 1300000.0
+    },
+    {
+     "id": "pet_069",
+     "name": "Cosmic Dragon",
+     "rarity": 7,
+     "prefab": "GameObject/Z9_CosmicDragon_0.prefab",
+     "icon": "Sprite/Z9_CosmicDragon_0.asset",
+     "income": 60000000.0,
+     "spawn": 1.18,
+     "cash": 600000000.0,
+     "speed": 1400000.0
+    },
+    {
+     "id": "pet_070",
+     "name": "Cosmic Skeleton Boss",
+     "rarity": 7,
+     "prefab": "GameObject/Z9_CosmisSkeletonBoss_0.prefab",
+     "icon": "Sprite/Z9_CosmisSkeletonBoss_0.asset",
+     "income": 45000000.0,
+     "spawn": 1.18,
+     "cash": 450000000.0,
+     "speed": 1600000.0
+    },
+    {
+     "id": "pet_071",
+     "name": "Unicorn",
+     "rarity": 9,
+     "prefab": "GameObject/Z9_Unicorn_0.prefab",
+     "icon": "Sprite/Z9_Unicorn_0.asset",
+     "income": 250000000.0,
+     "spawn": 0.79,
+     "cash": 2500000000.0,
+     "speed": 1900000.0
+    },
+    {
+     "id": "pet_072",
+     "name": "Eternal Lunar Dragon",
+     "rarity": 6,
+     "prefab": "GameObject/Z9_EternalLunarDragon_0.prefab",
+     "icon": "Sprite/Z9_EternalLunarDragon_0.asset",
+     "income": 1000000000.0,
+     "spawn": 0.39,
+     "cash": 10000000000.0,
+     "speed": 2400000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 10_0.asset",
+   "index": "10",
+   "name": "Sakura Village",
+   "speedReq": "2500000000",
+   "speed": "69",
+   "speedMax": "83",
+   "pets": [
+    {
+     "id": "pet_073",
+     "name": "Koi",
+     "rarity": 3,
+     "prefab": "GameObject/Z10_Koi_0.prefab",
+     "icon": "Sprite/Z10_Koi_0.asset",
+     "income": 4000.0,
+     "spawn": 78.13,
+     "cash": 40000.0,
+     "speed": 2700000.0
+    },
+    {
+     "id": "pet_074",
+     "name": "Wolf",
+     "rarity": 4,
+     "prefab": "GameObject/Z10_Wolf_0.prefab",
+     "icon": "Sprite/Z10_Wolf_0.asset",
+     "income": 74000.0,
+     "spawn": 11.72,
+     "cash": 740000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_075",
+     "name": "Snake News",
+     "rarity": 5,
+     "prefab": "GameObject/Z10_Snake_News_0.prefab",
+     "icon": "Sprite/Z10_Snake_News_0.asset",
+     "income": 450000.0,
+     "spawn": 3.91,
+     "cash": 4500000.0,
+     "speed": 3400000.0
+    },
+    {
+     "id": "pet_076",
+     "name": "King Snake",
+     "rarity": 8,
+     "prefab": "GameObject/Z10_KingSnake_0.prefab",
+     "icon": "Sprite/Z10_KingSnake_0.asset",
+     "income": 12000000.0,
+     "spawn": 1.95,
+     "cash": 120000000.0,
+     "speed": 4100000.0
+    },
+    {
+     "id": "pet_077",
+     "name": "Crane",
+     "rarity": 8,
+     "prefab": "GameObject/Z10_Crane_0.prefab",
+     "icon": "Sprite/Z10_Crane_0.asset",
+     "income": 7500000.0,
+     "spawn": 1.95,
+     "cash": 75000000.0,
+     "speed": 3700000.0
+    },
+    {
+     "id": "pet_078",
+     "name": "Minotaur",
+     "rarity": 7,
+     "prefab": "GameObject/Z10_Minotaur_0.prefab",
+     "icon": "Sprite/Z10_Minotaur_0.asset",
+     "income": 145000000.0,
+     "spawn": 1.17,
+     "cash": 1450000000.0,
+     "speed": 4800000.0
+    },
+    {
+     "id": "pet_079",
+     "name": "Stag",
+     "rarity": 9,
+     "prefab": "GameObject/Z10_Stag_0.prefab",
+     "icon": "Sprite/Z10_Stag_0.asset",
+     "income": 600000000.0,
+     "spawn": 0.78,
+     "cash": 6000000000.0,
+     "speed": 5400000.0
+    },
+    {
+     "id": "pet_080",
+     "name": "Oni Tiger",
+     "rarity": 6,
+     "prefab": "GameObject/Z10_OniTiger_0.prefab",
+     "icon": "Sprite/Z10_OniTiger_0.asset",
+     "income": 1800000000.0,
+     "spawn": 0.39,
+     "cash": 18000000000.0,
+     "speed": 6800000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 11_0.asset",
+   "index": "11",
+   "name": "Sugar Kingdom",
+   "speedReq": "7000000000",
+   "speed": "76",
+   "speedMax": "95",
+   "pets": [
+    {
+     "id": "pet_081",
+     "name": "Red Panda",
+     "rarity": 4,
+     "prefab": "GameObject/Z11_RedPanda_0.prefab",
+     "icon": "Sprite/Z11_RedPanda_0.asset",
+     "income": 95000.0,
+     "spawn": 34.88,
+     "cash": 950000.0,
+     "speed": 2700000.0
+    },
+    {
+     "id": "pet_082",
+     "name": "Salamander",
+     "rarity": 4,
+     "prefab": "GameObject/Z11_Salamander_0.prefab",
+     "icon": "Sprite/Z11_Salamander_0.asset",
+     "income": 130000.0,
+     "spawn": 34.88,
+     "cash": 1300000.0,
+     "speed": 3700000.0
+    },
+    {
+     "id": "pet_083",
+     "name": "Crustacia",
+     "rarity": 5,
+     "prefab": "GameObject/Z11_Crustacia_0.prefab",
+     "icon": "Sprite/Z11_Crustacia_0.asset",
+     "income": 750000.0,
+     "spawn": 11.63,
+     "cash": 7500000.0,
+     "speed": 4800000.0
+    },
+    {
+     "id": "pet_084",
+     "name": "Mantaris",
+     "rarity": 8,
+     "prefab": "GameObject/Z11_Mantaris_0.prefab",
+     "icon": "Sprite/Z11_Mantaris_0.asset",
+     "income": 11000000.0,
+     "spawn": 5.81,
+     "cash": 110000000.0,
+     "speed": 3400000.0
+    },
+    {
+     "id": "pet_085",
+     "name": "Colossotrops",
+     "rarity": 8,
+     "prefab": "GameObject/Z11_Colossotrops_0.prefab",
+     "icon": "Sprite/Z11_Colossotrops_0.asset",
+     "income": 17500000.0,
+     "spawn": 5.81,
+     "cash": 175000000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_086",
+     "name": "Rhinotaur",
+     "rarity": 7,
+     "prefab": "GameObject/Z11_Rhinotaur_0.prefab",
+     "icon": "Sprite/Z11_Rhinotaur_0.asset",
+     "income": 215000000.0,
+     "spawn": 3.49,
+     "cash": 2150000000.0,
+     "speed": 4100000.0
+    },
+    {
+     "id": "pet_087",
+     "name": "Mutant Shark",
+     "rarity": 9,
+     "prefab": "GameObject/Z11_MutantShark_0.prefab",
+     "icon": "Sprite/Z11_MutantShark_0.asset",
+     "income": 880000000.0,
+     "spawn": 2.33,
+     "cash": 8800000000.0,
+     "speed": 5400000.0
+    },
+    {
+     "id": "pet_088",
+     "name": "Gorilla King",
+     "rarity": 6,
+     "prefab": "GameObject/Z11_GorillaKing_0.prefab",
+     "icon": "Sprite/Z11_GorillaKing_0.asset",
+     "income": 3000000000.0,
+     "spawn": 0.39,
+     "cash": 30000000000.0,
+     "speed": 6800000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 12_0.asset",
+   "index": "12",
+   "name": "Nether Citadel",
+   "speedReq": "20000000000",
+   "speed": "83",
+   "speedMax": "107",
+   "pets": [
+    {
+     "id": "pet_089",
+     "name": "Race Lizard",
+     "rarity": 4,
+     "prefab": "GameObject/Z12_RaceLizard_0.prefab",
+     "icon": "Sprite/Z12_RaceLizard_0.asset",
+     "income": 225000.0,
+     "spawn": 78.13,
+     "cash": 2250000.0,
+     "speed": 3000000.0
+    },
+    {
+     "id": "pet_090",
+     "name": "Fire Imp",
+     "rarity": 5,
+     "prefab": "GameObject/Z12_FireImp_0.prefab",
+     "icon": "Sprite/Z12_FireImp_0.asset",
+     "income": 1250000.0,
+     "spawn": 11.72,
+     "cash": 12500000.0,
+     "speed": 4000000.0
+    },
+    {
+     "id": "pet_091",
+     "name": "Flame Sprite",
+     "rarity": 8,
+     "prefab": "GameObject/Z12_FlameSprite_0.prefab",
+     "icon": "Sprite/Z12_FlameSprite_0.asset",
+     "income": 16000000.0,
+     "spawn": 3.91,
+     "cash": 160000000.0,
+     "speed": 8000000.0
+    },
+    {
+     "id": "pet_092",
+     "name": "Silver Toro",
+     "rarity": 8,
+     "prefab": "GameObject/Z12_SilverToro_0.prefab",
+     "icon": "Sprite/Z12_SilverToro_0.asset",
+     "income": 25000000.0,
+     "spawn": 1.95,
+     "cash": 250000000.0,
+     "speed": 20000000.0
+    },
+    {
+     "id": "pet_093",
+     "name": "Demon Hound",
+     "rarity": 7,
+     "prefab": "GameObject/Z12_DemonHound_0.prefab",
+     "icon": "Sprite/Z12_DemonHound_0.asset",
+     "income": 225000000.0,
+     "spawn": 1.95,
+     "cash": 2250000000.0,
+     "speed": 30000000.0
+    },
+    {
+     "id": "pet_094",
+     "name": "Crowdyn",
+     "rarity": 7,
+     "prefab": "GameObject/Z12_Crowdyn_0.prefab",
+     "icon": "Sprite/Z12_Crowdyn_0.asset",
+     "income": 350000000.0,
+     "spawn": 1.17,
+     "cash": 3500000000.0,
+     "speed": 90000000.0
+    },
+    {
+     "id": "pet_095",
+     "name": "Hell Mammoth",
+     "rarity": 9,
+     "prefab": "GameObject/Z12_HellMammoth_0.prefab",
+     "icon": "Sprite/Z12_HellMammoth_0.asset",
+     "income": 1300000000.0,
+     "spawn": 0.78,
+     "cash": 13000000000.0,
+     "speed": 200000000.0
+    },
+    {
+     "id": "pet_096",
+     "name": "Equinox",
+     "rarity": 6,
+     "prefab": "GameObject/Z12_Equinox_0.prefab",
+     "icon": "Sprite/Z12_Equinox_0.asset",
+     "income": 5000000000.0,
+     "spawn": 0.39,
+     "cash": 50000000000.0,
+     "speed": 600000000.0
+    }
+   ]
+  },
+  {
+   "file": "ZoneConfig 13_0.asset",
+   "index": "13",
+   "name": "Crystal Jungle",
+   "speedReq": "50000000000",
+   "speed": "90",
+   "speedMax": "130",
+   "pets": [
+    {
+     "id": "pet_097",
+     "name": "Prism Gecko",
+     "rarity": 4,
+     "prefab": "GameObject/Z13_PrismGecko_0.prefab",
+     "icon": "Sprite/Z13_PrismGecko_0.asset",
+     "income": 350000.0,
+     "spawn": 78.13,
+     "cash": 3500000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_098",
+     "name": "Bluejay",
+     "rarity": 5,
+     "prefab": "GameObject/Z13_Bluejay_0.prefab",
+     "icon": "Sprite/Z13_Bluejay_0.asset",
+     "income": 1200000.0,
+     "spawn": 11.72,
+     "cash": 12000000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_099",
+     "name": "Astral Jackalope",
+     "rarity": 5,
+     "prefab": "GameObject/Z13_AstralJackalope_0.prefab",
+     "icon": "Sprite/Z13_AstralJackalope_0.asset",
+     "income": 2500000.0,
+     "spawn": 3.91,
+     "cash": 25000000.0,
+     "speed": 6000000.0
+    },
+    {
+     "id": "pet_100",
+     "name": "Fox Tail",
+     "rarity": 8,
+     "prefab": "GameObject/Z13_FoxTail_0.prefab",
+     "icon": "Sprite/Z13_FoxTail_0.asset",
+     "income": 30000000.0,
+     "spawn": 1.95,
+     "cash": 300000000.0,
+     "speed": 16000000.0
+    },
+    {
+     "id": "pet_101",
+     "name": "Rhino Saurus",
+     "rarity": 8,
+     "prefab": "GameObject/Z13_RhinoSaurus_0.prefab",
+     "icon": "Sprite/Z13_RhinoSaurus_0.asset",
+     "income": 90000000.0,
+     "spawn": 1.95,
+     "cash": 900000000.0,
+     "speed": 16000000.0
+    },
+    {
+     "id": "pet_102",
+     "name": "Petal Beetle",
+     "rarity": 7,
+     "prefab": "GameObject/Z13_PetalBeetle_0.prefab",
+     "icon": "Sprite/Z13_PetalBeetle_0.asset",
+     "income": 750000000.0,
+     "spawn": 1.17,
+     "cash": 7500000000.0,
+     "speed": 32000000.0
+    },
+    {
+     "id": "pet_103",
+     "name": "Starry Fox",
+     "rarity": 9,
+     "prefab": "GameObject/Z13_StarryFox_0.prefab",
+     "icon": "Sprite/Z13_StarryFox_0.asset",
+     "income": 2000000000.0,
+     "spawn": 0.78,
+     "cash": 20000000000.0,
+     "speed": 120000000.0
+    },
+    {
+     "id": "pet_104",
+     "name": "Lion King",
+     "rarity": 6,
+     "prefab": "GameObject/Z13_LionKing_0.prefab",
+     "icon": "Sprite/Z13_LionKing_0.asset",
+     "income": 8000000000.0,
+     "spawn": 0.39,
+     "cash": 80000000000.0,
+     "speed": 160000000.0
+    }
+   ]
+  }
+ ],
+ "extra": []
+}

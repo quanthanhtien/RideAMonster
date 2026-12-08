@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fad0ce70a8b3b91438ad705df3a0a102, type: 3}
+  m_Name: E_SakuraOni
+  m_EditorClassIdentifier: Assembly-CSharp::RideADino.DinosaurConfigSO
+  dinosaurId: m_monster_cherryblossom
+  displayName: Sakura Oni
+  rarity: 9
+  zoneIndex: 99
+  requiredStamina: 200
+  baseIncomePerSecond: 30390
+  captureTime: 4.9
+  runSpeed: 37.75
+  spawnWeight: 10
+  isEvent: 1
+  sellValue: 1823400
+  prefab: {fileID: 8120153869903527127, guid: fd6d275bb7607f2418695f7a85740248, type: 3}
+  icon: {fileID: 21300000, guid: a216e6ba26dad4b40bb6739422fc0494, type: 3}
+  roar: {fileID: 8300000, guid: d49b71255a00ac54687f4529db0412dc, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelLength: 20.71025
+  description: 'Event pet: appears rarely anywhere on the track.'

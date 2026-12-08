@@ -1,0 +1,1148 @@
+{
+  "schema": "cmg.resolved.v6",
+  "id": "purple_antler_brute",
+  "name": "Purple Antler Brute",
+  "version": "6.0",
+  "stage": "blockout",
+  "generator_version": "6.0.0",
+  "geometry_mode": "strict_cube",
+  "seed": 42,
+  "H_m": 0.8,
+  "body_plan": "hunched_brawler",
+  "input_hash": "051692ba109ef3a0",
+  "palette": {
+    "shadow": "#411699",
+    "base": "#6926CE",
+    "light": "#9245EB",
+    "highlight": "#B85AF3",
+    "cyan": "#27BCEB",
+    "cyan_shadow": "#168CCB",
+    "cyan_tip": "#82E6FA",
+    "yellow": "#FFDA26",
+    "eye": "#FFDA26",
+    "mouth": "#21102F",
+    "teeth": "#FFF8E8"
+  },
+  "emission": {
+    "eye": 0.18
+  },
+  "root": "Monster_Root",
+  "grounding_offset_m": 0.032,
+  "landmarks": {
+    "pelvis": [
+      0.0,
+      0.704,
+      0.88
+    ],
+    "chest": [
+      0.0,
+      0.04,
+      1.424
+    ],
+    "neck": [
+      0.0,
+      -0.32,
+      1.648
+    ],
+    "head": [
+      0.0,
+      -0.592,
+      1.728
+    ],
+    "jaw": [
+      0.0,
+      -0.76,
+      1.408
+    ],
+    "shoulder_L": [
+      0.96,
+      0.064,
+      1.568
+    ],
+    "elbow_L": [
+      1.312,
+      0.16,
+      0.976
+    ],
+    "wrist_L": [
+      1.504,
+      -0.288,
+      0.48
+    ],
+    "hip_L": [
+      0.528,
+      0.72,
+      0.832
+    ],
+    "knee_L": [
+      0.592,
+      0.624,
+      0.48
+    ],
+    "ankle_L": [
+      0.608,
+      0.912,
+      0.208
+    ],
+    "tail_base": [
+      0.0,
+      1.072,
+      0.832
+    ],
+    "tail_tip": [
+      0.0,
+      1.64,
+      0.672
+    ],
+    "shoulder_R": [
+      -0.96,
+      0.064,
+      1.568
+    ],
+    "elbow_R": [
+      -1.312,
+      0.16,
+      0.976
+    ],
+    "wrist_R": [
+      -1.504,
+      -0.288,
+      0.48
+    ],
+    "hip_R": [
+      -0.528,
+      0.72,
+      0.832
+    ],
+    "knee_R": [
+      -0.592,
+      0.624,
+      0.48
+    ],
+    "ankle_R": [
+      -0.608,
+      0.912,
+      0.208
+    ]
+  },
+  "pivots": [
+    {
+      "name": "Pivot_Pelvis",
+      "parent": "Monster_Root",
+      "position": [
+        0.0,
+        0.704,
+        0.88
+      ],
+      "landmark": "pelvis"
+    },
+    {
+      "name": "Pivot_Spine",
+      "parent": "Pivot_Pelvis",
+      "position": [
+        0.0,
+        0.372,
+        1.152
+      ],
+      "landmark": "pelvis+chest"
+    },
+    {
+      "name": "Pivot_Chest",
+      "parent": "Pivot_Spine",
+      "position": [
+        0.0,
+        0.04,
+        1.424
+      ],
+      "landmark": "chest"
+    },
+    {
+      "name": "Pivot_Neck",
+      "parent": "Pivot_Chest",
+      "position": [
+        0.0,
+        -0.32,
+        1.648
+      ],
+      "landmark": "neck"
+    },
+    {
+      "name": "Pivot_Head",
+      "parent": "Pivot_Neck",
+      "position": [
+        0.0,
+        -0.592,
+        1.728
+      ],
+      "landmark": "head"
+    },
+    {
+      "name": "Pivot_Jaw",
+      "parent": "Pivot_Head",
+      "position": [
+        0.0,
+        -0.76,
+        1.408
+      ],
+      "landmark": "jaw"
+    },
+    {
+      "name": "Pivot_Shoulder_L",
+      "parent": "Pivot_Chest",
+      "position": [
+        0.96,
+        0.064,
+        1.568
+      ],
+      "landmark": "shoulder_L"
+    },
+    {
+      "name": "Pivot_Elbow_L",
+      "parent": "Pivot_Shoulder_L",
+      "position": [
+        1.312,
+        0.16,
+        0.976
+      ],
+      "landmark": "elbow_L"
+    },
+    {
+      "name": "Pivot_Wrist_L",
+      "parent": "Pivot_Elbow_L",
+      "position": [
+        1.504,
+        -0.288,
+        0.48
+      ],
+      "landmark": "wrist_L"
+    },
+    {
+      "name": "Pivot_Shoulder_R",
+      "parent": "Pivot_Chest",
+      "position": [
+        -0.96,
+        0.064,
+        1.568
+      ],
+      "landmark": "shoulder_R"
+    },
+    {
+      "name": "Pivot_Elbow_R",
+      "parent": "Pivot_Shoulder_R",
+      "position": [
+        -1.312,
+        0.16,
+        0.976
+      ],
+      "landmark": "elbow_R"
+    },
+    {
+      "name": "Pivot_Wrist_R",
+      "parent": "Pivot_Elbow_R",
+      "position": [
+        -1.504,
+        -0.288,
+        0.48
+      ],
+      "landmark": "wrist_R"
+    },
+    {
+      "name": "Pivot_Hip_L",
+      "parent": "Pivot_Pelvis",
+      "position": [
+        0.528,
+        0.72,
+        0.832
+      ],
+      "landmark": "hip_L"
+    },
+    {
+      "name": "Pivot_Knee_L",
+      "parent": "Pivot_Hip_L",
+      "position": [
+        0.592,
+        0.624,
+        0.48
+      ],
+      "landmark": "knee_L"
+    },
+    {
+      "name": "Pivot_Ankle_L",
+      "parent": "Pivot_Knee_L",
+      "position": [
+        0.608,
+        0.912,
+        0.208
+      ],
+      "landmark": "ankle_L"
+    },
+    {
+      "name": "Pivot_Hip_R",
+      "parent": "Pivot_Pelvis",
+      "position": [
+        -0.528,
+        0.72,
+        0.832
+      ],
+      "landmark": "hip_R"
+    },
+    {
+      "name": "Pivot_Knee_R",
+      "parent": "Pivot_Hip_R",
+      "position": [
+        -0.592,
+        0.624,
+        0.48
+      ],
+      "landmark": "knee_R"
+    },
+    {
+      "name": "Pivot_Ankle_R",
+      "parent": "Pivot_Knee_R",
+      "position": [
+        -0.608,
+        0.912,
+        0.208
+      ],
+      "landmark": "ankle_R"
+    },
+    {
+      "name": "Pivot_Tail",
+      "parent": "Pivot_Pelvis",
+      "position": [
+        0.0,
+        1.072,
+        0.832
+      ],
+      "landmark": "tail_base"
+    }
+  ],
+  "parts": [
+    {
+      "id": "Pelvis",
+      "role": "pelvis",
+      "owner": "Pivot_Pelvis",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.704
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.88
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        1.0,
+        0.76,
+        0.336
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": []
+    },
+    {
+      "id": "Abdomen",
+      "role": "abdomen",
+      "owner": "Pivot_Spine",
+      "matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.633745,
+          -0.773542,
+          0.31224
+        ],
+        [
+          0.0,
+          0.773542,
+          0.633745,
+          1.20096
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.92,
+        0.736,
+        0.903879
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Pelvis"
+      ]
+    },
+    {
+      "id": "Chest",
+      "role": "chest",
+      "owner": "Pivot_Chest",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.633745,
+          -0.773542,
+          0.04
+        ],
+        [
+          0.0,
+          0.773542,
+          0.633745,
+          1.424
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        1.28,
+        0.92,
+        0.76
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Abdomen"
+      ]
+    },
+    {
+      "id": "Head_Cranium",
+      "role": "cranium",
+      "owner": "Pivot_Head",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.592
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.728
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.8,
+        0.68,
+        0.704
+      ],
+      "material": "base",
+      "source_module": "brute_face_v6",
+      "adjacency": []
+    },
+    {
+      "id": "Forearm_L",
+      "role": "forearm",
+      "owner": "Pivot_Elbow_L",
+      "matrix": [
+        [
+          0.961129,
+          0.0,
+          0.276099,
+          1.408
+        ],
+        [
+          0.185066,
+          -0.742103,
+          -0.644232,
+          -0.064
+        ],
+        [
+          0.204894,
+          0.670286,
+          -0.713256,
+          0.728
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.84,
+        0.8,
+        0.855402
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "UpperArm_L"
+      ]
+    },
+    {
+      "id": "Forearm_R",
+      "role": "forearm",
+      "owner": "Pivot_Elbow_R",
+      "matrix": [
+        [
+          0.961129,
+          0.0,
+          -0.276099,
+          -1.408
+        ],
+        [
+          -0.185066,
+          -0.742103,
+          -0.644232,
+          -0.064
+        ],
+        [
+          -0.204894,
+          0.670286,
+          -0.713256,
+          0.728
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.84,
+        0.8,
+        0.855402
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "UpperArm_R"
+      ],
+      "mirror_of": "Forearm_L"
+    },
+    {
+      "id": "Shoulder_L",
+      "role": "shoulder",
+      "owner": "Pivot_Shoulder_L",
+      "matrix": [
+        [
+          0.978148,
+          0.0,
+          -0.207912,
+          0.96
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.064
+        ],
+        [
+          0.207912,
+          0.0,
+          0.978148,
+          1.632
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.72,
+        0.72,
+        0.8
+      ],
+      "material": "light",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Chest"
+      ]
+    },
+    {
+      "id": "Shoulder_R",
+      "role": "shoulder",
+      "owner": "Pivot_Shoulder_R",
+      "matrix": [
+        [
+          0.978148,
+          0.0,
+          0.207912,
+          -0.96
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.064
+        ],
+        [
+          -0.207912,
+          0.0,
+          0.978148,
+          1.632
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.72,
+        0.72,
+        0.8
+      ],
+      "material": "light",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Chest"
+      ],
+      "mirror_of": "Shoulder_L"
+    },
+    {
+      "id": "UpperArm_L",
+      "role": "upper_arm",
+      "owner": "Pivot_Shoulder_L",
+      "matrix": [
+        [
+          0.862427,
+          -0.0,
+          0.506182,
+          1.136
+        ],
+        [
+          -0.081025,
+          -0.987105,
+          0.13805,
+          0.112
+        ],
+        [
+          0.499655,
+          -0.160071,
+          -0.851306,
+          1.272
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.656,
+        0.64,
+        0.935402
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Shoulder_L"
+      ]
+    },
+    {
+      "id": "UpperArm_R",
+      "role": "upper_arm",
+      "owner": "Pivot_Shoulder_R",
+      "matrix": [
+        [
+          0.862427,
+          0.0,
+          -0.506182,
+          -1.136
+        ],
+        [
+          0.081025,
+          -0.987105,
+          0.13805,
+          0.112
+        ],
+        [
+          -0.499655,
+          -0.160071,
+          -0.851306,
+          1.272
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.656,
+        0.64,
+        0.935402
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Shoulder_R"
+      ],
+      "mirror_of": "UpperArm_L"
+    },
+    {
+      "id": "Fist_L",
+      "role": "fist",
+      "owner": "Pivot_Wrist_L",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.504
+        ],
+        [
+          0.0,
+          0.990268,
+          0.139173,
+          -0.288
+        ],
+        [
+          0.0,
+          -0.139173,
+          0.990268,
+          0.32
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.8,
+        0.68,
+        0.48
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Forearm_L"
+      ]
+    },
+    {
+      "id": "Fist_R",
+      "role": "fist",
+      "owner": "Pivot_Wrist_R",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.504
+        ],
+        [
+          0.0,
+          0.990268,
+          0.139173,
+          -0.288
+        ],
+        [
+          0.0,
+          -0.139173,
+          0.990268,
+          0.32
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.8,
+        0.68,
+        0.48
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Forearm_R"
+      ],
+      "mirror_of": "Fist_L"
+    },
+    {
+      "id": "Thigh_L",
+      "role": "thigh",
+      "owner": "Pivot_Hip_L",
+      "matrix": [
+        [
+          0.984962,
+          -0.0,
+          0.172774,
+          0.56
+        ],
+        [
+          0.04546,
+          -0.964764,
+          -0.259161,
+          0.672
+        ],
+        [
+          0.166686,
+          0.263117,
+          -0.950255,
+          0.656
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.496,
+        0.544,
+        0.530427
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Pelvis"
+      ]
+    },
+    {
+      "id": "Thigh_R",
+      "role": "thigh",
+      "owner": "Pivot_Hip_R",
+      "matrix": [
+        [
+          0.984962,
+          0.0,
+          -0.172774,
+          -0.56
+        ],
+        [
+          -0.04546,
+          -0.964764,
+          -0.259161,
+          0.672
+        ],
+        [
+          -0.166686,
+          0.263117,
+          -0.950255,
+          0.656
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.496,
+        0.544,
+        0.530427
+      ],
+      "material": "base",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Pelvis"
+      ],
+      "mirror_of": "Thigh_L"
+    },
+    {
+      "id": "Shin_L",
+      "role": "shin",
+      "owner": "Pivot_Knee_L",
+      "matrix": [
+        [
+          0.999185,
+          0.0,
+          0.040357,
+          0.6
+        ],
+        [
+          -0.02934,
+          -0.686624,
+          0.726421,
+          0.768
+        ],
+        [
+          0.02771,
+          -0.727013,
+          -0.686064,
+          0.344
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.448,
+        0.48,
+        0.444464
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Thigh_L"
+      ]
+    },
+    {
+      "id": "Shin_R",
+      "role": "shin",
+      "owner": "Pivot_Knee_R",
+      "matrix": [
+        [
+          0.999185,
+          0.0,
+          -0.040357,
+          -0.6
+        ],
+        [
+          0.02934,
+          -0.686624,
+          0.726421,
+          0.768
+        ],
+        [
+          -0.02771,
+          -0.727013,
+          -0.686064,
+          0.344
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.448,
+        0.48,
+        0.444464
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Thigh_R"
+      ],
+      "mirror_of": "Shin_L"
+    },
+    {
+      "id": "Foot_L",
+      "role": "foot",
+      "owner": "Pivot_Ankle_L",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.608
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.792
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.096
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.512,
+        0.688,
+        0.192
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Shin_L"
+      ]
+    },
+    {
+      "id": "Foot_R",
+      "role": "foot",
+      "owner": "Pivot_Ankle_R",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.608
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.792
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.096
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.512,
+        0.688,
+        0.192
+      ],
+      "material": "shadow",
+      "source_module": "brawler_v6",
+      "adjacency": [
+        "Shin_R"
+      ],
+      "mirror_of": "Foot_L"
+    },
+    {
+      "id": "Antler_Proxy_L",
+      "role": "antler_proxy",
+      "owner": "Pivot_Head",
+      "matrix": [
+        [
+          0.699625,
+          0.0,
+          0.71451,
+          0.772
+        ],
+        [
+          -0.333254,
+          0.884569,
+          0.326312,
+          -0.248
+        ],
+        [
+          -0.632033,
+          -0.466409,
+          0.618867,
+          2.488
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.208,
+        0.208,
+        1.629954
+      ],
+      "material": "cyan",
+      "source_module": "wide_branch_v6",
+      "adjacency": [
+        "Head_Cranium"
+      ]
+    },
+    {
+      "id": "Antler_Proxy_R",
+      "role": "antler_proxy",
+      "owner": "Pivot_Head",
+      "matrix": [
+        [
+          0.699625,
+          0.0,
+          -0.71451,
+          -0.772
+        ],
+        [
+          0.333254,
+          0.884569,
+          0.326312,
+          -0.248
+        ],
+        [
+          0.632033,
+          -0.466409,
+          0.618867,
+          2.488
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dimensions": [
+        0.208,
+        0.208,
+        1.629954
+      ],
+      "material": "cyan",
+      "source_module": "wide_branch_v6",
+      "adjacency": [
+        "Head_Cranium"
+      ],
+      "mirror_of": "Antler_Proxy_L"
+    }
+  ],
+  "cube_count": 20,
+  "tri_count": 240
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "monster_blueprint.schema.json",
+  "title": "Cube Monster Blueprint",
+  "description": "Single source of truth for one cube-only monster. Coordinates: X = right, -Y = forward (the monster faces -Y), +Z = up, metres. Part position = world-space centre of the cube; dimensions = full size. Enforced in code by generator/blueprint_validator.py (no jsonschema dependency so it also runs inside Blender).",
+  "type": "object",
+  "required": ["id", "name", "style", "geometry_mode", "colors", "parts"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$"},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string"},
+    "style": {"enum": ["roblox_cube_monster", "roblox_simulator_cube_monster"]},
+    "geometry_mode": {"const": "cube_only"},
+    "cube_count_target": {"type": "integer", "minimum": 1},
+    "cube_count_max": {"type": "integer", "minimum": 1},
+    "body_plan": {"type": "string"},
+    "colors": {
+      "type": "object",
+      "minProperties": 4,
+      "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}
+    },
+    "pivots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "parent", "position", "category"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$"},
+          "parent": {"type": "string"},
+          "position": {"$ref": "#/$defs/vec3"},
+          "category": {"enum": ["body", "head", "jaw", "arm", "leg", "tail", "decoration", "group"]},
+          "mirror": {"type": "boolean"},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "parts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "parent", "position", "rotation", "scale", "material", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$"},
+          "type": {"const": "cube"},
+          "parent": {"type": "string"},
+          "position": {"$ref": "#/$defs/vec3"},
+          "rotation": {"$ref": "#/$defs/vec3", "description": "Euler XYZ, degrees"},
+          "scale": {"$ref": "#/$defs/vec3", "description": "Full cube dimensions in metres"},
+          "material": {"type": "string"},
+          "role": {"type": "string"},
+          "mirror": {"type": "boolean", "description": "Also build the mirrored copy across X; the name must contain 'Left' (copy gets 'Right')"},
+          "visible": {"type": "boolean"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vec3": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3}
+  }
+}

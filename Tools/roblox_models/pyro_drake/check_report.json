@@ -1,0 +1,68 @@
+{
+  "parts": 115,
+  "bbox_min": [
+    -7.437,
+    0.0,
+    -6.27
+  ],
+  "bbox_max": [
+    7.437,
+    11.599,
+    7.538
+  ],
+  "size": {
+    "height_Y": 11.599,
+    "wingspan_X": 14.873,
+    "length_Z": 13.808
+  },
+  "spec_size": {
+    "height_Y": 11.5,
+    "wingspan_X": 14.0,
+    "length_Z": 13.5
+  },
+  "ground_min_Y": 0.0,
+  "paw_and_claw_bottoms": {
+    "Paw_Front_L": 0.0,
+    "Paw_Front_R": 0.0,
+    "Claw_Front_1_L": 0.0,
+    "Claw_Front_1_R": 0.0,
+    "Claw_Front_2_L": 0.0,
+    "Claw_Front_2_R": 0.0,
+    "Claw_Front_3_L": 0.0,
+    "Claw_Front_3_R": 0.0,
+    "Paw_Back_L": 0.0,
+    "Paw_Back_R": 0.0,
+    "Claw_Back_1_L": 0.0,
+    "Claw_Back_1_R": 0.0,
+    "Claw_Back_2_L": 0.0,
+    "Claw_Back_2_R": 0.0,
+    "Claw_Back_3_L": 0.0,
+    "Claw_Back_3_R": 0.0
+  },
+  "left_parts_without_exact_mirror_twin": [],
+  "sub_parts_not_touching_their_module": [],
+  "motor_part_overlap_studs": {
+    "Neck": -0.3,
+    "LeftShoulder": 0.3,
+    "RightShoulder": 0.3,
+    "LeftHip": 0.35,
+    "RightHip": 0.35,
+    "LeftWingJoint": 0.269,
+    "RightWingJoint": 0.269,
+    "TailJoint": 0.2
+  },
+  "neck_bridge_overlap_studs": {
+    "Cranium-Neck_Base": 0.844,
+    "Neck_Base-Torso_Main": 1.564
+  },
+  "fixes_vs_spec": [
+    "Forearm_Front: size Y 2.0 -> 2.4, centre Y 2.0 -> 1.8 (spec leaves a 0.2 stud gap between forearm bottom Y 1.0 and paw top Y 0.8)",
+    "Forehead_Horn base: centre Y 9.3 -> 9.15 (spec base starts 0.1 stud ABOVE the cranium top Y 8.8 = floating)",
+    "Fangs: Z -5.4 -> -6.05 and Y 6.8 -> 6.55 (at the spec position they are completely inside the snout / jaw = invisible)",
+    "Claws: centre Y 0.22 -> 0.225 so their bottom sits exactly on Y = 0 (spec 0.22 dips 0.005 below the ground)",
+    "HumanoidRootPart stays Anchored: with every part unanchored AND CanCollide = false (spec) the model falls through the baseplate; set ANCHOR_ROOT = false in the script if a Humanoid / controller holds it",
+    "Wing bone 2 direction and feather fan angles are not numeric in the spec: chosen so the wing tips reach about X +-7 and the wing top about Y 11 (spec bbox 14 x 11.5) like the front / back views",
+    "Chest armour gold rim: a 0.1 stud wider gold backing plate behind each orange plate (spec: 'viền mỏng 0.1 stud')",
+    "Shoulder / thigh top: thin SECONDARY_ORANGE plate on the top face (spec: 'mặt trên dán mảng SECONDARY_ORANGE', 'khớp vai/đùi' orange)"
+  ]
+}

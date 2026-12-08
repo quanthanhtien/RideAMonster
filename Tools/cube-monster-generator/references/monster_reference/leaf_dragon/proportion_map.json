@@ -1,0 +1,577 @@
+{
+  "_how": "silhouette masks (BiRefNet) + hand landmarks; H = cranium width; non-front panels scaled to the front height",
+  "views": {
+    "front": {
+      "bbox_px": [
+        16,
+        9,
+        216,
+        234
+      ],
+      "width_H": 3.704,
+      "height_H": 4.167,
+      "width_to_height": 0.8889,
+      "area_fill": 0.6247,
+      "features_H": {
+        "horn_spread": 3.056,
+        "head_band": 3.426,
+        "shoulder_band": 3.704,
+        "arm_span": 3.704,
+        "leg_band": 3.481,
+        "leg_gap": 0.778
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 24,
+          "right": 209,
+          "width": 185,
+          "fill": 0.459
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 19,
+          "right": 212,
+          "width": 193,
+          "fill": 0.571
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 21,
+          "right": 211,
+          "width": 190,
+          "fill": 0.673
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 34,
+          "right": 198,
+          "width": 164,
+          "fill": 0.635
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 21,
+          "right": 211,
+          "width": 190,
+          "fill": 0.629
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 16,
+          "right": 216,
+          "width": 200,
+          "fill": 0.549
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 17,
+          "right": 215,
+          "width": 198,
+          "fill": 0.509
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 57,
+          "right": 175,
+          "width": 118,
+          "fill": 0.407
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 34,
+          "right": 199,
+          "width": 165,
+          "fill": 0.515
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 34,
+          "right": 199,
+          "width": 165,
+          "fill": 0.463
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 36,
+          "right": 197,
+          "width": 161,
+          "fill": 0.314
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 34,
+          "right": 199,
+          "width": 165,
+          "fill": 0.159
+        }
+      ],
+      "H_px": 54.0
+    },
+    "side": {
+      "bbox_px": [
+        7,
+        22,
+        260,
+        227
+      ],
+      "width_H": 5.142,
+      "height_H": 4.167,
+      "width_to_height": 1.2341,
+      "area_fill": 0.5579,
+      "features_H": {
+        "horn_spread": 2.317,
+        "head_band": 5.061,
+        "shoulder_band": 5.122,
+        "arm_span": 5.142,
+        "leg_band": 4.065,
+        "leg_gap": 0.732
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 53,
+          "right": 245,
+          "width": 192,
+          "fill": 0.462
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 24,
+          "right": 243,
+          "width": 219,
+          "fill": 0.6
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 11,
+          "right": 218,
+          "width": 207,
+          "fill": 0.687
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 9,
+          "right": 217,
+          "width": 208,
+          "fill": 0.76
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 7,
+          "right": 220,
+          "width": 213,
+          "fill": 0.676
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 8,
+          "right": 260,
+          "width": 252,
+          "fill": 0.69
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 8,
+          "right": 260,
+          "width": 252,
+          "fill": 0.762
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 13,
+          "right": 260,
+          "width": 247,
+          "fill": 0.659
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 18,
+          "right": 258,
+          "width": 240,
+          "fill": 0.527
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 26,
+          "right": 245,
+          "width": 219,
+          "fill": 0.362
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 129,
+          "right": 234,
+          "width": 105,
+          "fill": 0.265
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 128,
+          "right": 218,
+          "width": 90,
+          "fill": 0.054
+        }
+      ],
+      "H_px": 49.2
+    },
+    "back": {
+      "bbox_px": [
+        27,
+        11,
+        212,
+        260
+      ],
+      "width_H": 3.096,
+      "height_H": 4.167,
+      "width_to_height": 0.743,
+      "area_fill": 0.659,
+      "features_H": {
+        "horn_spread": 2.527,
+        "head_band": 2.828,
+        "shoulder_band": 2.661,
+        "arm_span": 3.096,
+        "leg_band": 3.096,
+        "leg_gap": 0.0
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 34,
+          "right": 204,
+          "width": 170,
+          "fill": 0.151
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 27,
+          "right": 212,
+          "width": 185,
+          "fill": 0.645
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 28,
+          "right": 210,
+          "width": 182,
+          "fill": 0.658
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 34,
+          "right": 205,
+          "width": 171,
+          "fill": 0.646
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 35,
+          "right": 204,
+          "width": 169,
+          "fill": 0.635
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 40,
+          "right": 200,
+          "width": 160,
+          "fill": 0.579
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 55,
+          "right": 185,
+          "width": 130,
+          "fill": 0.452
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 35,
+          "right": 204,
+          "width": 169,
+          "fill": 0.48
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 38,
+          "right": 201,
+          "width": 163,
+          "fill": 0.4
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 43,
+          "right": 196,
+          "width": 153,
+          "fill": 0.519
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 45,
+          "right": 195,
+          "width": 150,
+          "fill": 0.414
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 44,
+          "right": 195,
+          "width": 151,
+          "fill": 0.168
+        }
+      ],
+      "H_px": 59.76
+    },
+    "top": {
+      "bbox_px": [
+        48,
+        0,
+        220,
+        260
+      ],
+      "width_H": 2.756,
+      "height_H": 4.167,
+      "width_to_height": 0.6615,
+      "area_fill": 0.4911,
+      "features_H": {
+        "horn_spread": 2.66,
+        "head_band": 2.756,
+        "shoulder_band": 1.715,
+        "arm_span": 1.715,
+        "leg_band": 0.705,
+        "leg_gap": 0.064
+      },
+      "width_profile": [
+        {
+          "band": [
+            0.0,
+            0.083
+          ],
+          "left": 118,
+          "right": 150,
+          "width": 32,
+          "fill": 0.065
+        },
+        {
+          "band": [
+            0.083,
+            0.167
+          ],
+          "left": 111,
+          "right": 157,
+          "width": 46,
+          "fill": 0.156
+        },
+        {
+          "band": [
+            0.167,
+            0.25
+          ],
+          "left": 106,
+          "right": 162,
+          "width": 56,
+          "fill": 0.19
+        },
+        {
+          "band": [
+            0.25,
+            0.333
+          ],
+          "left": 106,
+          "right": 162,
+          "width": 56,
+          "fill": 0.173
+        },
+        {
+          "band": [
+            0.333,
+            0.417
+          ],
+          "left": 93,
+          "right": 175,
+          "width": 82,
+          "fill": 0.216
+        },
+        {
+          "band": [
+            0.417,
+            0.5
+          ],
+          "left": 84,
+          "right": 184,
+          "width": 100,
+          "fill": 0.353
+        },
+        {
+          "band": [
+            0.5,
+            0.583
+          ],
+          "left": 80,
+          "right": 187,
+          "width": 107,
+          "fill": 0.403
+        },
+        {
+          "band": [
+            0.583,
+            0.667
+          ],
+          "left": 49,
+          "right": 219,
+          "width": 170,
+          "fill": 0.509
+        },
+        {
+          "band": [
+            0.667,
+            0.75
+          ],
+          "left": 48,
+          "right": 220,
+          "width": 172,
+          "fill": 0.658
+        },
+        {
+          "band": [
+            0.75,
+            0.833
+          ],
+          "left": 50,
+          "right": 216,
+          "width": 166,
+          "fill": 0.627
+        },
+        {
+          "band": [
+            0.833,
+            0.917
+          ],
+          "left": 50,
+          "right": 216,
+          "width": 166,
+          "fill": 0.409
+        },
+        {
+          "band": [
+            0.917,
+            1.0
+          ],
+          "left": 81,
+          "right": 186,
+          "width": 105,
+          "fill": 0.139
+        }
+      ],
+      "H_px": 62.4
+    }
+  }
+}

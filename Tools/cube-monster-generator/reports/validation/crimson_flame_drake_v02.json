@@ -1,0 +1,110 @@
+{
+  "cube_only": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 101,
+    "empties": 11,
+    "objects": 112
+  },
+  "cube_count": {
+    "errors": [],
+    "warnings": [
+      "Cube count 101 is above the target 95."
+    ],
+    "cubes": 101,
+    "objects": 112,
+    "min": 65,
+    "target": 95,
+    "max": 135
+  },
+  "hierarchy": {
+    "errors": [],
+    "warnings": [],
+    "root": "Monster_Root",
+    "pivots": [
+      "Pivot_Arm_L",
+      "Pivot_Arm_R",
+      "Pivot_Body",
+      "Pivot_Head",
+      "Pivot_Jaw",
+      "Pivot_Leg_L",
+      "Pivot_Leg_R",
+      "Pivot_Tail",
+      "Pivot_Wing_L",
+      "Pivot_Wing_R"
+    ],
+    "objects": 112
+  },
+  "proportion": {
+    "errors": [],
+    "warnings": [],
+    "height": 3.141,
+    "arm_volume_upper_vs_lower": [
+      0.76,
+      0.19
+    ]
+  },
+  "framing": {
+    "errors": [],
+    "warnings": [],
+    "monster_size_m": [
+      3.285,
+      6.595,
+      3.141
+    ],
+    "views": {
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.221,
+          0.253
+        ],
+        "max": [
+          0.73,
+          0.626
+        ]
+      },
+      "gameplay_view": {
+        "ok": true,
+        "min": [
+          0.292,
+          0.273
+        ],
+        "max": [
+          0.684,
+          0.612
+        ]
+      },
+      "front": {
+        "ok": true,
+        "min": [
+          0.314,
+          0.291
+        ],
+        "max": [
+          0.686,
+          0.672
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.14,
+          0.304
+        ],
+        "max": [
+          0.878,
+          0.679
+        ]
+      }
+    }
+  },
+  "export": {
+    "errors": [],
+    "warnings": [],
+    "size_kb": 270.5,
+    "imported_objects": 112,
+    "meshes": 101,
+    "max_position_drift_m": 0.0
+  }
+}

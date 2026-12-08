@@ -1,0 +1,75 @@
+{
+  "blueprint": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\blueprints\\examples\\purple_antler_brute_refonly.json",
+  "style": "chunky_lowpoly_block_v1",
+  "voxel_H": 0.09,
+  "triangle_budget": 1000,
+  "H_m": 0.2117,
+  "body_after_remesh_tris": 19868,
+  "mesh": {
+    "vertices": 542,
+    "faces": 730,
+    "triangles": 992,
+    "feature_boxes": 22,
+    "materials": [
+      "base",
+      "cyan",
+      "cyan_shadow",
+      "cyan_tip",
+      "eye",
+      "highlight",
+      "light",
+      "mouth",
+      "shadow",
+      "teeth",
+      "yellow"
+    ],
+    "border_vertices": 135
+  },
+  "smoke": {
+    "Idle": {
+      "max_edge_stretch_pct": 22.0,
+      "min_z_cm": 0.36
+    },
+    "Walk": {
+      "max_edge_stretch_pct": 53.4,
+      "min_z_cm": 3.56
+    },
+    "Run": {
+      "max_edge_stretch_pct": 91.5,
+      "min_z_cm": 5.55
+    },
+    "Jump": {
+      "max_edge_stretch_pct": 75.6,
+      "min_z_cm": 13.13
+    },
+    "Attack": {
+      "max_edge_stretch_pct": 164.7,
+      "min_z_cm": 3.53
+    },
+    "Roar": {
+      "max_edge_stretch_pct": 65.1,
+      "min_z_cm": -0.54
+    }
+  },
+  "rest_min_z_cm": 0.358,
+  "renders": {
+    "three_quarter": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\renders\\three_quarter.png",
+    "gameplay_view": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\renders\\gameplay_view.png",
+    "front": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\renders\\front.png",
+    "side": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\renders\\side.png"
+  },
+  "fbx": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\PurpleAntlerBrute_RefOnly.fbx",
+  "blend": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v01\\PurpleAntlerBrute_RefOnly.blend",
+  "reimport": {
+    "armatures": 1,
+    "meshes": 1,
+    "bones": 19,
+    "dimensions_m": [
+      0.9269,
+      0.8306,
+      0.9046
+    ],
+    "unweighted_vertices": 0
+  },
+  "errors": []
+}

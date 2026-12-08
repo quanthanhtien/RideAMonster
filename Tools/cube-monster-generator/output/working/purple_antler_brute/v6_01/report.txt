@@ -1,0 +1,13 @@
+V6 run purple_antler_brute_v6_01_blockout  status: NEEDS_REVISION  approval: NOT_APPROVED
+internal rubric total 70.2 (meaningful only after calibration + all hard gates)
+scores {'silhouette': 28.4, 'anatomy': 70.5, 'face': None, 'antler': 100.0, 'geometry': 100.0, 'color': 100.0, 'pose': 100.0}
+cubes 20 / tris 240  calibration: approximate
+silhouette: front IoU 0.6345 NME 0.1671, side IoU 0.6357 NME 0.3517
+STAGE: height_with_antler = 3.883 H outside calibrated range [3.9, 4.8]
+STAGE: silhouette IoU below 0.80 in ['front', 'side']
+STAGE: landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.1671, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.3517, 'pass_0_08': False, 'verified_annotation': False}})
+Blender mask vs raster IoU {'front': 1.0, 'side': 1.0, 'back': 1.0, 'top': 1.0}
+missing evidence: reference sheet is an illustration: calibration APPROXIMATE (IoU indicative; panel confidence front 0.6 / side 0.45)
+missing evidence: reference landmarks annotated by Claude, not human-verified (NME is a fit residual)
+missing evidence: Unity import not verified (Unity MCP not connected)
+missing evidence: no separate style_reference / map_reference image supplied

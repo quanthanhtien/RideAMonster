@@ -1,0 +1,86 @@
+{
+  "blueprint": "blueprints\\examples\\purple_cube_beast.json",
+  "time": "2026-11-19 20:32:36",
+  "status": "SUCCESS",
+  "blueprint_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "cube_count": 24
+  },
+  "monster_id": "purple_cube_beast",
+  "version": "v02",
+  "geometry": {
+    "errors": [],
+    "warnings": [],
+    "cubes": 24,
+    "empties": 9,
+    "objects": 33,
+    "cube_count_max": 35
+  },
+  "signature": "775efbdb540cfb03",
+  "scene": "CMG_purple_cube_beast",
+  "root": "PurpleCubeBeast_Root",
+  "blend": "output\\working\\purple_cube_beast\\v02\\purple_cube_beast.blend",
+  "cameras": {
+    "ortho_scale": 4.414,
+    "monster_size_m": [
+      3.22,
+      2.12,
+      2.87
+    ],
+    "framing": {
+      "front": {
+        "ok": true,
+        "min": [
+          0.135,
+          0.167
+        ],
+        "max": [
+          0.865,
+          0.824
+        ]
+      },
+      "side": {
+        "ok": true,
+        "min": [
+          0.26,
+          0.165
+        ],
+        "max": [
+          0.74,
+          0.831
+        ]
+      },
+      "back": {
+        "ok": true,
+        "min": [
+          0.135,
+          0.173
+        ],
+        "max": [
+          0.865,
+          0.829
+        ]
+      },
+      "three_quarter": {
+        "ok": true,
+        "min": [
+          0.205,
+          0.122
+        ],
+        "max": [
+          0.886,
+          0.829
+        ]
+      }
+    }
+  },
+  "previews": {
+    "front": "output\\previews\\purple_cube_beast\\v02\\front.png",
+    "side": "output\\previews\\purple_cube_beast\\v02\\side.png",
+    "back": "output\\previews\\purple_cube_beast\\v02\\back.png",
+    "three_quarter": "output\\previews\\purple_cube_beast\\v02\\three_quarter.png",
+    "contact_sheet": "output\\previews\\purple_cube_beast\\v02\\contact_sheet.png"
+  }
+}

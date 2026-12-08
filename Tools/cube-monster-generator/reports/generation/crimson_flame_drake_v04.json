@@ -1,0 +1,155 @@
+{
+  "blueprint": "blueprints\\examples\\crimson_flame_drake.json",
+  "time": "2026-11-20 11:33:27",
+  "status": "SUCCESS",
+  "blueprint_validation": {
+    "valid": true,
+    "format": "v2",
+    "errors": [],
+    "warnings": [],
+    "cube_count": 126
+  },
+  "monster_id": "crimson_flame_drake",
+  "name": "Crimson Flame Drake",
+  "version": "v04",
+  "scene": "CMG_crimson_flame_drake",
+  "root": "Monster_Root",
+  "grounding_offset_m": 0.1487,
+  "checks": {
+    "cube_only": {
+      "errors": [],
+      "warnings": [],
+      "cubes": 126,
+      "empties": 11,
+      "objects": 137
+    },
+    "cube_count": {
+      "errors": [],
+      "warnings": [],
+      "cubes": 126,
+      "objects": 137,
+      "min": 65,
+      "target": 128,
+      "max": 135
+    },
+    "hierarchy": {
+      "errors": [],
+      "warnings": [
+        "25 cubes are parented to other cubes (allowed): ['Shoulder_VoxOuter2_R', 'Thigh_VoxOuter2_R', 'Torso_Belly_VoxLeft2', 'Torso_Chest_VoxRight2', 'Thigh_VoxOuter1_L']"
+      ],
+      "root": "Monster_Root",
+      "pivots": [
+        "Pivot_Arm_L",
+        "Pivot_Arm_R",
+        "Pivot_Body",
+        "Pivot_Head",
+        "Pivot_Jaw",
+        "Pivot_Leg_L",
+        "Pivot_Leg_R",
+        "Pivot_Tail",
+        "Pivot_Wing_L",
+        "Pivot_Wing_R"
+      ],
+      "objects": 137
+    },
+    "joints": {
+      "errors": [],
+      "warnings": [],
+      "clusters": 1,
+      "min_ratio": 0.388
+    },
+    "proportion": {
+      "errors": [],
+      "warnings": [],
+      "height": 3.812,
+      "arm_volume_upper_vs_lower": [
+        0.86,
+        0.19
+      ]
+    },
+    "framing": {
+      "errors": [],
+      "warnings": [],
+      "monster_size_m": [
+        3.025,
+        6.601,
+        3.812
+      ],
+      "views": {
+        "three_quarter": {
+          "ok": true,
+          "min": [
+            0.216,
+            0.246
+          ],
+          "max": [
+            0.712,
+            0.68
+          ]
+        },
+        "gameplay_view": {
+          "ok": true,
+          "min": [
+            0.286,
+            0.288
+          ],
+          "max": [
+            0.668,
+            0.603
+          ]
+        },
+        "front": {
+          "ok": true,
+          "min": [
+            0.334,
+            0.272
+          ],
+          "max": [
+            0.666,
+            0.71
+          ]
+        },
+        "side": {
+          "ok": true,
+          "min": [
+            0.146,
+            0.264
+          ],
+          "max": [
+            0.871,
+            0.712
+          ]
+        }
+      },
+      "turf_views": {
+        "gameplay_view": true
+      }
+    },
+    "export": {
+      "errors": [],
+      "warnings": [],
+      "size_kb": 329.5,
+      "imported_objects": 137,
+      "meshes": 126,
+      "max_position_drift_m": 0.0
+    }
+  },
+  "signature": "ebcf0970400f05e5",
+  "blend": "output\\working\\crimson_flame_drake\\v04\\crimson_flame_drake.blend",
+  "render_engine": "CYCLES",
+  "previews": {
+    "three_quarter": "output\\previews\\crimson_flame_drake\\v04\\three_quarter.png",
+    "gameplay_view": "output\\previews\\crimson_flame_drake\\v04\\gameplay_view.png",
+    "front": "output\\previews\\crimson_flame_drake\\v04\\front.png",
+    "side": "output\\previews\\crimson_flame_drake\\v04\\side.png",
+    "contact_sheet": "output\\previews\\crimson_flame_drake\\v04\\contact_sheet.png"
+  },
+  "exports": {
+    "fbx": "output\\exports\\crimson_flame_drake\\CrimsonFlameDrake.fbx",
+    "blend": "output\\exports\\crimson_flame_drake\\CrimsonFlameDrake.blend",
+    "blueprint": "output\\exports\\crimson_flame_drake\\blueprint.json",
+    "contact_sheet": "output\\exports\\crimson_flame_drake\\contact_sheet.png",
+    "validation_report": "output\\exports\\crimson_flame_drake\\validation_report.json"
+  },
+  "errors": []
+}

@@ -1,0 +1,167 @@
+{
+  "blueprint": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\blueprints\\examples\\purple_antler_brute_refonly.json",
+  "steps": {
+    "qa": {
+      "status": "NEEDS_REVISION",
+      "iou": {
+        "front": 0.8684,
+        "side": 0.8349,
+        "three_quarter": 0.82
+      },
+      "hard_failures": [],
+      "stage_failures": [
+        "landmark check failed: landmark NME <= 0.08 H (per view) ({'front': {'nme': 0.2073, 'pass_0_08': False, 'verified_annotation': False}, 'side': {'nme': 0.2215, 'pass_0_08': False, 'verified_annotation': False}})"
+      ]
+    },
+    "style_pass": {
+      "ok": true,
+      "errors": [],
+      "mesh": {
+        "vertices": 649,
+        "faces": 740,
+        "triangles": 1134,
+        "feature_boxes": 22,
+        "materials": [
+          "base",
+          "cyan",
+          "cyan_shadow",
+          "cyan_tip",
+          "eye",
+          "highlight",
+          "light",
+          "mouth",
+          "shadow",
+          "teeth",
+          "yellow"
+        ],
+        "border_vertices": 0
+      },
+      "reimport": {
+        "armatures": 1,
+        "meshes": 1,
+        "bones": 19,
+        "dimensions_m": [
+          0.9184,
+          0.8616,
+          0.9097
+        ],
+        "unweighted_vertices": 0
+      },
+      "fbx": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v06\\PurpleAntlerBrute_RefOnly.fbx",
+      "renders": {
+        "three_quarter": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v06\\renders\\three_quarter.png",
+        "gameplay_view": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v06\\renders\\gameplay_view.png",
+        "front": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v06\\renders\\front.png",
+        "side": "D:\\dev\\Game\\unity\\RideADino_New\\Tools\\cube-monster-generator\\output\\working\\purple_antler_brute_refonly\\style_v06\\renders\\side.png"
+      }
+    },
+    "style_check": {
+      "style": "chunky_lowpoly_block_v1",
+      "items": [
+        {
+          "name": "triangles",
+          "value": 1134,
+          "range": [
+            900,
+            1500
+          ],
+          "ok": true
+        },
+        {
+          "name": "median_face_area_H2",
+          "value": 0.0615,
+          "range": [
+            0.05,
+            0.16
+          ],
+          "ok": true
+        },
+        {
+          "name": "dihedral_chamfer_15_60",
+          "value": 0.2785,
+          "range": [
+            0.18,
+            0.38
+          ],
+          "ok": true
+        },
+        {
+          "name": "dihedral_box_edge_60_120",
+          "value": 0.57,
+          "range": [
+            0.38,
+            0.62
+          ],
+          "ok": true
+        },
+        {
+          "name": "dihedral_coplanar_0_15",
+          "value": 0.1408,
+          "range": [
+            0.1,
+            0.35
+          ],
+          "ok": true
+        },
+        {
+          "name": "axis_aligned_area_share",
+          "value": 0.5018,
+          "range": [
+            0.3,
+            0.65
+          ],
+          "ok": true
+        },
+        {
+          "name": "distinct_colours",
+          "value": 10,
+          "range": [
+            1,
+            11
+          ],
+          "ok": true
+        },
+        {
+          "name": "rig_bones",
+          "value": 19,
+          "range": [
+            19,
+            19
+          ],
+          "ok": true
+        },
+        {
+          "name": "colour_family_mix_vs_golden (total variation)",
+          "value": 0.0621,
+          "range": [
+            0,
+            0.12
+          ],
+          "ok": true
+        },
+        {
+          "name": "hunched_brawler prior width_to_height",
+          "value": 1.01,
+          "range": [
+            0.98,
+            1.2
+          ],
+          "ok": true
+        },
+        {
+          "name": "hunched_brawler prior depth_to_height",
+          "value": 0.947,
+          "range": [
+            0.94,
+            1.15
+          ],
+          "ok": true
+        }
+      ],
+      "pass": true,
+      "score": 100.0
+    }
+  },
+  "status": "CANDIDATE_AWAITING_USER_APPROVAL",
+  "error": null
+}

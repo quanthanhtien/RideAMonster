@@ -1,0 +1,14 @@
+{
+  "format": "FBX",
+  "scale": 1.0,
+  "forward_axis": "-Y",
+  "up_axis": "Z",
+  "export_meshes": true,
+  "export_cameras": false,
+  "export_lights": false,
+  "export_reference_objects": false,
+  "export_empties": true,
+  "apply_scale_options": "FBX_SCALE_ALL",
+  "bake_space_transform": false,
+  "_note": "bake_space_transform=True (spec 2.0 default) flips the model 180 deg on re-import (measured 2.7 m drift); False + FBX_SCALE_ALL round-trips exactly (0 m drift, scale 1)."
+}
